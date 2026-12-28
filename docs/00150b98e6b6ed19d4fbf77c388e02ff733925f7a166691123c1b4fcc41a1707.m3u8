@@ -1,4062 +1,1522 @@
 #EXTM3U
-#EXTINF:0,ARB TV HD
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2187/index.m3u8
-#EXTINF:0,ARB 24 HD
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2188/index.m3u8
-#EXTINF:0,ARB Gunes HD
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2189/index.m3u8
-#EXTINF:0,Space TV
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2190/index.m3u8
-#EXTINF:0,Dunya TV AZ
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2192/index.m3u8
-#EXTINF:0,CBC Sport
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2193/index.m3u8
-#EXTINF:0,Ictimai TV
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2195/index.m3u8
-#EXTINF:0,CBC
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2196/index.m3u8
-#EXTINF:0,Medeniyyet
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2197/index.m3u8
-#EXTINF:0,Idman
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2198/index.m3u8
-#EXTINF:0,Xazar TV
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2199/index.m3u8
-#EXTINF:0,Azad TV
-#EXTGRP:AZƏRBAYCAN
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2200/index.m3u8
-#EXTINF:0 tvg-name="APA Tv (1080p)" tvg-logo="https://i.imgur.com/2CSW4V4.png",APA Tv (1080p)
+#EXTINF:0,APA Tv (1080p)
 #EXTGRP:AZƏRBAYCAN
 http://stream.apa.tv/apastream/index.m3u8
-#EXTINF:0 tvg-name="Ayaz TV (720p)" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz TV (720p)
+#EXTINF:0,Ayaz TV (720p)
 #EXTGRP:AZƏRBAYCAN
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:0 tvg-name="Az TV (1080p)" tvg-logo="https://i.imgur.com/snBMMeH.png",Az TV (1080p)
+#EXTINF:0,Az TV (1080p)
 #EXTGRP:AZƏRBAYCAN
 https://operativmm.az/tvs/az/stream9/index.m3u8
-#EXTINF:0 tvg-name="Baku.TV" tvg-logo="https://i.imgur.com/r4FzxSg.png",Baku.TV
+#EXTINF:0,Baku.TV
 #EXTGRP:AZƏRBAYCAN
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:0 tvg-name="Kanal 35 (720p)" tvg-logo="https://live.ntv.az/kanal35.png",Kanal 35 (720p)
+#EXTINF:0,Kanal 35 (720p)
 #EXTGRP:AZƏRBAYCAN
 https://str2.yodacdn.net/kanal35/index.m3u8
-#EXTINF:0 tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png",Kanal S
+#EXTINF:0,Kanal S
 #EXTGRP:AZƏRBAYCAN
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:0 tvg-name="Kapaz TV" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png",Kapaz TV
+#EXTINF:0,Kapaz TV
 #EXTGRP:AZƏRBAYCAN
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:0 tvg-name="KN Music TV" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png",KN Music TV
+#EXTINF:0,KN Music TV
 #EXTGRP:AZƏRBAYCAN
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Naxcivan TV (720p)" tvg-logo="https://i.imgur.com/8yLFkdE.png",Naxcivan TV (720p)
+#EXTINF:0,FTV Azerbaijan
 #EXTGRP:AZƏRBAYCAN
-https://str2.yodacdn.net/ntv/video.m3u8
-#EXTINF:0,TRT HD 4K
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9032/index.m3u8
-#EXTINF:0,A SPORT
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2256/index.m3u8
-#EXTINF:0,Kanal 7 HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2257/index.m3u8
-#EXTINF:0,A HABER
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2259/index.m3u8
-#EXTINF:0,A2
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2260/index.m3u8
-#EXTINF:0,ATV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6887/index.m3u8
-#EXTINF:0,minikaGO
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2266/index.m3u8
-#EXTINF:0,NR1 TURK TV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2267/index.m3u8
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:0,ELTV
+#EXTGRP:AZƏRBAYCAN
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:0,Kanal 65 Music
+#EXTGRP:AZƏRBAYCAN
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
+#EXTINF:0,Radio TMB TV
+#EXTGRP:AZƏRBAYCAN
+http://185.118.50.218/tmbaz/video.m3u8
+#EXTINF:0,Real TV
+#EXTGRP:AZƏRBAYCAN
+http://185.118.50.218/realtv/video.m3u8
+#EXTINF:0,Ses TV
+#EXTGRP:AZƏRBAYCAN
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+#EXTINF:0,Shirvan TV
+#EXTGRP:AZƏRBAYCAN
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:0,Show Plus TV
+#EXTGRP:AZƏRBAYCAN
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:0,Ulduz Music AZ
+#EXTGRP:AZƏRBAYCAN
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:0,Vostok TV
+#EXTGRP:AZƏRBAYCAN
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:0,Balacan TV
+#EXTGRP:AZƏRBAYCAN
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:0,NOW TR
+#EXTGRP:unsorted
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1793953419&st=CotE3y6VvBrgLhsC2MrMGg
+#EXTINF:0,Мир 24
+#EXTGRP:unsorted
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:0,Санкт-Петербург
+#EXTGRP:unsorted
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
+#EXTINF:0,Известия
+#EXTGRP:unsorted
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:0,Дождь
+#EXTGRP:unsorted
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:0,Вместе-РФ
+#EXTGRP:unsorted
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+#EXTINF:0,Viju TV1000 Русское
+#EXTGRP:unsorted
+https://live.uspeh.my/8050/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,СТС Love
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:0,Киномикс
+#EXTGRP:unsorted
+https://live.uspeh.my/8040/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Киносемья
+#EXTGRP:unsorted
+https://live.uspeh.my/8047/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Родное Кино
+#EXTGRP:unsorted
+http://176.113.48.221:8986/33
+#EXTINF:0,Кинохит
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:0,Наше Новое Кино
+#EXTGRP:unsorted
+https://live.uspeh.my/8044/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Кинокомедия
+#EXTGRP:unsorted
+http://176.113.48.221:8986/113
+#EXTINF:0,Индийское Кино
+#EXTGRP:unsorted
+http://176.113.48.221:8986/85
+#EXTINF:0,Киносерия
+#EXTGRP:unsorted
+https://live.uspeh.my/8043/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Русский Иллюзион
+#EXTGRP:unsorted
+https://live.uspeh.my/8132/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Еврокино
+#EXTGRP:unsorted
+https://live.uspeh.my/8034/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Кинеко
+#EXTGRP:unsorted
+http://176.113.48.221:8986/115
+#EXTINF:0,Сапфир
+#EXTGRP:unsorted
+https://live.uspeh.my/8169/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Дом Кино
+#EXTGRP:unsorted
+http://176.113.48.221:8986/36
+#EXTINF:0,Мужское Кино
+#EXTGRP:unsorted
+http://176.113.48.221:8986/136
+#EXTINF:0,Русский бестселлер
+#EXTGRP:unsorted
+https://live.uspeh.my/8162/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Русский роман
+#EXTGRP:unsorted
+https://live.uspeh.my/8010/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Русский детектив
+#EXTGRP:unsorted
+https://live.uspeh.my/8161/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Любимое Кино
+#EXTGRP:unsorted
+http://176.113.48.221:8986/129
+#EXTINF:0,Киносвидание
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+#EXTINF:0,Кино ТВ
+#EXTGRP:unsorted
+https://live.uspeh.my/8207/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,НСТ
+#EXTGRP:unsorted
+https://live.uspeh.my/8165/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Индия
+#EXTGRP:unsorted
+https://live.uspeh.my/8155/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Мир Сериала
+#EXTGRP:unsorted
+https://live.uspeh.my/8662/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Иллюзион+
+#EXTGRP:unsorted
+http://176.113.48.221:8986/73
+#EXTINF:0,Мосфильм. Золотая коллекция
+#EXTGRP:unsorted
+https://live.uspeh.my/8707/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Премиальное HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8028/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Страшное HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8198/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,CineMan Мелодрама
+#EXTGRP:unsorted
+https://live.uspeh.my/8955/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,CineMan Ужасы
+#EXTGRP:unsorted
+https://live.uspeh.my/8960/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,CineMan Катастрофы
+#EXTGRP:unsorted
+https://live.uspeh.my/8957/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM USSR Комедия HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8744/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM USSR Сказки HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8616/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Агата Кристи HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8618/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Грайндхаус HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8621/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Боевик Classic HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8411/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Боевик HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8745/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Вестерн HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8619/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Затмение HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8685/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Катастрофа HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8746/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Киберпанк HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8545/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Комедия Classic HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8789/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Комедия HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8708/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Криминал HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8624/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Крутые 90-е HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8547/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Кунг-Фу HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8559/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Мифология HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8625/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Нуар HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8733/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Ситком 2.0 HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8623/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Погружение HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8799/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Приключения HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8779/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Ситком HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8628/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Скорость HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8916/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Спорт HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8652/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Стивен Кинг HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8629/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Супергерои HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8710/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Триллер HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8778/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Ужастик HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8325/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM USSR Приключения HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8615/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Синематограф HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8627/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Фантастика HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8631/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Фобия HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8994/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM USSR Детектив HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8656/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Семейный 1 HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8442/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Ужасы HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8725/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Ужасы Classic HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8630/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,MM Драма HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8634/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Твое ТВ HD
+#EXTGRP:unsorted
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:0,Кино 1 International
+#EXTGRP:unsorted
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:0,МузСоюз
+#EXTGRP:unsorted
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:0,Страна FM HD
+#EXTGRP:unsorted
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:0,Музыка 1 International HD
+#EXTGRP:unsorted
+http://kino-1.catcast.tv/content/37745/index.m3u8
+#EXTINF:0,Музыка 2 International
+#EXTGRP:unsorted
+http://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:0,Музыка Кино International
+#EXTGRP:unsorted
+http://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:0,Моя Планета
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:0,Доктор
+#EXTGRP:unsorted
+http://176.113.48.221:8986/122
+#EXTINF:0,Авто 24
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:0,Авто Плюс
+#EXTGRP:unsorted
+http://176.113.48.221:8986/133
+#EXTINF:0,Точка отрыва
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
+#EXTINF:0,Надежда
+#EXTGRP:unsorted
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:0,Бобёр
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+#EXTINF:0,Зоопарк
+#EXTGRP:unsorted
+http://176.113.48.221:8986/145
+#EXTINF:0,Усадьба
+#EXTGRP:unsorted
+http://176.113.48.221:8986/188
+#EXTINF:0,Загородная Жизнь HD
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+#EXTINF:0,Карусель
+#EXTGRP:unsorted
+http://31.131.141.195:8000/play/1080/index.m3u8
+#EXTINF:0,Мульт
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
+#EXTINF:0,Мультиландия
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:0,Солнце
+#EXTGRP:unsorted
+http://5.188.221.43:8080/play/disney
+#EXTINF:0,Жара
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
+#EXTINF:0,Суббота
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:0,Мужской
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:0,Матч! Страна
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+#EXTINF:0,Матч! Арена
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+#EXTINF:0,Матч! Игра
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+#EXTINF:0,Матч! Премьер
+#EXTGRP:unsorted
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:0,Матч ТВ
+#EXTGRP:unsorted
+http://5.188.221.43:8080/play/match
+#EXTINF:0,Живи Активно HD
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:0,Кинопремьера HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8199/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Остросюжетное HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8184/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Дом Кино Премиум HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8313/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,СТС HD
+#EXTGRP:unsorted
+http://31.131.141.195:8000/play/2030/index.m3u8
+#EXTINF:0,Комедийное HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8323/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Наше HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8059/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,СТС Kids HD
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
+#EXTINF:0,Большая Азия HD
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
+#EXTINF:0,Киноужас HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8357/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Пятница! HD
+#EXTGRP:unsorted
+https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
+#EXTINF:0,ТВ3 HD
+#EXTGRP:unsorted
+http://31.131.141.195:8000/play/a002/index.m3u8
+#EXTINF:0,Победа HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8391/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Романтичное HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8948/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Про Любовь HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8940/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Наш Кинопоказ HD
+#EXTGRP:unsorted
+https://live.uspeh.my/9489/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Блокбастер HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8939/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Хит HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8941/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Кинопоказ HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8139/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Наше Мужское HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8740/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Камеди HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8942/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,Шокирующее HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8322/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,KION Хит HD
+#EXTGRP:unsorted
+https://live.uspeh.my/8966/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:0,КРЫМ 24 orig
+#EXTGRP:unsorted
+https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:0,360┬░ News (1080p)
+#EXTGRP:unsorted
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:0,360┬░ (1080p)
+#EXTGRP:unsorted
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:0,STAR TV
 #EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2274/index.m3u8
-#EXTINF:0,TRT TURK EUROPA
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2281/index.m3u8
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:0,TRT 1
 #EXTGRP:TÜRK
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TV8 HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2286/index.m3u8
-#EXTINF:0,DMAX
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2290/index.m3u8
-#EXTINF:0,POWER HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2297/index.m3u8
-#EXTINF:0,POWERTURK HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2298/index.m3u8
-#EXTINF:0,NTV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2299/index.m3u8
-#EXTINF:0,DMAX HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2300/index.m3u8
-#EXTINF:0,Minika Çocuk
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2303/index.m3u8
-#EXTINF:0,Kanal D HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2304/index.m3u8
-#EXTINF:0,CNN Turk HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2305/index.m3u8
-#EXTINF:0,Teve 2 HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2306/index.m3u8
-#EXTINF:0,Show TV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2307/index.m3u8
-#EXTINF:0,Haberturk HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2308/index.m3u8
-#EXTINF:0,Fox Turkiye HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2309/index.m3u8
-#EXTINF:0,Beyaz TV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2310/index.m3u8
-#EXTINF:0,Ulke TV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2311/index.m3u8
-#EXTINF:0,Bloomberg HT
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2317/index.m3u8
-#EXTINF:0,TV8,5 HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2318/index.m3u8
-#EXTINF:0,24 TV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2319/index.m3u8
-#EXTINF:0,TV 4 HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2321/index.m3u8
-#EXTINF:0,CARTOON NETWORK TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2325/index.m3u8
-#EXTINF:0,TV 100 HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2328/index.m3u8
-#EXTINF:0,beIN Box Office 3 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6743/index.m3u8
-#EXTINF:0,beIN Box Office 1 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6744/index.m3u8
-#EXTINF:0,beIN Box Office 2 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6745/index.m3u8
-#EXTINF:0,ARTI 1 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6748/index.m3u8
-#EXTINF:0,Uzay Haber TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6749/index.m3u8
-#EXTINF:0,TV 5 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6751/index.m3u8
-#EXTINF:0,TV 41 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6752/index.m3u8
-#EXTINF:0,TV 4 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6753/index.m3u8
-#EXTINF:0,Mavi Karadeniz TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6758/index.m3u8
-#EXTINF:0,Line TV Bursa TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6759/index.m3u8
-#EXTINF:0,Koy TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6761/index.m3u8
-#EXTINF:0,Kibris Genc TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6762/index.m3u8
-#EXTINF:0,Kardelen TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6763/index.m3u8
-#EXTINF:0,Kanal Avrupa TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6766/index.m3u8
-#EXTINF:0,ER TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6768/index.m3u8
-#EXTINF:0,Deha TV Denizli TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6771/index.m3u8
-#EXTINF:0,Ciftci TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6772/index.m3u8
-#EXTINF:0,BRT 2 TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6775/index.m3u8
-#EXTINF:0,BRT 1 TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6776/index.m3u8
-#EXTINF:0,AS TV Bursa TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6777/index.m3u8
-#EXTINF:0,Anadolu Dernek TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6778/index.m3u8
-#EXTINF:0,Anadolu TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6779/index.m3u8
-#EXTINF:0,Akit TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6780/index.m3u8
-#EXTINF:0,beIN Sports 1 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6781/index.m3u8
-#EXTINF:0,Turk Karadeniz TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6782/index.m3u8
-#EXTINF:0,Ada TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6783/index.m3u8
-#EXTINF:0,Vatan TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6784/index.m3u8
-#EXTINF:0,Ucankus TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6785/index.m3u8
-#EXTINF:0,TV Kayseri TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6786/index.m3u8
-#EXTINF:0,Yaban HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6787/index.m3u8
-#EXTINF:0,Lalegul TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6790/index.m3u8
-#EXTINF:0,TV 2000 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6791/index.m3u8
-#EXTINF:0,Meltem TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6792/index.m3u8
-#EXTINF:0,Dost TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6793/index.m3u8
-#EXTINF:0,TRT Diyanet TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6794/index.m3u8
-#EXTINF:0,TGRT EU TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6796/index.m3u8
-#EXTINF:0,Show Turk TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6797/index.m3u8
-#EXTINF:0,TRT Turk TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6798/index.m3u8
-#EXTINF:0,TRT Avaz TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6799/index.m3u8
-#EXTINF:0,DiziSmart Premium TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6802/index.m3u8
-#EXTINF:0,Fox Crime TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6803/index.m3u8
-#EXTINF:0,beIN Gurme HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6804/index.m3u8
-#EXTINF:0,FX HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6805/index.m3u8
-#EXTINF:0,Sinema TV Aile TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6806/index.m3u8
-#EXTINF:0,Movie Smart Turk TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6807/index.m3u8
-#EXTINF:0,Movie Smart Classic HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6811/index.m3u8
-#EXTINF:0,Movie Smart Action TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6812/index.m3u8
-#EXTINF:0,beIN Series Vice TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6813/index.m3u8
-#EXTINF:0,beIN Series Sci-fi TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6814/index.m3u8
-#EXTINF:0,Tivibu Sport 2 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6816/index.m3u8
-#EXTINF:0,beIN Sports 1 (Yedek) HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6817/index.m3u8
-#EXTINF:0,beIN Sports 2 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6818/index.m3u8
-#EXTINF:0,beIN Sports 2 (Yedek) HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6819/index.m3u8
-#EXTINF:0,beIN Sports 3 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6820/index.m3u8
-#EXTINF:0,beIN Sports 3 (Yedek) HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6821/index.m3u8
-#EXTINF:0,beIN Sports 4 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6822/index.m3u8
-#EXTINF:0,beIN Sports 4 (Yedek) HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6823/index.m3u8
-#EXTINF:0,beIN Sports Max 1 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6824/index.m3u8
-#EXTINF:0,S Sport 1 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6825/index.m3u8
-#EXTINF:0,Sports TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6828/index.m3u8
-#EXTINF:0,Eurosport 1 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6829/index.m3u8
-#EXTINF:0,Eurosport 2 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6830/index.m3u8
-#EXTINF:0,A Sport TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6832/index.m3u8
-#EXTINF:0,Galatasaray TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6834/index.m3u8
-#EXTINF:0,TJK TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6837/index.m3u8
-#EXTINF:0,NBA TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6838/index.m3u8
-#EXTINF:0,Idman TV HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6840/index.m3u8
-#EXTINF:0,TRT Cocuk HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6841/index.m3u8
-#EXTINF:0,Disney Junior TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6842/index.m3u8
-#EXTINF:0,Disney JR TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6843/index.m3u8
-#EXTINF:0,Disney XD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6844/index.m3u8
-#EXTINF:0,Baby TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6845/index.m3u8
-#EXTINF:0,Nick Jr TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6847/index.m3u8
-#EXTINF:0,Nickelodeon TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6848/index.m3u8
-#EXTINF:0,Minika Cocuk TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6849/index.m3u8
-#EXTINF:0,Boomerang HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6850/index.m3u8
-#EXTINF:0,Minika Go TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6851/index.m3u8
-#EXTINF:0,TRT Belgesel TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6852/index.m3u8
-#EXTINF:0,24 Kitchen HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6853/index.m3u8
-#EXTINF:0,BBC Earth HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6854/index.m3u8
-#EXTINF:0,History Channel HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6856/index.m3u8
-#EXTINF:0,Da Vinci Learning HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6857/index.m3u8
-#EXTINF:0,Animal Planet HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6858/index.m3u8
-#EXTINF:0,TGRT Belgesel TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6860/index.m3u8
-#EXTINF:0,Discovery Channel TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6861/index.m3u8
-#EXTINF:0,Discovery Science TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6863/index.m3u8
-#EXTINF:0,Love Nature HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6864/index.m3u8
-#EXTINF:0,NatGeo Wild HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6866/index.m3u8
-#EXTINF:0,NatGeo HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6867/index.m3u8
-#EXTINF:0,TRT Muzik HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6869/index.m3u8
-#EXTINF:0,Tatlises
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6872/index.m3u8
-#EXTINF:0,Dream Turk FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6873/index.m3u8
-#EXTINF:0,NR1 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6874/index.m3u8
-#EXTINF:0,beIN Movies Action 2 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6876/index.m3u8
-#EXTINF:0,beIN Movies Action HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6877/index.m3u8
-#EXTINF:0,beIN Movies Family HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6878/index.m3u8
-#EXTINF:0,beIN Movies Premiere 2 HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6879/index.m3u8
-#EXTINF:0,beIN Movies Premiere HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6880/index.m3u8
-#EXTINF:0,beIN Series Comedy HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6881/index.m3u8
-#EXTINF:0,beIN Series Drama HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6882/index.m3u8
-#EXTINF:0,TRT 1 FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6883/index.m3u8
-#EXTINF:0,TRT 2 FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6884/index.m3u8
-#EXTINF:0,ATV Avrupa TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6888/index.m3u8
-#EXTINF:0,Show TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6889/index.m3u8
-#EXTINF:0,Show Max TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6890/index.m3u8
-#EXTINF:0,Kanal D TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6891/index.m3u8
-#EXTINF:0,Euro D TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6892/index.m3u8
-#EXTINF:0,Star TV FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6893/index.m3u8
-#EXTINF:0,Eurostar HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6894/index.m3u8
-#EXTINF:0,TV 8 FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6895/index.m3u8
-#EXTINF:0,TV 8 Int TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6897/index.m3u8
-#EXTINF:0,TV 8.5 FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6898/index.m3u8
-#EXTINF:0,Fox TV FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6900/index.m3u8
-#EXTINF:0,Kanal 7 FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6903/index.m3u8
-#EXTINF:0,Kanal 7 Avrupa TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6905/index.m3u8
-#EXTINF:0,Beyaz TV FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6906/index.m3u8
-#EXTINF:0,A2 TV FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6908/index.m3u8
-#EXTINF:0,A Para FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6909/index.m3u8
-#EXTINF:0,Teve2 FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6910/index.m3u8
-#EXTINF:0,360 TV HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6911/index.m3u8
-#EXTINF:0,TLC HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6914/index.m3u8
-#EXTINF:0,TRT Eba TV Ilkokul HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6916/index.m3u8
-#EXTINF:0,TRT Eba TV Lise HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6918/index.m3u8
-#EXTINF:0,TRT Eba TV Ortaokul HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6920/index.m3u8
-#EXTINF:0,TRT Haber HD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6921/index.m3u8
-#EXTINF:0,A Haber TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6923/index.m3u8
-#EXTINF:0,NTV FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6924/index.m3u8
-#EXTINF:0,CNN Turk FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6926/index.m3u8
-#EXTINF:0,Haber Turk FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6927/index.m3u8
-#EXTINF:0,Global Haber TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6928/index.m3u8
-#EXTINF:0,TV100 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6929/index.m3u8
-#EXTINF:0,Tele 1 TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6930/index.m3u8
-#EXTINF:0,Ulusal Kanal TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6931/index.m3u8
-#EXTINF:0,TGRT Haber FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6932/index.m3u8
-#EXTINF:0,Ulke TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6934/index.m3u8
-#EXTINF:0,TV Net TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6936/index.m3u8
-#EXTINF:0,A News FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6937/index.m3u8
-#EXTINF:0,beIN Sports Haber FHD TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6939/index.m3u8
-#EXTINF:0,Kanal V TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15252/index.m3u8
-#EXTINF:0,Kocaeli TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15253/index.m3u8
-#EXTINF:0,Ege TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15254/index.m3u8
-#EXTINF:0,KRT TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15255/index.m3u8
-#EXTINF:0,Rumeli TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15256/index.m3u8
-#EXTINF:0,Kanal Cay TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15257/index.m3u8
-#EXTINF:0,T.A.Y TV TR
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15258/index.m3u8
-#EXTINF:0,beIN IZ TV HD
-#EXTGRP:TÜRK
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19078/index.m3u8
-#EXTINF:0 tvg-name="CNBC-e" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png",CNBC-e
+#EXTINF:0,CNBC-e
 #EXTGRP:TÜRK
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:0 tvg-name="4U TV (720p)" tvg-logo="https://i.imgur.com/PexhKwp.png",4U TV (720p)
+#EXTINF:0,4U TV (720p)
 #EXTGRP:TÜRK
 https://hls.4utv.live/hls/stream.m3u8
-#EXTINF:0 tvg-name="Edessa TV (1080p)" tvg-logo="https://i.imgur.com/rhU6j9I.png",Edessa TV (1080p)
+#EXTINF:0,Edessa TV (1080p)
 #EXTGRP:TÜRK
 https://canli.edessatv.com/hls/stream.m3u8
-#EXTINF:0 tvg-name="Kanal 7 Avrupa (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/wlfyj5l.png",Kanal 7 Avrupa (720p) [Not 24/7]
+#EXTINF:0,Kanal 7 Avrupa (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal D Drama (1080p)" tvg-logo="https://i.imgur.com/WIeZMKT.png",Kanal D Drama (1080p)
+#EXTINF:0,Kanal D Drama (1080p)
 #EXTGRP:TÜRK
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
-#EXTINF:0 tvg-name="Grand Cinema" tvg-logo="",Grand Cinema
+#EXTINF:0,Grand Cinema
 #EXTGRP:TÜRK
 https://gcinemahls.wns.live/hls/stream.m3u8
-#EXTINF:0 tvg-name="A2TV (1080p)" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",A2TV (1080p)
+#EXTINF:0,A2TV (1080p)
 #EXTGRP:TÜRK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:0 tvg-name="Aksu TV (720p)" tvg-logo="https://i.imgur.com/mgDCKiy.png",Aksu TV (720p)
+#EXTINF:0,Aksu TV (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:0 tvg-name="Al-Zahra TV Turkic (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/QEHKGnG.png",Al-Zahra TV Turkic (720p) [Not 24/7]
+#EXTINF:0,Al-Zahra TV Turkic (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:0 tvg-name="Alanya Posta TV (1080p)" tvg-logo="https://i.imgur.com/a3w9eFe.png",Alanya Posta TV (1080p)
+#EXTINF:0,Alanya Posta TV (1080p)
 #EXTGRP:TÜRK
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-#EXTINF:0 tvg-name="Anadolu Net TV (1080p)" tvg-logo="https://www.anadolunettv.com/d/r/logo.png",Anadolu Net TV (1080p)
+#EXTINF:0,Anadolu Net TV (1080p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-#EXTINF:0 tvg-name="ATV Alanya (1080p)" tvg-logo="https://i.imgur.com/bUwarR0.png",ATV Alanya (1080p)
+#EXTINF:0,ATV Alanya (1080p)
 #EXTGRP:TÜRK
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:0 tvg-name="Bir TV (720p)" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png",Bir TV (720p)
+#EXTINF:0,Bir TV (720p)
 #EXTGRP:TÜRK
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
-#EXTINF:0 tvg-name="Bric ve Satranc TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/TXDV1ty.png",Bric ve Satranc TV (480p) [Not 24/7]
+#EXTINF:0,Bric ve Satranc TV (480p) [Not 24/7]
 #EXTGRP:TÜRK
 http://139.162.182.79/live/test/index.m3u8
-#EXTINF:0 tvg-name="BRTV (Turkiye) (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/U3qlEAp.png",BRTV (Turkiye) (720p) [Geo-blocked]
+#EXTINF:0,BRTV (Turkiye) (720p) [Geo-blocked]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
-#EXTINF:0 tvg-name="Ciftci TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/CLzP4vL.png",Ciftci TV (720p) [Not 24/7]
+#EXTINF:0,Ciftci TV (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:0 tvg-name="Deniz Postasi TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Mm8hdfx.png",Deniz Postasi TV (720p) [Not 24/7]
+#EXTINF:0,Deniz Postasi TV (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-#EXTINF:0 tvg-name="Diyanet TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png",Diyanet TV (1080p)
+#EXTINF:0,Diyanet TV (1080p)
 #EXTGRP:TÜRK
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Diyar TV (720p)" tvg-logo="https://i.imgur.com/qWkHjRA.png",Diyar TV (720p)
+#EXTINF:0,Diyar TV (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
-#EXTINF:0 tvg-name="Dost TV (576p)" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png",Dost TV (576p)
+#EXTINF:0,Dost TV (576p)
 #EXTGRP:TÜRK
 https://dost.stream.emsal.im/tv/live.m3u8
-#EXTINF:0 tvg-name="Elsharq TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/8vmfZb5.png",Elsharq TV (1080p) [Not 24/7]
+#EXTINF:0,Elsharq TV (1080p) [Not 24/7]
 #EXTGRP:TÜRK
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-#EXTINF:0 tvg-name="ERTV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/VDGEPrD.png",ERTV (1080p) [Geo-blocked]
+#EXTINF:0,ERTV (1080p) [Geo-blocked]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:0 tvg-name="Erzurum Web TV (720p)" tvg-logo="https://i.imgur.com/HF7N4Li.png",Erzurum Web TV (720p)
+#EXTINF:0,Erzurum Web TV (720p)
 #EXTGRP:TÜRK
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
-#EXTINF:0 tvg-name="ES TV (720p)" tvg-logo="https://i.imgur.com/epAEBrp.png",ES TV (720p)
+#EXTINF:0,ES TV (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-#EXTINF:0 tvg-name="ETV Kayseri (720p)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj",ETV Kayseri (720p)
+#EXTINF:0,ETV Kayseri (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-#EXTINF:0 tvg-name="Euro D (720p)" tvg-logo="https://i.imgur.com/x9kHsXo.png",Euro D (720p)
+#EXTINF:0,Euro D (720p)
 #EXTGRP:TÜRK
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-#EXTINF:0 tvg-name="Ilke TV (1080p)" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png",Ilke TV (1080p)
+#EXTINF:0,Ilke TV (1080p)
 #EXTGRP:TÜRK
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:0 tvg-name="Kanal 12 (720p)" tvg-logo="https://i.imgur.com/51xCkXG.png",Kanal 12 (720p)
+#EXTINF:0,Kanal 12 (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal 15 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/wb1Cdc9.png",Kanal 15 (720p) [Not 24/7]
+#EXTINF:0,Kanal 15 (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal 23 (1080p)" tvg-logo="https://i.imgur.com/3br8RCq.png",Kanal 23 (1080p)
+#EXTINF:0,Kanal 23 (1080p)
 #EXTGRP:TÜRK
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
-#EXTINF:0 tvg-name="Kanal 26 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Mr7XPii.png",Kanal 26 (720p) [Not 24/7]
+#EXTINF:0,Kanal 26 (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal 3 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/eXErSv0.png",Kanal 3 (1080p) [Not 24/7]
+#EXTINF:0,Kanal 3 (1080p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal 58 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Rgc66sv.png",Kanal 58 (720p) [Not 24/7]
+#EXTINF:0,Kanal 58 (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal D (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/9o1atM6.png",Kanal D (Turkiye) (1080p)
+#EXTINF:0,Kanal D (Turkiye) (1080p)
 #EXTGRP:TÜRK
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:0 tvg-name="Kanal Firat (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/3o8Rokp.png",Kanal Firat (720p) [Not 24/7]
+#EXTINF:0,Kanal Firat (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-#EXTINF:0 tvg-name="Kanal V (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/7RNjTno.png",Kanal V (720p) [Not 24/7]
+#EXTINF:0,Kanal V (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
-#EXTINF:0 tvg-name="Kay TV (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/MymuDJ1.png",Kay TV (576p) [Geo-blocked]
+#EXTINF:0,Kay TV (576p) [Geo-blocked]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
-#EXTINF:0 tvg-name="Kocaeli TV (1080p)" tvg-logo="https://i.imgur.com/LeTP4zq.png",Kocaeli TV (1080p)
+#EXTINF:0,Kocaeli TV (1080p)
 #EXTGRP:TÜRK
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
-#EXTINF:0 tvg-name="Konya Olay TV (720p)" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg",Konya Olay TV (720p)
+#EXTINF:0,Konya Olay TV (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-#EXTINF:0 tvg-name="Lalegul TV (1080p)" tvg-logo="https://i.imgur.com/wwCysFs.png",Lalegul TV (1080p)
+#EXTINF:0,Lalegul TV (1080p)
 #EXTGRP:TÜRK
 https://lbl.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:0 tvg-name="Luys TV (1080p)" tvg-logo="https://i.imgur.com/9EruWIQ.png",Luys TV (1080p)
+#EXTINF:0,Luys TV (1080p)
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-#EXTINF:0 tvg-name="MaviKaradeniz TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/wyWappU.png",MaviKaradeniz TV (1080p) [Not 24/7]
+#EXTINF:0,MaviKaradeniz TV (1080p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:0 tvg-name="Meltem TV (1080p)" tvg-logo="https://i.imgur.com/C3m6w5S.png",Meltem TV (1080p)
+#EXTINF:0,Meltem TV (1080p)
 #EXTGRP:TÜRK
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-#EXTINF:0 tvg-name="Mercan TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/3CWV8bS.png",Mercan TV (576p) [Not 24/7]
+#EXTINF:0,Mercan TV (576p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-#EXTINF:0 tvg-name="NTV (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png",NTV (Turkiye)
+#EXTINF:0,NTV (Turkiye)
 #EXTGRP:TÜRK
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:0 tvg-name="Power TV (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/XSL1gd7.png",Power TV (Turkiye) (1080p)
+#EXTINF:0,Power TV (Turkiye) (1080p)
 #EXTGRP:TÜRK
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Semerkand TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/UVGGrQd.png",Semerkand TV (1080p) [Not 24/7]
+#EXTINF:0,Semerkand TV (1080p) [Not 24/7]
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Sercem TV (1080p)" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg",Sercem TV (1080p)
+#EXTINF:0,Sercem TV (1080p)
 #EXTGRP:TÜRK
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:0 tvg-name="Star TV (Turkiye) (720p)" tvg-logo="https://i.imgur.com/9O3DHRB.png",Star TV (Turkiye) (720p)
+#EXTINF:0,Star TV (Turkiye) (720p)
 #EXTGRP:TÜRK
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
-#EXTINF:0 tvg-name="Sun RTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/64tph9N.png",Sun RTV (720p) [Not 24/7]
+#EXTINF:0,Sun RTV (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
-#EXTINF:0 tvg-name="TBMM TV (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png",TBMM TV (720p)
+#EXTINF:0,TBMM TV (720p)
 #EXTGRP:TÜRK
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:0 tvg-name="Tempo TV (720p)" tvg-logo="https://i.imgur.com/tZpx32y.png",Tempo TV (720p)
+#EXTINF:0,Tempo TV (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:0 tvg-name="Tivi 6 (720p)" tvg-logo="https://i.imgur.com/Mbi0jbz.png",Tivi 6 (720p)
+#EXTINF:0,Tivi 6 (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-#EXTINF:0 tvg-name="Ton TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/f0Soeob.png",Ton TV (720p) [Not 24/7]
+#EXTINF:0,Ton TV (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
-#EXTINF:0 tvg-name="TRT Avaz (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png",TRT Avaz (720p)
+#EXTINF:0,TRT Avaz (720p)
 #EXTGRP:TÜRK
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TRT EBA (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png",TRT EBA (720p)
+#EXTINF:0,TRT EBA (720p)
 #EXTGRP:TÜRK
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TRT Genc (1440p) [Geo-blocked]" tvg-logo="https://i.imgur.com/fCHQYWS.png",TRT Genc (1440p) [Geo-blocked]
+#EXTINF:0,TRT Genc (1440p) [Geo-blocked]
 #EXTGRP:TÜRK
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TRT Kurdi (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png",TRT Kurdi (720p)
+#EXTINF:0,TRT Kurdi (720p)
 #EXTGRP:TÜRK
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TRT Turk (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png",TRT Turk (720p)
+#EXTINF:0,TRT Turk (720p)
 #EXTGRP:TÜRK
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TV Den (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/Uhg95Ze.png",TV Den (576p) [Not 24/7]
+#EXTINF:0,TV Den (576p) [Not 24/7]
 #EXTGRP:TÜRK
 http://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:0 tvg-name="TV8 (Turkiye) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png",TV8 (Turkiye) (1080p)
+#EXTINF:0,TV8 (Turkiye) (1080p)
 #EXTGRP:TÜRK
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-#EXTINF:0 tvg-name="Urfa Natik TV (720p)" tvg-logo="https://i.imgur.com/8KO0uxn.png",Urfa Natik TV (720p)
+#EXTINF:0,Urfa Natik TV (720p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-#EXTINF:0 tvg-name="Van 65 TV" tvg-logo="https://van65tv.com/assets/images/logo/logo.png",Van 65 TV
+#EXTINF:0,Van 65 TV
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
-#EXTINF:0 tvg-name="Vav TV" tvg-logo="https://i.imgur.com/jw0gB8L.png",Vav TV
+#EXTINF:0,Vav TV
 #EXTGRP:TÜRK
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-#EXTINF:0 tvg-name="Zarok TV (720p)" tvg-logo="https://i.imgur.com/o0eevnb.png",Zarok TV (720p)
+#EXTINF:0,Zarok TV (720p)
 #EXTGRP:TÜRK
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:0 tvg-name="360 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/agn47sQ.png",360 (720p) [Not 24/7]
+#EXTINF:0,360 (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-#EXTINF:0 tvg-name="Almahriah TV (576p)" tvg-logo="https://i.imgur.com/GgEeTNr.png",Almahriah TV (576p)
+#EXTINF:0,Almahriah TV (576p)
 #EXTGRP:TÜRK
 https://starmenajo.com/hls/almahriah/index.m3u8
-#EXTINF:0 tvg-name="AS TV (900p)" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",AS TV (900p)
+#EXTINF:0,AS TV (900p)
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:0 tvg-name="DHA (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/VZhag2x.png",DHA (720p) [Not 24/7]
+#EXTINF:0,DHA (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:0 tvg-name="Ekoturk (720p)" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65",Ekoturk (720p)
+#EXTINF:0,Ekoturk (720p)
 #EXTGRP:TÜRK
 https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:0 tvg-name="Finans Turk TV (720p)" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png",Finans Turk TV (720p)
+#EXTINF:0,Finans Turk TV (720p)
 #EXTGRP:TÜRK
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:0 tvg-name="Flash Haber TV" tvg-logo="",Flash Haber TV
+#EXTINF:0,Flash Haber TV
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Haber Global (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fu6XeGS.png",Haber Global (720p) [Not 24/7]
+#EXTINF:0,Haber Global (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:0 tvg-name="Haber61 TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/2a2XUKl.png",Haber61 TV (720p) [Not 24/7]
+#EXTINF:0,Haber61 TV (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-#EXTINF:0 tvg-name="Haberturk TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/6Tw3rUp.png",Haberturk TV (720p) [Not 24/7]
+#EXTINF:0,Haberturk TV (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:0 tvg-name="Halk TV SD (1080p)" tvg-logo="https://i.imgur.com/xM0HA30.png",Halk TV SD (1080p)
+#EXTINF:0,Halk TV SD (1080p)
 #EXTGRP:TÜRK
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:0 tvg-name="Life TV (Turkiye) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/lWeJxm0.png",Life TV (Turkiye) (720p) [Not 24/7]
+#EXTINF:0,Life TV (Turkiye) (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:0 tvg-name="Mekameleen TV (1080p)" tvg-logo="https://i.imgur.com/q7iVchl.png",Mekameleen TV (1080p)
+#EXTINF:0,Mekameleen TV (1080p)
 #EXTGRP:TÜRK
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-#EXTINF:0 tvg-name="OlayTurk TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/e9ca6gc.png",OlayTurk TV (720p) [Geo-blocked]
+#EXTINF:0,OlayTurk TV (720p) [Geo-blocked]
 #EXTGRP:TÜRK
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:0 tvg-name="TGRT Haber (720p)" tvg-logo="https://i.imgur.com/PrxwKDw.png",TGRT Haber (720p)
+#EXTINF:0,TGRT Haber (720p)
 #EXTGRP:TÜRK
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:0 tvg-name="TRT Arabi (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/dEfI2M9.png",TRT Arabi (1080p) [Not 24/7]
+#EXTINF:0,TRT Arabi (1080p) [Not 24/7]
 #EXTGRP:TÜRK
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TRT Haber (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",TRT Haber (720p)
+#EXTINF:0,TRT Haber (720p)
 #EXTGRP:TÜRK
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="TRT World (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",TRT World (720p)
+#EXTINF:0,TRT World (720p)
 #EXTGRP:TÜRK
 https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
-#EXTINF:0 tvg-name="Dream Turk (720p)" tvg-logo="https://i.imgur.com/vJ8VaZi.png",Dream Turk (720p)
+#EXTINF:0,Dream Turk (720p)
 #EXTGRP:TÜRK
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:0 tvg-name="Med Muzik (1080p)" tvg-logo="https://i.imgur.com/gtUFmCD.png",Med Muzik (1080p)
+#EXTINF:0,Med Muzik (1080p)
 #EXTGRP:TÜRK
 http://54.36.110.140/live3/live3.m3u8
-#EXTINF:0 tvg-name="Number 1 Ask (720p)" tvg-logo="https://i.imgur.com/slwbux7.png",Number 1 Ask (720p)
+#EXTINF:0,Number 1 Ask (720p)
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:0 tvg-name="Number 1 Damar (720p)" tvg-logo="https://i.imgur.com/rYtbAGZ.png",Number 1 Damar (720p)
+#EXTINF:0,Number 1 Damar (720p)
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:0 tvg-name="Number 1 Dance (720p)" tvg-logo="https://i.imgur.com/ZM4PSyq.png",Number 1 Dance (720p)
+#EXTINF:0,Number 1 Dance (720p)
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:0 tvg-name="Number 1 TV (720p)" tvg-logo="https://i.imgur.com/02cDIBi.png",Number 1 TV (720p)
+#EXTINF:0,Number 1 TV (720p)
 #EXTGRP:TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Power Dance (1080p)" tvg-logo="https://i.imgur.com/QpPteBO.png",Power Dance (1080p)
+#EXTINF:0,Power Dance (1080p)
 #EXTGRP:TÜRK
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Power Love (1080p)" tvg-logo="https://i.imgur.com/0RzUswR.png",Power Love (1080p)
+#EXTINF:0,Power Love (1080p)
 #EXTGRP:TÜRK
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:0 tvg-name="PowerTurk Akustik (1080p)" tvg-logo="https://i.imgur.com/driabBO.png",PowerTurk Akustik (1080p)
+#EXTINF:0,PowerTurk Akustik (1080p)
 #EXTGRP:TÜRK
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:0 tvg-name="PowerTurk Slow (1080p)" tvg-logo="https://i.imgur.com/tQSoQXW.png",PowerTurk Slow (1080p)
+#EXTINF:0,PowerTurk Slow (1080p)
 #EXTGRP:TÜRK
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:0 tvg-name="PowerTurk Taptaze (1080p)" tvg-logo="https://i.imgur.com/a5nW3HU.png",PowerTurk Taptaze (1080p)
+#EXTINF:0,PowerTurk Taptaze (1080p)
 #EXTGRP:TÜRK
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:0 tvg-name="TRT Muzik (720p)" tvg-logo="https://i.imgur.com/JgUzRH8.png",TRT Muzik (720p)
+#EXTINF:0,TRT Muzik (720p)
 #EXTGRP:TÜRK
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:0 tvg-name="A Spor SD (1080p)" tvg-logo="https://i.imgur.com/ZhkZzLf.png",A Spor SD (1080p)
+#EXTINF:0,A Spor SD (1080p)
 #EXTGRP:TÜRK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:0 tvg-name="HTSpor TV (1080p)" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png",HTSpor TV (1080p)
+#EXTINF:0,HTSpor TV (1080p)
 #EXTGRP:TÜRK
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:0 tvg-name="TJK TV (1080p)" tvg-logo="https://i.imgur.com/3zHdkYG.png",TJK TV (1080p)
+#EXTINF:0,TJK TV (1080p)
 #EXTGRP:TÜRK
 https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:0 tvg-name="Minika Cocuk (720p)" tvg-logo="https://i.imgur.com/VCywMTv.png",Minika Cocuk (720p)
+#EXTINF:0,Minika Cocuk (720p)
 #EXTGRP:TÜRK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:0 tvg-name="Spacetoon Turkey (720p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png",Spacetoon Turkey (720p) [Not 24/7]
+#EXTINF:0,Spacetoon Turkey (720p) [Not 24/7]
 #EXTGRP:TÜRK
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:0 tvg-name="TRT Diyanet Cocuk (720p)" tvg-logo="https://i.imgur.com/8PmXz9t.png",TRT Diyanet Cocuk (720p)
+#EXTINF:0,TRT Diyanet Cocuk (720p)
 #EXTGRP:TÜRK
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:0,РБК HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16075/index.m3u8
-#EXTINF:0,РБК FHD Екатеринбург
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16077/index.m3u8
-#EXTINF:0,Россия 1 +0 (Элиста)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15447/index.m3u8
-#EXTINF:0,Россия 1 +0 (Тамбов)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15465/index.m3u8
-#EXTINF:0,Пятый канал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/112/index.m3u8
-#EXTINF:0,Москва 24
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/523/index.m3u8
-#EXTINF:0,Мир 24
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/712/index.m3u8
-#EXTINF:0,НТВ (+2)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/713/index.m3u8
-#EXTINF:0,Санкт-Петербург
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/715/index.m3u8
-#EXTINF:0,Пятый Канал (+2)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/746/index.m3u8
-#EXTINF:0,Euronews Россия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/828/index.m3u8
-#EXTINF:0,Известия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2008/index.m3u8
-#EXTINF:0,Дождь
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2030/index.m3u8
-#EXTINF:0,Центральное телевидение
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2064/index.m3u8
-#EXTINF:0,Вместе-РФ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2073/index.m3u8
-#EXTINF:0,Первый канал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/127/index.m3u8
-#EXTINF:0,Первый канал +0 (Белгород)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15407/index.m3u8
-#EXTINF:0,Первый канал +0 (Липецк)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15375/index.m3u8
-#EXTINF:0,Первый канал +0 (Невинномысск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15323/index.m3u8
-#EXTINF:0,Первый канал +0 (Тамбов)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15464/index.m3u8
-#EXTINF:0,Первый канал +0 (Элиста)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15443/index.m3u8
-#EXTINF:0,Первый канал (+2)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/714/index.m3u8
-#EXTINF:0,Первый канал +2 (Белорецк)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15486/index.m3u8
-#EXTINF:0,Первый канал +2 (Нефтекамск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15481/index.m3u8
-#EXTINF:0,Первый канал +2 (Уфа, ЗТ)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15301/index.m3u8
-#EXTINF:0,Первый канал +3 (Омск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15431/index.m3u8
-#EXTINF:0,Первый канал +4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6021/index.m3u8
-#EXTINF:0,Первый канал +4 (Алтай, Дианэт)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15287/index.m3u8
-#EXTINF:0,Первый канал +4 (Томск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15385/index.m3u8
-#EXTINF:0,Первый канал +6
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6037/index.m3u8
-#EXTINF:0,Первый канал +7 (Владивосток)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15333/index.m3u8
-#EXTINF:0,Первый канал +8
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6050/index.m3u8
-#EXTINF:0,Россия 1
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/504/index.m3u8
-#EXTINF:0,Россия 1 +0 (Алания)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15403/index.m3u8
-#EXTINF:0,Россия 1 +0 (Белгород)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15408/index.m3u8
-#EXTINF:0,Россия 1 +0 (Невинномысск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15324/index.m3u8
-#EXTINF:0,Россия 1 +0 (Липецк)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15313/index.m3u8
-#EXTINF:0,Россия 1 +1 (Приволжье, Китеж)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15284/index.m3u8
-#EXTINF:0,Россия-1 +2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6011/index.m3u8
-#EXTINF:0,Россия 1 +2 (Уфа)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15302/index.m3u8
-#EXTINF:0,Россия 1 +3 (Омск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15377/index.m3u8
-#EXTINF:0,Россия-1 +4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6022/index.m3u8
-#EXTINF:0,Россия 1 +4 (Абакан-Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15367/index.m3u8
-#EXTINF:0,Россия 1 +4 (Алтай, Дианэт)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15288/index.m3u8
-#EXTINF:0,Россия 1 +4 (Иркутск-Dreamnet)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15413/index.m3u8
-#EXTINF:0,Россия 1 +4 (Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15415/index.m3u8
-#EXTINF:0,Россия 1 +4 (Томск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15386/index.m3u8
-#EXTINF:0,Россия 1 +5 (Братск-Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15360/index.m3u8
-#EXTINF:0,Россия-1 +6
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6038/index.m3u8
-#EXTINF:0,Россия 1 +7 (Владивосток)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15334/index.m3u8
-#EXTINF:0,Россия-1 +8
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6051/index.m3u8
-#EXTINF:0,Россия 24
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/507/index.m3u8
-#EXTINF:0,Россия 24 +0 (Алания)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15404/index.m3u8
-#EXTINF:0,Россия 24 +0 (Белгород)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15412/index.m3u8
-#EXTINF:0,Россия 24 +0 (Липецк)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15405/index.m3u8
-#EXTINF:0,Россия 24 +0 (Невинномысск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15329/index.m3u8
-#EXTINF:0,Россия 24 +0 (Тамбов)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15468/index.m3u8
-#EXTINF:0,Россия 24 +0 (Элиста)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15452/index.m3u8
-#EXTINF:0,Россия 24 +2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6013/index.m3u8
-#EXTINF:0,Россия 24 +2 (Пермь)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15446/index.m3u8
-#EXTINF:0,Россия 24 +2 (Уфа)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15312/index.m3u8
-#EXTINF:0,Россия 24 +3 (Омск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15378/index.m3u8
-#EXTINF:0,Россия 24 +4 (Абакан-Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15368/index.m3u8
-#EXTINF:0,Россия 24 +4 (Алтай, Дианэт)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15292/index.m3u8
-#EXTINF:0,Россия 24 +4 (Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15416/index.m3u8
-#EXTINF:0,Россия 24 +4 (Томск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15390/index.m3u8
-#EXTINF:0,Россия 24 +5 (Братск-Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15361/index.m3u8
-#EXTINF:0,Россия 24 +5 (Иркутск-Орион)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15358/index.m3u8
-#EXTINF:0,Россия 24 +7 (Владивосток)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15339/index.m3u8
-#EXTINF:0,360 Новости HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18038/index.m3u8
-#EXTINF:0,Россия РТР
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18042/index.m3u8
-#EXTINF:0,VF Счастливы Вместе
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9242/index.m3u8
-#EXTINF:0,VF Бесстыжие
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10075/index.m3u8
-#EXTINF:0,VF Два с половиной человека
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10062/index.m3u8
-#EXTINF:0,VF С новым годом!
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15524/index.m3u8
-#EXTINF:0,VF Ёлки
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14222/index.m3u8
-#EXTINF:0,VF Новогодний
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17035/index.m3u8
-#EXTINF:0,VF Гарри Поттер
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14230/index.m3u8
-#EXTINF:0,VF Карточный домик
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14221/index.m3u8
-#EXTINF:0,VF Секс в большом городе
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14224/index.m3u8
-#EXTINF:0,VF Теория большого взрыва
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15009/index.m3u8
-#EXTINF:0,VF Владимир Высоцкий
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10066/index.m3u8
-#EXTINF:0,Viju TV1000 Русское
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/101/index.m3u8
-#EXTINF:0,Ностальгия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/102/index.m3u8
-#EXTINF:0,СТС Love
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/103/index.m3u8
-#EXTINF:0,Киномикс
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/509/index.m3u8
-#EXTINF:0,Киносемья
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/125/index.m3u8
-#EXTINF:0,Родное Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/126/index.m3u8
-#EXTINF:0,Кинохит
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/516/index.m3u8
-#EXTINF:0,Наше Новое Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/517/index.m3u8
-#EXTINF:0,Кинокомедия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/145/index.m3u8
-#EXTINF:0,Индийское Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/146/index.m3u8
-#EXTINF:0,Киносерия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/148/index.m3u8
-#EXTINF:0,Русский Иллюзион
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/547/index.m3u8
-#EXTINF:0,Еврокино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/549/index.m3u8
-#EXTINF:0,Кинеко
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/550/index.m3u8
-#EXTINF:0,Сапфир
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/553/index.m3u8
-#EXTINF:0,Дом Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/154/index.m3u8
-#EXTINF:0,Мужское Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/164/index.m3u8
-#EXTINF:0,Русский бестселлер
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/905/index.m3u8
-#EXTINF:0,Русский роман
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/906/index.m3u8
-#EXTINF:0,Русский детектив
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/907/index.m3u8
-#EXTINF:0,Любимое Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/722/index.m3u8
-#EXTINF:0,Киносвидание
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/728/index.m3u8
-#EXTINF:0,Кино ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/732/index.m3u8
-#EXTINF:0,Русская Комедия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/733/index.m3u8
-#EXTINF:0,НТВ Хит
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/741/index.m3u8
-#EXTINF:0,НТВ Сериал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/744/index.m3u8
-#EXTINF:0,НСТ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/726/index.m3u8
-#EXTINF:0,Индия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/1001/index.m3u8
-#EXTINF:0,Мир Сериала
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/856/index.m3u8
-#EXTINF:0,Ретро
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2018/index.m3u8
-#EXTINF:0,Иллюзион+
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2038/index.m3u8
-#EXTINF:0,Феникс плюс Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2039/index.m3u8
-#EXTINF:0,Киноман
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2121/index.m3u8
-#EXTINF:0,Зал 1
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2568/index.m3u8
-#EXTINF:0,Зал 2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2569/index.m3u8
-#EXTINF:0,Зал 3
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2570/index.m3u8
-#EXTINF:0,Зал 4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2571/index.m3u8
-#EXTINF:0,Зал 5
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2572/index.m3u8
-#EXTINF:0,Зал 6
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2573/index.m3u8
-#EXTINF:0,Зал 7
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2574/index.m3u8
-#EXTINF:0,Зал 8
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2575/index.m3u8
-#EXTINF:0,Зал 9
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2576/index.m3u8
-#EXTINF:0,Зал 10
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2577/index.m3u8
-#EXTINF:0,Зал 11
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2578/index.m3u8
-#EXTINF:0,Зал 12
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2579/index.m3u8
-#EXTINF:0,Мосфильм. Золотая коллекция
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6392/index.m3u8
-#EXTINF:0,Премиальное HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7222/index.m3u8
-#EXTINF:0,Страшное HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7247/index.m3u8
-#EXTINF:0,VF Ужасы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10008/index.m3u8
-#EXTINF:0,VF Ужасы VHS
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10010/index.m3u8
-#EXTINF:0,VF Премьера
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10051/index.m3u8
-#EXTINF:0,VF Классика
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10053/index.m3u8
-#EXTINF:0,VF Комедия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10055/index.m3u8
-#EXTINF:0,VF Катастрофы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10080/index.m3u8
-#EXTINF:0,VF Военные
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10082/index.m3u8
-#EXTINF:0,VF Наша победа
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10083/index.m3u8
-#EXTINF:0,VF Мосфильм
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10084/index.m3u8
-#EXTINF:0,VF Фильмы СССР
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10085/index.m3u8
-#EXTINF:0,VF Мультфильмы СССР
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10086/index.m3u8
-#EXTINF:0,VF Боевик
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10087/index.m3u8
-#EXTINF:0,CineMan Мелодрама
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11008/index.m3u8
-#EXTINF:0,CineMan Ужасы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11010/index.m3u8
-#EXTINF:0,CineMan Комедия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11011/index.m3u8
-#EXTINF:0,CineMan РуКино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11013/index.m3u8
-#EXTINF:0,CineMan Сваты
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11014/index.m3u8
-#EXTINF:0,CineMan Катастрофы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15106/index.m3u8
-#EXTINF:0,CineMan Ментовские войны
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16063/index.m3u8
-#EXTINF:0,CineMan ПёС
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16064/index.m3u8
-#EXTINF:0,CineMan Лесник
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16065/index.m3u8
-#EXTINF:0,Кинозал! Интерны ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11060/index.m3u8
-#EXTINF:0,Кинозал! СССР
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11061/index.m3u8
-#EXTINF:0,Кинозал! Сваты
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11062/index.m3u8
-#EXTINF:0,Кинозал! Универ ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11063/index.m3u8
-#EXTINF:0,KBC-Light сериал RU
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11078/index.m3u8
-#EXTINF:0,KBC-Russian Комедия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11081/index.m3u8
-#EXTINF:0,KBC-Легендарное
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11083/index.m3u8
-#EXTINF:0,KBC-Видак
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11084/index.m3u8
-#EXTINF:0,KBC-ГАЙ Ritchie & Tarantino
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11085/index.m3u8
-#EXTINF:0,KBC-Драма tic
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11086/index.m3u8
-#EXTINF:0,KBC-Кинотеатр
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11087/index.m3u8
-#EXTINF:0,KBC-Кошмарное
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11088/index.m3u8
-#EXTINF:0,KBC-НАШ ROCK
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11089/index.m3u8
-#EXTINF:0,KBC-Союз МУЛЬТZAL
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11090/index.m3u8
-#EXTINF:0,KBC-Страна СССР
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11091/index.m3u8
-#EXTINF:0,KBC-Криминальный Serial
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11092/index.m3u8
-#EXTINF:0,KBC-Шпионское
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11093/index.m3u8
-#EXTINF:0,VF Оскар
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11122/index.m3u8
-#EXTINF:0,VF Малыш
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11123/index.m3u8
-#EXTINF:0,TOP Великолепный Век HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13001/index.m3u8
-#EXTINF:0,MM USSR Комедия HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13019/index.m3u8
-#EXTINF:0,MM USSR Мультфильм HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13020/index.m3u8
-#EXTINF:0,MM USSR Сказки HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13021/index.m3u8
-#EXTINF:0,MM USSR Фантастика HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13022/index.m3u8
-#EXTINF:0,MM Агата Кристи HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13024/index.m3u8
-#EXTINF:0,MM Грайндхаус HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13025/index.m3u8
-#EXTINF:0,MM Боевик Classic HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13027/index.m3u8
-#EXTINF:0,MM Боевик HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13028/index.m3u8
-#EXTINF:0,MM Вестерн HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13029/index.m3u8
-#EXTINF:0,MM Воронины HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13031/index.m3u8
-#EXTINF:0,MM Затмение HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13032/index.m3u8
-#EXTINF:0,MM История HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13033/index.m3u8
-#EXTINF:0,MM Катастрофа HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13034/index.m3u8
-#EXTINF:0,MM Квартирник HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13035/index.m3u8
-#EXTINF:0,MM Киберпанк HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13036/index.m3u8
-#EXTINF:0,MM Комедия Classic HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13037/index.m3u8
-#EXTINF:0,MM Комедия HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13038/index.m3u8
-#EXTINF:0,MM Криминал HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13039/index.m3u8
-#EXTINF:0,MM Крутые 90-е HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13040/index.m3u8
-#EXTINF:0,MM Кунг-Фу HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13041/index.m3u8
-#EXTINF:0,MM Мифология HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13044/index.m3u8
-#EXTINF:0,MM Нуар HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13045/index.m3u8
-#EXTINF:0,MM Ситком 2.0 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13046/index.m3u8
-#EXTINF:0,MM Погружение HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13047/index.m3u8
-#EXTINF:0,MM Приключения HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13048/index.m3u8
-#EXTINF:0,MM Полицейский с Рублёвки HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13049/index.m3u8
-#EXTINF:0,MM Роскино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13050/index.m3u8
-#EXTINF:0,MM Сваты HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13051/index.m3u8
-#EXTINF:0,MM Ситком HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13052/index.m3u8
-#EXTINF:0,MM Скорость HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13053/index.m3u8
-#EXTINF:0,MM Спорт HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13054/index.m3u8
-#EXTINF:0,MM Стивен Кинг HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13055/index.m3u8
-#EXTINF:0,MM Супергерои HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13056/index.m3u8
-#EXTINF:0,MM Триллер HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13058/index.m3u8
-#EXTINF:0,MM Ужастик HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13059/index.m3u8
-#EXTINF:0,MM USSR Приключения HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13060/index.m3u8
-#EXTINF:0,MM Синематограф HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13061/index.m3u8
-#EXTINF:0,MM Фантастика HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13062/index.m3u8
-#EXTINF:0,MM Фобия HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13063/index.m3u8
-#EXTINF:0,MM USSR Детектив HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13096/index.m3u8
-#EXTINF:0,MM Семейный 1 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13097/index.m3u8
-#EXTINF:0,MM Семейный 2 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13098/index.m3u8
-#EXTINF:0,MM Ужасы HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13099/index.m3u8
-#EXTINF:0,MM Ужасы Classic HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14128/index.m3u8
-#EXTINF:0,MM Драма HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16086/index.m3u8
-#EXTINF:0,VF Сваты
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13080/index.m3u8
-#EXTINF:0,VF Солдаты
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13081/index.m3u8
-#EXTINF:0,VF Тайны следствия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13082/index.m3u8
-#EXTINF:0,VF Воронины
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13083/index.m3u8
-#EXTINF:0,VF Универ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13084/index.m3u8
-#EXTINF:0,VF След
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13086/index.m3u8
-#EXTINF:0,VF Сериал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13087/index.m3u8
-#EXTINF:0,VF Мыльные оперы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13088/index.m3u8
-#EXTINF:0,VF Индия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13090/index.m3u8
-#EXTINF:0,VF История
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13091/index.m3u8
-#EXTINF:0,VF Криминал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13093/index.m3u8
-#EXTINF:0,VF Клиника
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/13094/index.m3u8
-#EXTINF:0,VF Луи де Фюнес
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17000/index.m3u8
-#EXTINF:0,VF Чернобыль
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17001/index.m3u8
-#EXTINF:0,VF Сверхъестественное
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17003/index.m3u8
-#EXTINF:0,VF Леонид Гайдай
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17004/index.m3u8
-#EXTINF:0,VF Американская история ужасов
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17005/index.m3u8
-#EXTINF:0,VF Друзья
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17006/index.m3u8
-#EXTINF:0,VF СашаТаня
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17008/index.m3u8
-#EXTINF:0,VF Джеки Чан
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17009/index.m3u8
-#EXTINF:0,VF Наша Раша
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17010/index.m3u8
-#EXTINF:0,VF Привет из 90х
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17011/index.m3u8
-#EXTINF:0,VF Эльдар Рязанов
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17012/index.m3u8
-#EXTINF:0,VF Универ новая общага
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17013/index.m3u8
-#EXTINF:0,VF Ходячие мертвецы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17014/index.m3u8
-#EXTINF:0,VF Реальные пацаны
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17015/index.m3u8
-#EXTINF:0,VF Доктор Хаус
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17016/index.m3u8
-#EXTINF:0,VF Без цензуры
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17017/index.m3u8
-#EXTINF:0,VF Городок
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18097/index.m3u8
-#EXTINF:0,VF Игра престолов
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18119/index.m3u8
-#EXTINF:0,VF Одесская киностудия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18120/index.m3u8
-#EXTINF:0,VF Ленфильм
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18121/index.m3u8
-#EXTINF:0,VF Киностудия им. Горького
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18122/index.m3u8
-#EXTINF:0,VF Рижская киностудия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18123/index.m3u8
-#EXTINF:0,VF Свердловская киностудия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18124/index.m3u8
-#EXTINF:0,VF Беларусьфильм
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18125/index.m3u8
-#EXTINF:0,VF Однажды в России
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19286/index.m3u8
-#EXTINF:0,Yosso TV Русские Фильмы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14174/index.m3u8
-#EXTINF:0,Yosso TV Советские Фильмы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14175/index.m3u8
-#EXTINF:0,Yosso TV New Кино
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14177/index.m3u8
-#EXTINF:0,Yosso TV Трагичное
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14219/index.m3u8
-#EXTINF:0,Yosso TV Забавное
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14234/index.m3u8
-#EXTINF:0,Yosso TV Ковбойское
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14235/index.m3u8
-#EXTINF:0,Yosso TV Мелодрама
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19434/index.m3u8
-#EXTINF:0,Dosug TV СССР HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14218/index.m3u8
-#EXTINF:0,Dosug TV Ходячие мертвецы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14226/index.m3u8
-#EXTINF:0,Dosug TV Сериал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14227/index.m3u8
-#EXTINF:0,Dosug TV Сваты
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14228/index.m3u8
-#EXTINF:0,Твое ТВ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14229/index.m3u8
-#EXTINF:0,SKY HIGH ЧБУ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16142/index.m3u8
-#EXTINF:0,Liberty Ужасы 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15088/index.m3u8
-#EXTINF:0,Liberty Триллер 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15089/index.m3u8
-#EXTINF:0,Liberty Короткометражное FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15091/index.m3u8
-#EXTINF:0,Liberty Мелодрамы FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15095/index.m3u8
-#EXTINF:0,Liberty Боевики FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15096/index.m3u8
-#EXTINF:0,Liberty Кино Микс 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15110/index.m3u8
-#EXTINF:0,Liberty Симпсоны FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15111/index.m3u8
-#EXTINF:0,Liberty Сваты FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15164/index.m3u8
-#EXTINF:0,Liberty Комедии FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16054/index.m3u8
-#EXTINF:0,Liberty Сериалы FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16055/index.m3u8
-#EXTINF:0,Liberty Кино ENG 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17060/index.m3u8
-#EXTINF:0,Liberty Мульт ENG 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17061/index.m3u8
-#EXTINF:0,Liberty РусФильм 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18046/index.m3u8
-#EXTINF:0,Liberty Мульт 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18051/index.m3u8
-#EXTINF:0,Liberty Индия 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18160/index.m3u8
-#EXTINF:0,Liberty Куб 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18161/index.m3u8
-#EXTINF:0,Liberty Семейный 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18178/index.m3u8
-#EXTINF:0,CineMan Скорая Помощь
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15100/index.m3u8
-#EXTINF:0,CineMan Симпсоны
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15101/index.m3u8
-#EXTINF:0,Премьера Трейлеры
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16009/index.m3u8
-#EXTINF:0,Видеокассета VHS
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16049/index.m3u8
-#EXTINF:0,KLI СССР HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18175/index.m3u8
-#EXTINF:0,VB Российские Сериалы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18043/index.m3u8
-#EXTINF:0,Кино 1 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18069/index.m3u8
-#EXTINF:0,Кино 2 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18070/index.m3u8
-#EXTINF:0,Кино 1 International
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18071/index.m3u8
-#EXTINF:0,Военное кино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18072/index.m3u8
-#EXTINF:0,Детское кино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18073/index.m3u8
-#EXTINF:0,Детское кино International
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18074/index.m3u8
-#EXTINF:0,Кинозал 1
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18126/index.m3u8
-#EXTINF:0,Кинозал 2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18127/index.m3u8
-#EXTINF:0,Кинозал 3
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18128/index.m3u8
-#EXTINF:0,Кинозал 4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18129/index.m3u8
-#EXTINF:0,Кинозал 5
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18130/index.m3u8
-#EXTINF:0,Кинозал 6
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18131/index.m3u8
-#EXTINF:0,Кинозал 7
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18132/index.m3u8
-#EXTINF:0,Кинозал 8
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18133/index.m3u8
-#EXTINF:0,Кинозал 9
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18134/index.m3u8
-#EXTINF:0,Кинозал 10
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18135/index.m3u8
-#EXTINF:0,Кинозал 11
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18136/index.m3u8
-#EXTINF:0,Кинозал 12
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18137/index.m3u8
-#EXTINF:0,Миллет HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19258/index.m3u8
-#EXTINF:0,VF Музыкальный Новый год!
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16140/index.m3u8
-#EXTINF:0,Муз ТВ +4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6036/index.m3u8
-#EXTINF:0,МУЗ-ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/116/index.m3u8
-#EXTINF:0,Bridge Русский Хит
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/120/index.m3u8
-#EXTINF:0,Bridge Шлягер
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10038/index.m3u8
-#EXTINF:0,Музыка Первого
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/155/index.m3u8
-#EXTINF:0,ТНТ Music
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/710/index.m3u8
-#EXTINF:0,Шансон ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/859/index.m3u8
-#EXTINF:0,Ля-минор ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2043/index.m3u8
-#EXTINF:0,Курай TV
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2061/index.m3u8
-#EXTINF:0,о2тв
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2068/index.m3u8
-#EXTINF:0,МузСоюз
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2137/index.m3u8
-#EXTINF:0,Жар Птица
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2142/index.m3u8
-#EXTINF:0,VF Легенды Ретро ФМ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10067/index.m3u8
-#EXTINF:0,Z! Musiс HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14138/index.m3u8
-#EXTINF:0,Первый музыкальный
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14143/index.m3u8
-#EXTINF:0,Страна FM HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14152/index.m3u8
-#EXTINF:0,VB Русская Попса 80х-90х
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14155/index.m3u8
-#EXTINF:0,Новое радио FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14162/index.m3u8
-#EXTINF:0,Илья ТВ Алла Пугачёва HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14237/index.m3u8
-#EXTINF:0,Илья ТВ Наш Сериал
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16154/index.m3u8
-#EXTINF:0,Муз ТВ +3 (Омск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15441/index.m3u8
-#EXTINF:0,Муз ТВ +0 (Элиста)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15461/index.m3u8
-#EXTINF:0,VF Музыка
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15512/index.m3u8
-#EXTINF:0,VF Караоке
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15518/index.m3u8
-#EXTINF:0,VF Шансон
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15519/index.m3u8
-#EXTINF:0,VF Музсоюз
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15521/index.m3u8
-#EXTINF:0,VF Хит-парад
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17036/index.m3u8
-#EXTINF:0,VF Русский рок
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17037/index.m3u8
-#EXTINF:0,Радио Шансон тв HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16036/index.m3u8
-#EXTINF:0,Liberty Микс Music FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16070/index.m3u8
-#EXTINF:0,Радио ХИТ ОРС HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17048/index.m3u8
-#EXTINF:0,Музыка 1 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18077/index.m3u8
-#EXTINF:0,Музыка 1 International HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18078/index.m3u8
-#EXTINF:0,Музыка 2 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18079/index.m3u8
-#EXTINF:0,Музыка 2 International
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18080/index.m3u8
-#EXTINF:0,Музыка Кино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18081/index.m3u8
-#EXTINF:0,Музыка Кино International
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18082/index.m3u8
-#EXTINF:0,Балет Опера HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18083/index.m3u8
-#EXTINF:0,Еда
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6009/index.m3u8
-#EXTINF:0,Еда Премиум
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/862/index.m3u8
-#EXTINF:0,78 Канал Санкт-Петербург
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6144/index.m3u8
-#EXTINF:0,Моя Планета
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/117/index.m3u8
-#EXTINF:0,Славянский Мир
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14013/index.m3u8
-#EXTINF:0,История
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/111/index.m3u8
-#EXTINF:0,Совершенно секретно
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/121/index.m3u8
-#EXTINF:0,Россия-Культура
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/505/index.m3u8
-#EXTINF:0,Доктор
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/512/index.m3u8
-#EXTINF:0,Авто 24
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/538/index.m3u8
-#EXTINF:0,Авто Плюс
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/151/index.m3u8
-#EXTINF:0,Кухня ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/152/index.m3u8
-#EXTINF:0,Время
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/552/index.m3u8
-#EXTINF:0,Домашние Животные
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/158/index.m3u8
-#EXTINF:0,Точка отрыва
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/159/index.m3u8
-#EXTINF:0,Надежда
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2153/index.m3u8
-#EXTINF:0,Бобёр
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/725/index.m3u8
-#EXTINF:0,Зоопарк
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/731/index.m3u8
-#EXTINF:0,Моя Стихия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/742/index.m3u8
-#EXTINF:0,Усадьба
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/532/index.m3u8
-#EXTINF:0,Дикий
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/847/index.m3u8
-#EXTINF:0,Поехали!
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/135/index.m3u8
-#EXTINF:0,Охота и рыбалка
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2019/index.m3u8
-#EXTINF:0,ЕГЭ ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2020/index.m3u8
-#EXTINF:0,365 дней ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2040/index.m3u8
-#EXTINF:0,Телепутешествия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2051/index.m3u8
-#EXTINF:0,Тонус ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2054/index.m3u8
-#EXTINF:0,Тайна
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2059/index.m3u8
-#EXTINF:0,Нано ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2081/index.m3u8
-#EXTINF:0,Оружие
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2087/index.m3u8
-#EXTINF:0,Зоо ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2100/index.m3u8
-#EXTINF:0,Живая Планета
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2101/index.m3u8
-#EXTINF:0,Наша тема
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2118/index.m3u8
-#EXTINF:0,Пёс и Ко
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2123/index.m3u8
-#EXTINF:0,Наука HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2155/index.m3u8
-#EXTINF:0,Кто Куда
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6397/index.m3u8
-#EXTINF:0,Загородная Жизнь HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7348/index.m3u8
-#EXTINF:0,Liberty Авто Гир FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15109/index.m3u8
-#EXTINF:0,Мир Вокруг HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15219/index.m3u8
-#EXTINF:0,VF Авто
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15511/index.m3u8
-#EXTINF:0,VF Охота
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15513/index.m3u8
-#EXTINF:0,VF Домашний повар
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15514/index.m3u8
-#EXTINF:0,VF Путешествия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15515/index.m3u8
-#EXTINF:0,VF Рыбалка
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16138/index.m3u8
-#EXTINF:0,VF Стройка
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16139/index.m3u8
-#EXTINF:0,Твтур TV
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16008/index.m3u8
-#EXTINF:0,Дайвинг TV HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16012/index.m3u8
-#EXTINF:0,Вкусное TV HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16013/index.m3u8
-#EXTINF:0,MM Микромир HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18193/index.m3u8
-#EXTINF:0,MM Макромир HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18194/index.m3u8
-#EXTINF:0,MM Мегамир HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18195/index.m3u8
-#EXTINF:0,Рыболов HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19254/index.m3u8
-#EXTINF:0,MM Открытия HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19415/index.m3u8
-#EXTINF:0,VF Союзмультфильм
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14238/index.m3u8
-#EXTINF:0,VF Ералаш
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14163/index.m3u8
-#EXTINF:0,ТипТоп HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14007/index.m3u8
-#EXTINF:0,Детский мир
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/543/index.m3u8
-#EXTINF:0,Карусель
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/156/index.m3u8
-#EXTINF:0,Мульт
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/909/index.m3u8
-#EXTINF:0,О!
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/727/index.m3u8
-#EXTINF:0,Уникум
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5056/index.m3u8
-#EXTINF:0,В гостях у сказки
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/737/index.m3u8
-#EXTINF:0,Карусель (+3)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/740/index.m3u8
-#EXTINF:0,Мультимузыка
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/749/index.m3u8
-#EXTINF:0,СуперГерои
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/1041/index.m3u8
-#EXTINF:0,Радость моя
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/853/index.m3u8
-#EXTINF:0,Рыжий
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2052/index.m3u8
-#EXTINF:0,Капитан Фантастика
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2098/index.m3u8
-#EXTINF:0,Тамыр
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2109/index.m3u8
-#EXTINF:0,Смайлик ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2157/index.m3u8
-#EXTINF:0,Мультиландия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5055/index.m3u8
-#EXTINF:0,Кроха ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11066/index.m3u8
-#EXTINF:0,Жара kids HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14147/index.m3u8
-#EXTINF:0,Сказки Зайки
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14150/index.m3u8
-#EXTINF:0,Yosso TV Союзмульт
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14178/index.m3u8
-#EXTINF:0,Yosso TV Наше Детское
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19433/index.m3u8
-#EXTINF:0,Рыжий (Сурдоперевод)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15280/index.m3u8
-#EXTINF:0,Карусель +7 (Владивосток)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15340/index.m3u8
-#EXTINF:0,Карусель +3 (Омск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15436/index.m3u8
-#EXTINF:0,Карусель +7
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15442/index.m3u8
-#EXTINF:0,Карусель +0 (Элиста)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15453/index.m3u8
-#EXTINF:0,VF Мультуб
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15520/index.m3u8
-#EXTINF:0,VF Новогодние мультфильмы
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15523/index.m3u8
-#EXTINF:0,VF Скуби-Ду
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17007/index.m3u8
-#EXTINF:0,Любимое ТВ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16007/index.m3u8
-#EXTINF:0,VF КВН
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14170/index.m3u8
-#EXTINF:0,VF Концерты
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14159/index.m3u8
-#EXTINF:0,Солнце
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/872/index.m3u8
-#EXTINF:0,ТНТ4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/104/index.m3u8
-#EXTINF:0,ТНТ4 +0 (Тамбов)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15401/index.m3u8
-#EXTINF:0,Жара
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/105/index.m3u8
-#EXTINF:0,ТНТ (+2)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/717/index.m3u8
-#EXTINF:0,НТВ Стиль
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/745/index.m3u8
-#EXTINF:0,Суббота
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/826/index.m3u8
-#EXTINF:0,Драйв
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2021/index.m3u8
-#EXTINF:0,Мужской
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2047/index.m3u8
-#EXTINF:0,Анекдот ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5034/index.m3u8
-#EXTINF:0,Театр
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2431/index.m3u8
-#EXTINF:0,ТНТ HD Orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7251/index.m3u8
-#EXTINF:0,НАЗАД В 90-e
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11067/index.m3u8
-#EXTINF:0,Перец International
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15227/index.m3u8
-#EXTINF:0,СТС International
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15228/index.m3u8
-#EXTINF:0,ТНТ4 +2 (Уфа)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15310/index.m3u8
-#EXTINF:0,VB ОСП-Cтудия
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16004/index.m3u8
-#EXTINF:0,VB Осторожно Модерн
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16005/index.m3u8
-#EXTINF:0,Бьюти TV
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16010/index.m3u8
-#EXTINF:0,Релакс TV
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16011/index.m3u8
-#EXTINF:0,VF Юмор 18+
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/16137/index.m3u8
-#EXTINF:0,VF Уральские пельмени
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18198/index.m3u8
-#EXTINF:0,VF Кухня
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18199/index.m3u8
-#EXTINF:0,VF Баня
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/18200/index.m3u8
-#EXTINF:0,Танцуй!
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14023/index.m3u8
-#EXTINF:0,МАТЧ! +4 (Алтай, Дианэт)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15289/index.m3u8
-#EXTINF:0,МАТЧ! +3 (Омск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15432/index.m3u8
-#EXTINF:0,Матч! Страна
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/107/index.m3u8
-#EXTINF:0,Матч +2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6012/index.m3u8
-#EXTINF:0,Матч +4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6023/index.m3u8
-#EXTINF:0,Матч +8
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6052/index.m3u8
-#EXTINF:0,Матч! Планета
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/123/index.m3u8
-#EXTINF:0,Матч! Футбол 1
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/124/index.m3u8
-#EXTINF:0,Матч! Футбол 3
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/522/index.m3u8
-#EXTINF:0,Матч! Арена
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/528/index.m3u8
-#EXTINF:0,Матч! Игра
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/529/index.m3u8
-#EXTINF:0,Матч! Футбол 2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/530/index.m3u8
-#EXTINF:0,Матч! Премьер
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/531/index.m3u8
-#EXTINF:0,Матч ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/535/index.m3u8
-#EXTINF:0,Матч! Боец
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/150/index.m3u8
-#EXTINF:0,Бокс ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/870/index.m3u8
-#EXTINF:0,Моторспорт ТВ
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2145/index.m3u8
-#EXTINF:0,Старт
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2154/index.m3u8
-#EXTINF:0,Футбол
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5050/index.m3u8
-#EXTINF:0,Окко Спорт HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6554/index.m3u8
-#EXTINF:0,Наш Спорт 1
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7360/index.m3u8
-#EXTINF:0,Наш Спорт 2
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7361/index.m3u8
-#EXTINF:0,Наш Спорт 3
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7362/index.m3u8
-#EXTINF:0,Наш Спорт 4
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7363/index.m3u8
-#EXTINF:0,Наш Спорт 5
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7364/index.m3u8
-#EXTINF:0,Мир Баскетбола
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10033/index.m3u8
-#EXTINF:0,Хоккейный HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10039/index.m3u8
-#EXTINF:0,Спортивный HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10057/index.m3u8
-#EXTINF:0,Футбольный HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10058/index.m3u8
-#EXTINF:0,Живи Активно HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15143/index.m3u8
-#EXTINF:0,МАТЧ! +2 (Уфа)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15307/index.m3u8
-#EXTINF:0,МАТЧ! +0 (Липецк)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15314/index.m3u8
-#EXTINF:0,МАТЧ! +7 (Владивосток)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15335/index.m3u8
-#EXTINF:0,МАТЧ! +4 (Томск)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15387/index.m3u8
-#EXTINF:0,МАТЧ! +0 (Белгород)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15409/index.m3u8
-#EXTINF:0,МАТЧ! +0 (Элиста)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15448/index.m3u8
-#EXTINF:0,Удар HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19246/index.m3u8
-#EXTINF:0,Первый канал HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15131/index.m3u8
-#EXTINF:0,Сочи 24 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9040/index.m3u8
-#EXTINF:0,Криминальное HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14033/index.m3u8
-#EXTINF:0,Чижик HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14034/index.m3u8
-#EXTINF:0,Большой Эфир HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14012/index.m3u8
-#EXTINF:0,Fashion TV Россия HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/14014/index.m3u8
-#EXTINF:0,Россия 1 HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15133/index.m3u8
-#EXTINF:0,НТВ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/213/index.m3u8
-#EXTINF:0,Кинопремьера HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/224/index.m3u8
-#EXTINF:0,Остросюжетное HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/904/index.m3u8
-#EXTINF:0,Дом Кино Премиум HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/911/index.m3u8
-#EXTINF:0,СТС HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6303/index.m3u8
-#EXTINF:0,Комедийное HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/912/index.m3u8
-#EXTINF:0,Душевное кино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/914/index.m3u8
-#EXTINF:0,Наше HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/915/index.m3u8
-#EXTINF:0,Охотник и Рыболов HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/917/index.m3u8
-#EXTINF:0,ТНТ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/237/index.m3u8
-#EXTINF:0,Настоящее время
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/986/index.m3u8
-#EXTINF:0,Первый космический HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/908/index.m3u8
-#EXTINF:0,Приключения HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/920/index.m3u8
-#EXTINF:0,СТС Kids HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2001/index.m3u8
-#EXTINF:0,Дикая охота HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2004/index.m3u8
-#EXTINF:0,Дикая рыбалка HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2005/index.m3u8
-#EXTINF:0,Большая Азия HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2009/index.m3u8
-#EXTINF:0,Рен ТВ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2024/index.m3u8
-#EXTINF:0,Киноужас HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2056/index.m3u8
-#EXTINF:0,Живая природа HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2074/index.m3u8
-#EXTINF:0,В мире животных HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2089/index.m3u8
-#EXTINF:0,Глазами Туриста HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2104/index.m3u8
-#EXTINF:0,Наше любимое HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2106/index.m3u8
-#EXTINF:0,БСТ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2115/index.m3u8
-#EXTINF:0,Загородный int HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2124/index.m3u8
-#EXTINF:0,Диалоги о рыбалке HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2394/index.m3u8
-#EXTINF:0,Пятница! HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5031/index.m3u8
-#EXTINF:0,ТВ3 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5033/index.m3u8
-#EXTINF:0,Арсенал HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5044/index.m3u8
-#EXTINF:0,Победа HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5052/index.m3u8
-#EXTINF:0,Романтичное HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5053/index.m3u8
-#EXTINF:0,День Победы HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5054/index.m3u8
-#EXTINF:0,Про Любовь HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2430/index.m3u8
-#EXTINF:0,Сочи HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2433/index.m3u8
-#EXTINF:0,Наш Кинопоказ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2434/index.m3u8
-#EXTINF:0,Блокбастер HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2436/index.m3u8
-#EXTINF:0,Хит HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2438/index.m3u8
-#EXTINF:0,Кинопоказ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2439/index.m3u8
-#EXTINF:0,Наше Мужское HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2440/index.m3u8
-#EXTINF:0,Камеди HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/2441/index.m3u8
-#EXTINF:0,Шокирующее HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/6299/index.m3u8
-#EXTINF:0,Матч! Игра HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10014/index.m3u8
-#EXTINF:0,Матч! Футбол 1 HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10015/index.m3u8
-#EXTINF:0,Матч! Футбол 3 HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10016/index.m3u8
-#EXTINF:0,Премиальное HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10017/index.m3u8
-#EXTINF:0,Матч ТВ HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10020/index.m3u8
-#EXTINF:0,Матч! Премьер HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10021/index.m3u8
-#EXTINF:0,ТНТ HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10024/index.m3u8
-#EXTINF:0,Матч! Футбол 2 HD 50
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10027/index.m3u8
-#EXTINF:0,Девятая Волна HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10071/index.m3u8
-#EXTINF:0,BCU Кинозал Premiere 1 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11015/index.m3u8
-#EXTINF:0,BCU Кинозал Premiere 2 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11016/index.m3u8
-#EXTINF:0,BCU Кинозал Premiere 3 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11017/index.m3u8
-#EXTINF:0,BCU СССР HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11026/index.m3u8
-#EXTINF:0,BCU Сваты HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11047/index.m3u8
-#EXTINF:0,Весёлая Карусель HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11057/index.m3u8
-#EXTINF:0,Ералаш HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11058/index.m3u8
-#EXTINF:0,Кинозал! VHS HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11059/index.m3u8
-#EXTINF:0,Кинозал! ХИТ HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11064/index.m3u8
-#EXTINF:0,Космо HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11065/index.m3u8
-#EXTINF:0,Страх HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11069/index.m3u8
-#EXTINF:0,Фантастика HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11070/index.m3u8
-#EXTINF:0,РуКино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11096/index.m3u8
-#EXTINF:0,Илья ТВ Кино HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11103/index.m3u8
-#EXTINF:0,Илья ТВ Микс HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11104/index.m3u8
-#EXTINF:0,Илья ТВ Музыка HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11105/index.m3u8
-#EXTINF:0,Илья ТВ Наше HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11106/index.m3u8
-#EXTINF:0,Наш Спорт 10 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15149/index.m3u8
-#EXTINF:0,Наш Спорт 11 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15150/index.m3u8
-#EXTINF:0,Наш Спорт 12 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15151/index.m3u8
-#EXTINF:0,Наш Спорт 13 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15152/index.m3u8
-#EXTINF:0,Наш Спорт 14 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15153/index.m3u8
-#EXTINF:0,Наш Спорт 15 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15154/index.m3u8
-#EXTINF:0,Наш Спорт 16 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15155/index.m3u8
-#EXTINF:0,Наш Спорт 17 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15156/index.m3u8
-#EXTINF:0,Наш Спорт 18 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15157/index.m3u8
-#EXTINF:0,Наш Спорт 19 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15158/index.m3u8
-#EXTINF:0,Наш Спорт 20 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15159/index.m3u8
-#EXTINF:0,Наш Спорт 21 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15160/index.m3u8
-#EXTINF:0,Наш Спорт 22 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15161/index.m3u8
-#EXTINF:0,Наш Спорт 23 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15162/index.m3u8
-#EXTINF:0,Наш Спорт 24 HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15163/index.m3u8
-#EXTINF:0,Liberty Планета360 FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17026/index.m3u8
-#EXTINF:0,Liberty Бебимульт FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17027/index.m3u8
-#EXTINF:0,Liberty Занавес  HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17028/index.m3u8
-#EXTINF:0,Liberty Аниме FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17029/index.m3u8
-#EXTINF:0,Liberty Шоу FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/17030/index.m3u8
-#EXTINF:0,Liberty Планктон FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/20140/index.m3u8
-#EXTINF:0,KION Хит HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/20211/index.m3u8
-#EXTINF:0,Первый канал HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/7253/index.m3u8
-#EXTINF:0,Удар HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5067/index.m3u8
-#EXTINF:0,Матч! Футбол 3 HD 50 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5071/index.m3u8
-#EXTINF:0,Матч! Футбол 1 HD 50 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5072/index.m3u8
-#EXTINF:0,Дом Кино Премиум HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5082/index.m3u8
-#EXTINF:0,СТС HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9000/index.m3u8
-#EXTINF:0,Первый космический HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9049/index.m3u8
-#EXTINF:0,Рен ТВ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9002/index.m3u8
-#EXTINF:0,Шокирующее HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9004/index.m3u8
-#EXTINF:0,Кинопремьера HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9020/index.m3u8
-#EXTINF:0,Киноужас HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9033/index.m3u8
-#EXTINF:0,Русский роман HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9041/index.m3u8
-#EXTINF:0,Остросюжетное HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9044/index.m3u8
-#EXTINF:0,Наше HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9046/index.m3u8
-#EXTINF:0,Кино ТВ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9051/index.m3u8
-#EXTINF:0,Viju TV1000 Русское HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9059/index.m3u8
-#EXTINF:0,Наше любимое HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9062/index.m3u8
-#EXTINF:0,Еврокино HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9078/index.m3u8
-#EXTINF:0,Иллюзион+ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9079/index.m3u8
-#EXTINF:0,Русский Иллюзион HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9080/index.m3u8
-#EXTINF:0,Наш Кинопоказ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9086/index.m3u8
-#EXTINF:0,Блокбастер HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9087/index.m3u8
-#EXTINF:0,Наше Мужское HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9088/index.m3u8
-#EXTINF:0,Про Любовь HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9089/index.m3u8
-#EXTINF:0,Хит HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9090/index.m3u8
-#EXTINF:0,Камеди HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9091/index.m3u8
-#EXTINF:0,Кинопоказ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9092/index.m3u8
-#EXTINF:0,Приключения HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9007/index.m3u8
-#EXTINF:0,Живая природа HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9039/index.m3u8
-#EXTINF:0,Охотник и Рыболов HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9043/index.m3u8
-#EXTINF:0,В мире животных HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9048/index.m3u8
-#EXTINF:0,Моя Планета HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9050/index.m3u8
-#EXTINF:0,Глазами Туриста HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9061/index.m3u8
-#EXTINF:0,Трофей HD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9076/index.m3u8
-#EXTINF:0,Дикая охота HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9081/index.m3u8
-#EXTINF:0,Дикая рыбалка HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9082/index.m3u8
-#EXTINF:0,Наука HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9084/index.m3u8
-#EXTINF:0,Матч! Арена HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9010/index.m3u8
-#EXTINF:0,Конный Мир HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9055/index.m3u8
-#EXTINF:0,Старт HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9083/index.m3u8
-#EXTINF:0,НТВ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9028/index.m3u8
-#EXTINF:0,Мульт HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9037/index.m3u8
-#EXTINF:0,Уникум HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9077/index.m3u8
-#EXTINF:0,СТС Kids HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9063/index.m3u8
-#EXTINF:0,ТВЦ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9095/index.m3u8
-#EXTINF:0,Пятый канал orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9096/index.m3u8
-#EXTINF:0,Звезда orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9098/index.m3u8
-#EXTINF:0,СТС Love orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9099/index.m3u8
-#EXTINF:0,ОТР orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9100/index.m3u8
-#EXTINF:0,Че orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9101/index.m3u8
-#EXTINF:0,Домашний orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9104/index.m3u8
-#EXTINF:0,Ностальгия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9106/index.m3u8
-#EXTINF:0,Ю ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9107/index.m3u8
-#EXTINF:0,КВН ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9108/index.m3u8
-#EXTINF:0,Сарафан orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9109/index.m3u8
-#EXTINF:0,Точка ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9110/index.m3u8
-#EXTINF:0,СПАС orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9111/index.m3u8
-#EXTINF:0,Здоровое ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9113/index.m3u8
-#EXTINF:0,Психология 21 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9114/index.m3u8
-#EXTINF:0,Успех orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9115/index.m3u8
-#EXTINF:0,Кто есть кто orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9116/index.m3u8
-#EXTINF:0,Открытый мир orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9117/index.m3u8
-#EXTINF:0,РЖД ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9118/index.m3u8
-#EXTINF:0,Красная линия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9119/index.m3u8
-#EXTINF:0,ЛДПР ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9120/index.m3u8
-#EXTINF:0,Хузур ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9121/index.m3u8
-#EXTINF:0,Дождь orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9122/index.m3u8
-#EXTINF:0,ТБН orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9123/index.m3u8
-#EXTINF:0,Вместе-РФ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9124/index.m3u8
-#EXTINF:0,Киномикс orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9126/index.m3u8
-#EXTINF:0,Родное Кино orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9127/index.m3u8
-#EXTINF:0,Кинохит orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9128/index.m3u8
-#EXTINF:0,Индийское Кино orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9131/index.m3u8
-#EXTINF:0,Киносерия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9132/index.m3u8
-#EXTINF:0,Дом Кино orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9136/index.m3u8
-#EXTINF:0,Мужское Кино HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9138/index.m3u8
-#EXTINF:0,Русский бестселлер orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9141/index.m3u8
-#EXTINF:0,Русский детектив orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9142/index.m3u8
-#EXTINF:0,Русская Комедия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9144/index.m3u8
-#EXTINF:0,НТВ Хит orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9146/index.m3u8
-#EXTINF:0,НТВ Сериал orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9147/index.m3u8
-#EXTINF:0,НСТ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9148/index.m3u8
-#EXTINF:0,Индия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9149/index.m3u8
-#EXTINF:0,Ретро orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9152/index.m3u8
-#EXTINF:0,Феникс плюс Кино orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9153/index.m3u8
-#EXTINF:0,Киноман orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9154/index.m3u8
-#EXTINF:0,Мосфильм. Золотая коллекция orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9156/index.m3u8
-#EXTINF:0,Матч! Страна orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9157/index.m3u8
-#EXTINF:0,Матч! Боец orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9159/index.m3u8
-#EXTINF:0,Бокс ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9162/index.m3u8
-#EXTINF:0,Драйв orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9163/index.m3u8
-#EXTINF:0,ЖИВИ! orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9164/index.m3u8
-#EXTINF:0,Музыка Первого orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9166/index.m3u8
-#EXTINF:0,МУЗ-ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9169/index.m3u8
-#EXTINF:0,МузСоюз orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9171/index.m3u8
-#EXTINF:0,Шансон ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9173/index.m3u8
-#EXTINF:0,Ля-минор ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9174/index.m3u8
-#EXTINF:0,Bridge Русский Хит orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9176/index.m3u8
-#EXTINF:0,Жара orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9177/index.m3u8
-#EXTINF:0,ТНТ Music orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9178/index.m3u8
-#EXTINF:0,Детский мир orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9184/index.m3u8
-#EXTINF:0,Карусель orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9186/index.m3u8
-#EXTINF:0,О! orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9190/index.m3u8
-#EXTINF:0,СуперГерои orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9193/index.m3u8
-#EXTINF:0,Радость моя orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9194/index.m3u8
-#EXTINF:0,Рыжий orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9195/index.m3u8
-#EXTINF:0,Капитан Фантастика orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9196/index.m3u8
-#EXTINF:0,Смайлик ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9199/index.m3u8
-#EXTINF:0,Мультиландия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9200/index.m3u8
-#EXTINF:0,Россия 1 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9202/index.m3u8
-#EXTINF:0,ТВ3 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9206/index.m3u8
-#EXTINF:0,Пятница! orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9207/index.m3u8
-#EXTINF:0,ТНТ4 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9208/index.m3u8
-#EXTINF:0,Три ангела orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9210/index.m3u8
-#EXTINF:0,Мир orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9211/index.m3u8
-#EXTINF:0,Загородный orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9212/index.m3u8
-#EXTINF:0,РБК orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9213/index.m3u8
-#EXTINF:0,Мир 24 HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9214/index.m3u8
-#EXTINF:0,Euronews Россия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9215/index.m3u8
-#EXTINF:0,Известия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9216/index.m3u8
-#EXTINF:0,Москва 24 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9218/index.m3u8
-#EXTINF:0,Центральное телевидение orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9222/index.m3u8
-#EXTINF:0,CGTN Русский orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9223/index.m3u8
-#EXTINF:0,Дорама HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9224/index.m3u8
-#EXTINF:0,Победа orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9226/index.m3u8
-#EXTINF:0,Киносемья HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9228/index.m3u8
-#EXTINF:0,Наше Новое Кино orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9230/index.m3u8
-#EXTINF:0,Кинокомедия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9231/index.m3u8
-#EXTINF:0,Киносвидание orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9238/index.m3u8
-#EXTINF:0,Матч! Премьер orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9246/index.m3u8
-#EXTINF:0,Футбол orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9251/index.m3u8
-#EXTINF:0,Курай TV orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9252/index.m3u8
-#EXTINF:0,о2тв HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9254/index.m3u8
-#EXTINF:0,Мультимузыка orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9262/index.m3u8
-#EXTINF:0,В гостях у сказки orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9263/index.m3u8
-#EXTINF:0,Большая Азия HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9267/index.m3u8
-#EXTINF:0,Загородный int HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9268/index.m3u8
-#EXTINF:0,Авто Плюс orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9269/index.m3u8
-#EXTINF:0,Кухня ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9270/index.m3u8
-#EXTINF:0,Нано ТВ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9271/index.m3u8
-#EXTINF:0,Точка отрыва orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9272/index.m3u8
-#EXTINF:0,Надежда orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9273/index.m3u8
-#EXTINF:0,Зоопарк orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9276/index.m3u8
-#EXTINF:0,Моя Стихия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9277/index.m3u8
-#EXTINF:0,Телекафе orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9278/index.m3u8
-#EXTINF:0,Усадьба orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9279/index.m3u8
-#EXTINF:0,Восьмой канал orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9281/index.m3u8
-#EXTINF:0,Дикий orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9282/index.m3u8
-#EXTINF:0,Охота и рыбалка orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9284/index.m3u8
-#EXTINF:0,ЕГЭ ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9285/index.m3u8
-#EXTINF:0,Наша тема orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9286/index.m3u8
-#EXTINF:0,Мама orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9288/index.m3u8
-#EXTINF:0,Связист ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9291/index.m3u8
-#EXTINF:0,Т24 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9292/index.m3u8
-#EXTINF:0,ТНОМЕР orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9293/index.m3u8
-#EXTINF:0,Доктор orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9294/index.m3u8
-#EXTINF:0,Домашние Животные orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9296/index.m3u8
-#EXTINF:0,Вопросы и ответы orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9297/index.m3u8
-#EXTINF:0,Время orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9298/index.m3u8
-#EXTINF:0,Ювелирия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9302/index.m3u8
-#EXTINF:0,365 дней ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9303/index.m3u8
-#EXTINF:0,Просвещение orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9304/index.m3u8
-#EXTINF:0,Совершенно секретно orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9305/index.m3u8
-#EXTINF:0,Телепутешествия orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9307/index.m3u8
-#EXTINF:0,Тонус ТВ Orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9308/index.m3u8
-#EXTINF:0,Авто 24 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9309/index.m3u8
-#EXTINF:0,История orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9315/index.m3u8
-#EXTINF:0,Тайна orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9316/index.m3u8
-#EXTINF:0,Поехали! orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9318/index.m3u8
-#EXTINF:0,Первый Вегетарианский orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9320/index.m3u8
-#EXTINF:0,Столичный Магазин Orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9321/index.m3u8
-#EXTINF:0,Оружие orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9323/index.m3u8
-#EXTINF:0,Зоо ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9324/index.m3u8
-#EXTINF:0,Живая Планета orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9325/index.m3u8
-#EXTINF:0,НТВ Право orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9327/index.m3u8
-#EXTINF:0,НТВ Стиль orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9328/index.m3u8
-#EXTINF:0,Кто Куда orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9329/index.m3u8
-#EXTINF:0,Наша Сибирь HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9330/index.m3u8
-#EXTINF:0,Продвижение orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9331/index.m3u8
-#EXTINF:0,Девятая Волна orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9332/index.m3u8
-#EXTINF:0,Арсенал orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9336/index.m3u8
-#EXTINF:0,Театр orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9337/index.m3u8
-#EXTINF:0,КРЫМ 24 orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9338/index.m3u8
-#EXTINF:0,Эхо ТВ orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9339/index.m3u8
-#EXTINF:0,Волга orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9340/index.m3u8
-#EXTINF:0,БСТ HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/9341/index.m3u8
-#EXTINF:0,Душевное кино HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10042/index.m3u8
-#EXTINF:0,Премиальное HD orig
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/10044/index.m3u8
-#EXTINF:0,Quadro 4К
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19262/index.m3u8
-#EXTINF:0,Наша Сибирь 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/4003/index.m3u8
-#EXTINF:0,Наша Сибирь 4K (HEVC)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15145/index.m3u8
-#EXTINF:0,Кино UHD 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5004/index.m3u8
-#EXTINF:0,Сериал UHD 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/5005/index.m3u8
-#EXTINF:0,VF Кино 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/11114/index.m3u8
-#EXTINF:0,Глазами Туриста 4K (HEVC)
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/15147/index.m3u8
-#EXTINF:0,Liberty Турк Фильм 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19303/index.m3u8
-#EXTINF:0,Liberty Сказки FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19304/index.m3u8
-#EXTINF:0,Liberty Наука FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19305/index.m3u8
-#EXTINF:0,Liberty МиМ FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19306/index.m3u8
-#EXTINF:0,Liberty Союз 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19307/index.m3u8
-#EXTINF:0,Liberty Легенда 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19308/index.m3u8
-#EXTINF:0,Liberty Фан FHD
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/19403/index.m3u8
-#EXTINF:0,Liberty XX Век 4K
-#EXTGRP:RUS
-http://4a3f151a.ottclub.xyz/iptv/5TVTLRKLHWUUHC/20173/index.m3u8
-#EXTINF:0 tvg-name="Carousel +4 (720p)" tvg-logo="https://i.imgur.com/4wmnx1W.png",Carousel +4 (720p)
+#EXTINF:0,Carousel +4 (720p)
 #EXTGRP:RUS
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:0 tvg-name="Detskiy (576p)" tvg-logo="https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png",Detskiy (576p)
+#EXTINF:0,Detskiy (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Gulli Girl (720p)" tvg-logo="https://i.imgur.com/lbViDuC.png",Gulli Girl (720p)
+#EXTINF:0,Gulli Girl (720p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Mama (576p)" tvg-logo="https://i.imgur.com/kmMIjjf.png",Mama (576p)
+#EXTINF:0,Mama (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/79/index.m3u8
-#EXTINF:0 tvg-name="Nickelodeon (Russia) (576p)" tvg-logo="https://i.imgur.com/w8iE8dV.png",Nickelodeon (Russia) (576p)
+#EXTINF:0,Nickelodeon (Russia) (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/443/index.m3u8
-#EXTINF:0 tvg-name="Nicktoons CIS (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",Nicktoons CIS (1080p)
+#EXTINF:0,Nicktoons CIS (1080p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1502/playlist.m3u8
-#EXTINF:0 tvg-name="O! (576p)" tvg-logo="https://i.imgur.com/pDc665V.png",O! (576p)
+#EXTINF:0,O! (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/60/index.m3u8
-#EXTINF:0 tvg-name="Ryzhiy (576i)" tvg-logo="https://i.imgur.com/acrU2IE.png",Ryzhiy (576i)
+#EXTINF:0,Ryzhiy (576i)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Tamyr (576p)" tvg-logo="https://i.imgur.com/Ia3acCB.png",Tamyr (576p)
+#EXTINF:0,Tamyr (576p)
 #EXTGRP:RUS
 https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
-#EXTINF:0 tvg-name="TiJi (576p)" tvg-logo="https://i.imgur.com/QCOUJ30.png",TiJi (576p)
+#EXTINF:0,TiJi (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/111/index.m3u8
-#EXTINF:0 tvg-name="Tooku (1080p)" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png",Tooku (1080p)
+#EXTINF:0,Tooku (1080p)
 #EXTGRP:RUS
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:0 tvg-name="V gostyakh u skazki (1080p)" tvg-logo="https://i.imgur.com/jNJkLHl.png",V gostyakh u skazki (1080p)
+#EXTINF:0,V gostyakh u skazki (1080p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name=".sci-fi (576p)" tvg-logo="https://i.imgur.com/nSSUHcg.png",.sci-fi (576p)
+#EXTINF:0,.sci-fi (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/180/index.m3u8
-#EXTINF:0 tvg-name="365 days TV (576p)" tvg-logo="https://i.imgur.com/NfnAiTR.png",365 days TV (576p)
+#EXTINF:0,365 days TV (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/70/index.m3u8
-#EXTINF:0 tvg-name="Arsenal (576p)" tvg-logo="https://i.imgur.com/DBpVeb0.png",Arsenal (576p)
+#EXTINF:0,Arsenal (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Nano (576p)" tvg-logo="https://i.imgur.com/dYj3XDa.png",Nano (576p)
+#EXTINF:0,Nano (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/419/index.m3u8
-#EXTINF:0 tvg-name="RT Documentary (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/aeu5zIC.png",RT Documentary (1080p) [Geo-blocked]
+#EXTINF:0,RT Documentary (1080p) [Geo-blocked]
 #EXTGRP:RUS
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-#EXTINF:0 tvg-name="RT Documentary Russian (1080p)" tvg-logo="https://i.imgur.com/aeu5zIC.png",RT Documentary Russian (1080p)
+#EXTINF:0,RT Documentary Russian (1080p)
 #EXTGRP:RUS
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:0 tvg-name="viju Explore (576p)" tvg-logo="https://i.imgur.com/EGIpLPu.png",viju Explore (576p)
+#EXTINF:0,viju Explore (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/239/index.m3u8
-#EXTINF:0 tvg-name="viju History (576p)" tvg-logo="https://i.imgur.com/FqWkeXb.png",viju History (576p)
+#EXTINF:0,viju History (576p)
 #EXTGRP:RUS
 http://178.124.179.122:8080/HistoryHD/index.m3u8
-#EXTINF:0 tvg-name="Blokbaster HD (1080p)" tvg-logo="https://i.imgur.com/KcOi4Os.png",Blokbaster HD (1080p)
+#EXTINF:0,Blokbaster HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/364/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoAction [Not 24/7]" tvg-logo="https://i.imgur.com/uuzuvD0.png",City Eden KinoAction [Not 24/7]
+#EXTINF:0,City Eden KinoAction [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoArt [Not 24/7]" tvg-logo="https://i.imgur.com/67CWCtz.png",City Eden KinoArt [Not 24/7]
+#EXTINF:0,City Eden KinoArt [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoAsia [Not 24/7]" tvg-logo="https://i.imgur.com/gaket4B.png",City Eden KinoAsia [Not 24/7]
+#EXTINF:0,City Eden KinoAsia [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoDetektiv [Not 24/7]" tvg-logo="https://i.imgur.com/9rKHwBV.png",City Eden KinoDetektiv [Not 24/7]
+#EXTINF:0,City Eden KinoDetektiv [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoDrama [Not 24/7]" tvg-logo="https://i.imgur.com/29ddffh.png",City Eden KinoDrama [Not 24/7]
+#EXTINF:0,City Eden KinoDrama [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoFantastika [Not 24/7]" tvg-logo="https://i.imgur.com/I64FeIO.png",City Eden KinoFantastika [Not 24/7]
+#EXTINF:0,City Eden KinoFantastika [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/45268/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoKomediya [Not 24/7]" tvg-logo="https://i.imgur.com/Aga2XVA.png",City Eden KinoKomediya [Not 24/7]
+#EXTINF:0,City Eden KinoKomediya [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoMistika [Not 24/7]" tvg-logo="https://i.imgur.com/s1Pid0K.png",City Eden KinoMistika [Not 24/7]
+#EXTINF:0,City Eden KinoMistika [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:0 tvg-name="Dom kino (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",Dom kino (576p)
+#EXTINF:0,Dom kino (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/236/index.m3u8
-#EXTINF:0 tvg-name="Dom kino Premium HD (1080p)" tvg-logo="https://i.imgur.com/rJpQtvK.png",Dom kino Premium HD (1080p)
+#EXTINF:0,Dom kino Premium HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/108/index.m3u8
-#EXTINF:0 tvg-name="Dorama (576p)" tvg-logo="https://i.imgur.com/ZH5LuXU.png",Dorama (576p)
+#EXTINF:0,Dorama (576p)
 #EXTGRP:RUS
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
-#EXTINF:0 tvg-name="Horoshee Kino (720p)" tvg-logo="https://i.imgur.com/ZbOqfy4.png",Horoshee Kino (720p)
+#EXTINF:0,Horoshee Kino (720p)
 #EXTGRP:RUS
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:0 tvg-name="Illusion+ (576p)" tvg-logo="https://i.imgur.com/9GvuHQ5.png",Illusion+ (576p)
+#EXTINF:0,Illusion+ (576p)
 #EXTGRP:RUS
 http://176.118.197.101/Illuzion+/index.m3u8
-#EXTINF:0 tvg-name="Indiyskoye Kino (576p)" tvg-logo="https://i.imgur.com/LL8GyCh.png",Indiyskoye Kino (576p)
+#EXTINF:0,Indiyskoye Kino (576p)
 #EXTGRP:RUS
 http://188.113.190.12/329/index.m3u8
-#EXTINF:0 tvg-name="Kino 1 (Russia) [Not 24/7]" tvg-logo="https://i.imgur.com/zsCPLs4.png",Kino 1 (Russia) [Not 24/7]
+#EXTINF:0,Kino 1 (Russia) [Not 24/7]
 #EXTGRP:RUS
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:0 tvg-name="Kino TV HD (1080p)" tvg-logo="https://i.imgur.com/sMpamNO.png",Kino TV HD (1080p)
+#EXTINF:0,Kino TV HD (1080p)
 #EXTGRP:RUS
 http://176.118.197.101/KinoTvHD/playlist.m3u8
-#EXTINF:0 tvg-name="KinoHit (576p)" tvg-logo="https://i.imgur.com/Ge8vkQM.png",KinoHit (576p)
+#EXTINF:0,KinoHit (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/126/index.m3u8
-#EXTINF:0 tvg-name="Kinomix (576p)" tvg-logo="https://i.imgur.com/D4q2XUT.png",Kinomix (576p)
+#EXTINF:0,Kinomix (576p)
 #EXTGRP:RUS
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:0 tvg-name="Kinopremyera (1080p)" tvg-logo="https://i.imgur.com/s0UYT8T.png",Kinopremyera (1080p)
+#EXTINF:0,Kinopremyera (1080p)
 #EXTGRP:RUS
 http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
-#EXTINF:0 tvg-name="Kinosemja (576p)" tvg-logo="https://i.imgur.com/4BF5VeK.png",Kinosemja (576p)
+#EXTINF:0,Kinosemja (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/170/index.m3u8
-#EXTINF:0 tvg-name="Kinosvidanie (576p)" tvg-logo="https://i.imgur.com/ZRaWqxj.png",Kinosvidanie (576p)
+#EXTINF:0,Kinosvidanie (576p)
 #EXTGRP:RUS
 http://5.188.159.128:8070/kinosvidanie/index.m3u8
-#EXTINF:0 tvg-name="Kinouzhas (576p)" tvg-logo="https://i.imgur.com/mAcAAQF.png",Kinouzhas (576p)
+#EXTINF:0,Kinouzhas (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/278/index.m3u8
-#EXTINF:0 tvg-name="Muzhskoe kino (576p)" tvg-logo="https://i.imgur.com/8RN3tQC.png",Muzhskoe kino (576p)
+#EXTINF:0,Muzhskoe kino (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/107/index.m3u8
-#EXTINF:0 tvg-name="Nash Kinopokaz HD (576p)" tvg-logo="https://i.imgur.com/iwTMl8O.png",Nash Kinopokaz HD (576p)
+#EXTINF:0,Nash Kinopokaz HD (576p)
 #EXTGRP:RUS
 http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
-#EXTINF:0 tvg-name="Ostrosyuzhetnoye HD (1080p)" tvg-logo="https://i.imgur.com/NwQ7GBy.png",Ostrosyuzhetnoye HD (1080p)
+#EXTINF:0,Ostrosyuzhetnoye HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/214/index.m3u8
-#EXTINF:0 tvg-name="Patriot (720p)" tvg-logo="https://patriotkanal.ru/assets/cached/2025/02/resize/264_112_q100_patriot-only-logo.png",Patriot (720p)
+#EXTINF:0,Patriot (720p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
-#EXTINF:0 tvg-name="Premialnoe HD (1080p)" tvg-logo="https://i.imgur.com/ck4aLBP.png",Premialnoe HD (1080p)
+#EXTINF:0,Premialnoe HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/421/index.m3u8
-#EXTINF:0 tvg-name="Russkiy Bestseller (576p)" tvg-logo="https://i.imgur.com/w0ZE9QJ.png",Russkiy Bestseller (576p)
+#EXTINF:0,Russkiy Bestseller (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/208/index.m3u8
-#EXTINF:0 tvg-name="Shokiruyushchee HD (1080p)" tvg-logo="https://i.imgur.com/UG63hZ0.png",Shokiruyushchee HD (1080p)
+#EXTINF:0,Shokiruyushchee HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/75/index.m3u8
-#EXTINF:0 tvg-name="Star Cinema" tvg-logo="https://i.imgur.com/5sis895.png",Star Cinema
+#EXTINF:0,Star Cinema
 #EXTGRP:RUS
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-#EXTINF:0 tvg-name="Star Family (1080p)" tvg-logo="https://i.imgur.com/eGuGHnZ.png",Star Family (1080p)
+#EXTINF:0,Star Family (1080p)
 #EXTGRP:RUS
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:0 tvg-name="START Air (1080p)" tvg-logo="https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png",START Air (1080p)
+#EXTINF:0,START Air (1080p)
 #EXTGRP:RUS
 http://176.118.197.101/START_AIR/index.m3u8
-#EXTINF:0 tvg-name="TV 21 (576p)" tvg-logo="https://i.imgur.com/nSmSnH6.png",TV 21 (576p)
+#EXTINF:0,TV 21 (576p)
 #EXTGRP:RUS
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:0 tvg-name="TV 21 International (576p)" tvg-logo="https://ibb.co/BH6CZx3K",TV 21 International (576p)
+#EXTINF:0,TV 21 International (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/152/index.m3u8
-#EXTINF:0 tvg-name="viju TV1000 (576p)" tvg-logo="https://i.imgur.com/ZMsyjSr.png",viju TV1000 (576p)
+#EXTINF:0,viju TV1000 (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/110/index.m3u8
-#EXTINF:0 tvg-name="viju TV1000 novella HD (1080p)" tvg-logo="https://www.cableman.ru/sites/default/files/viju_TV1000_%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0_color_rgb_02%20%281%29.png",viju TV1000 novella HD (1080p)
+#EXTINF:0,viju TV1000 novella HD (1080p)
 #EXTGRP:RUS
 http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-#EXTINF:0 tvg-name="viju+ Megahit HD (1080p)" tvg-logo="https://i.imgur.com/oIQNddV.png",viju+ Megahit HD (1080p)
+#EXTINF:0,viju+ Megahit HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/200/index.m3u8
-#EXTINF:0 tvg-name="1HD Music Television (1080p)" tvg-logo="https://i.imgur.com/4Ww7CsR.png",1HD Music Television (1080p)
+#EXTINF:0,1HD Music Television (1080p)
 #EXTGRP:RUS
 http://176.118.197.101/1HD/index.m3u8
-#EXTINF:0 tvg-name="BRIDGE Classic (576p)" tvg-logo="https://i.imgur.com/JJTQq81.png",BRIDGE Classic (576p)
+#EXTINF:0,BRIDGE Classic (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/272/index.m3u8
-#EXTINF:0 tvg-name="BRIDGE Rock (576p)" tvg-logo="https://i.imgur.com/MHuwct2.png",BRIDGE Rock (576p)
+#EXTINF:0,BRIDGE Rock (576p)
 #EXTGRP:RUS
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
-#EXTINF:0 tvg-name="City Eden Birma Play [Not 24/7]" tvg-logo="https://i.imgur.com/38Q5L5W.png",City Eden Birma Play [Not 24/7]
+#EXTINF:0,City Eden Birma Play [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/34364/index.m3u8
-#EXTINF:0 tvg-name="City Eden Classic Music [Not 24/7]" tvg-logo="https://i.imgur.com/l7BE8l6.png",City Eden Classic Music [Not 24/7]
+#EXTINF:0,City Eden Classic Music [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:0 tvg-name="City Eden Play [Not 24/7]" tvg-logo="https://i.imgur.com/ozEqob9.png",City Eden Play [Not 24/7]
+#EXTINF:0,City Eden Play [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:0 tvg-name="City Eden Sirtaki TV [Not 24/7]" tvg-logo="https://i.imgur.com/V3MTfyc.png",City Eden Sirtaki TV [Not 24/7]
+#EXTINF:0,City Eden Sirtaki TV [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:0 tvg-name="Classic Music (1080p)" tvg-logo="https://i.imgur.com/TpXs1qA.png",Classic Music (1080p)
+#EXTINF:0,Classic Music (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/312/index.m3u8
-#EXTINF:0 tvg-name="DanceHits80" tvg-logo="https://i.imgur.com/uMw3kks.png",DanceHits80
+#EXTINF:0,DanceHits80
 #EXTGRP:RUS
 http://dancehits80.denvs.ru:8080/index.m3u8
-#EXTINF:0 tvg-name="Europa Plus TV Belarus (576p)" tvg-logo="https://i.imgur.com/GLc4qrc.png",Europa Plus TV Belarus (576p)
+#EXTINF:0,Europa Plus TV Belarus (576p)
 #EXTGRP:RUS
 http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
-#EXTINF:0 tvg-name="Live Music Channel HD (1080p)" tvg-logo="https://i.imgur.com/9qJkxV9.png",Live Music Channel HD (1080p)
+#EXTINF:0,Live Music Channel HD (1080p)
 #EXTGRP:RUS
 http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
-#EXTINF:0 tvg-name="Maidan (720p)" tvg-logo="https://i.imgur.com/C8CCjZK.png",Maidan (720p)
+#EXTINF:0,Maidan (720p)
 #EXTGRP:RUS
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Muz Soyuz (576p)" tvg-logo="https://i.imgur.com/Puk1Bhx.png",Muz Soyuz (576p)
+#EXTINF:0,Muz Soyuz (576p)
 #EXTGRP:RUS
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:0 tvg-name="Muzyka 1 [Not 24/7]" tvg-logo="https://i.imgur.com/DIKe5vA.png",Muzyka 1 [Not 24/7]
+#EXTINF:0,Muzyka 1 [Not 24/7]
 #EXTGRP:RUS
 https://kino-1.catcast.tv/content/37745/index.m3u8
-#EXTINF:0 tvg-name="Muzyka Kino [Not 24/7]" tvg-logo="https://i.imgur.com/2SG0Swa.png",Muzyka Kino [Not 24/7]
+#EXTINF:0,Muzyka Kino [Not 24/7]
 #EXTGRP:RUS
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:0 tvg-name="Muzyka Live (576p)" tvg-logo="https://i.imgur.com/RH6hTWG.png",Muzyka Live (576p)
+#EXTINF:0,Muzyka Live (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/303/index.m3u8
-#EXTINF:0 tvg-name="Muzyka Pervogo (576p)" tvg-logo="https://i.imgur.com/U0vKj3P.png",Muzyka Pervogo (576p)
+#EXTINF:0,Muzyka Pervogo (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/153/index.m3u8
-#EXTINF:0 tvg-name="Radio Shanson (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/lbqM3K2.png",Radio Shanson (720p) [Not 24/7]
+#EXTINF:0,Radio Shanson (720p) [Not 24/7]
 #EXTGRP:RUS
 http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
-#EXTINF:0 tvg-name="RU.TV (1080p)" tvg-logo="https://i.imgur.com/Z7HUU7V.png",RU.TV (1080p)
+#EXTINF:0,RU.TV (1080p)
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:0 tvg-name="Russian MusicBox (576p)" tvg-logo="https://i.imgur.com/ZkJ3Rh9.png",Russian MusicBox (576p)
+#EXTINF:0,Russian MusicBox (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/319/index.m3u8
-#EXTINF:0 tvg-name="SONGTV Russia" tvg-logo="https://i.imgur.com/nM7LbmV.png",SONGTV Russia
+#EXTINF:0,SONGTV Russia
 #EXTGRP:RUS
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
-#EXTINF:0 tvg-name="Strana FM" tvg-logo="https://i.imgur.com/WsPlKJJ.png",Strana FM
+#EXTINF:0,Strana FM
 #EXTGRP:RUS
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-#EXTINF:0 tvg-name="360┬░ News (1080p)" tvg-logo="https://i.imgur.com/YXDeX8q.png",360┬░ News (1080p)
-#EXTGRP:RUS
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Astrahan 24 (720p)" tvg-logo="https://i.imgur.com/9WcnjQN.png",Astrahan 24 (720p)
+#EXTINF:0,Astrahan 24 (720p)
 #EXTGRP:RUS
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#EXTINF:0 tvg-name="Crimea 24" tvg-logo="https://i.imgur.com/k4C0uvp.png",Crimea 24
+#EXTINF:0,Crimea 24
 #EXTGRP:RUS
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#EXTINF:0 tvg-name="Govorit Moskva (720p)" tvg-logo="https://i.imgur.com/z2mxf3E.png",Govorit Moskva (720p)
+#EXTINF:0,Govorit Moskva (720p)
 #EXTGRP:RUS
 https://video.govoritmoskva.ru/rufm/index.m3u8
-#EXTINF:0 tvg-name="Izvestia (1080p)" tvg-logo="https://i.imgur.com/r5HzA6J.png",Izvestia (1080p)
+#EXTINF:0,Izvestia (1080p)
 #EXTGRP:RUS
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:0 tvg-name="Krik-TV (1080p)" tvg-logo="https://i.imgur.com/rtuChZR.png",Krik-TV (1080p)
+#EXTINF:0,Krik-TV (1080p)
 #EXTGRP:RUS
 http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-#EXTINF:0 tvg-name="Millet (720p)" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet (720p)
+#EXTINF:0,Millet (720p)
 #EXTGRP:RUS
 https://live1.1tvcrimea.ru/milletlive.m3u8
-#EXTINF:0 tvg-name="Mir 24 (1080p)" tvg-logo="https://i.imgur.com/dj9c8Yd.png",Mir 24 (1080p)
+#EXTINF:0,Mir 24 (1080p)
 #EXTGRP:RUS
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:0 tvg-name="Novorossiya TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ijmf0bV.png",Novorossiya TV (1080p) [Geo-blocked]
+#EXTINF:0,Novorossiya TV (1080p) [Geo-blocked]
 #EXTGRP:RUS
 http://31.131.139.253:9002/novoros/index.m3u8
-#EXTINF:0 tvg-name="Oplot TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/RvUkId2.png",Oplot TV (1080p) [Geo-blocked]
+#EXTINF:0,Oplot TV (1080p) [Geo-blocked]
 #EXTGRP:RUS
 http://31.131.141.195:8000/play/a006/index.m3u8
-#EXTINF:0 tvg-name="Pervyy Respublikanskiy" tvg-logo="https://i.imgur.com/ti4OMBv.png",Pervyy Respublikanskiy
+#EXTINF:0,Pervyy Respublikanskiy
 #EXTGRP:RUS
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
-#EXTINF:0 tvg-name="RT Arabic (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/G8vGrn1.png",RT Arabic (1080p) [Geo-blocked]
+#EXTINF:0,RT Arabic (1080p) [Geo-blocked]
 #EXTGRP:RUS
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:0 tvg-name="RT Balkan (1080p)" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg",RT Balkan (1080p)
+#EXTINF:0,RT Balkan (1080p)
 #EXTGRP:RUS
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:0 tvg-name="Sochi24 (720p)" tvg-logo="https://i.imgur.com/iwWxkl6.png",Sochi24 (720p)
+#EXTINF:0,Sochi24 (720p)
 #EXTGRP:RUS
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
-#EXTINF:0 tvg-name="Tolk (720p)" tvg-logo="https://i.imgur.com/l7JZ79P.png",Tolk (720p)
+#EXTINF:0,Tolk (720p)
 #EXTGRP:RUS
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:0 tvg-name="Vesti FM (720p)" tvg-logo="https://i.imgur.com/ZBHqSZj.png",Vesti FM (720p)
+#EXTINF:0,Vesti FM (720p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
-#EXTINF:0 tvg-name="360┬░ (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png",360┬░ (1080p)
-#EXTGRP:RUS
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
-#EXTINF:0 tvg-name="3ABN Russia (720p)" tvg-logo="https://i.imgur.com/4fhBbam.png",3ABN Russia (720p)
+#EXTINF:0,3ABN Russia (720p)
 #EXTGRP:RUS
 https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:0 tvg-name="86 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/0dRS4Cb.png",86 (1080p) [Not 24/7]
+#EXTINF:0,86 (1080p) [Not 24/7]
 #EXTGRP:RUS
 https://sitv.ru/hls/s86.m3u8
-#EXTINF:0 tvg-name="AIST TV (1080p)" tvg-logo="https://i.imgur.com/bcw0s4V.png",AIST TV (1080p)
+#EXTINF:0,AIST TV (1080p)
 #EXTGRP:RUS
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="Aris 24 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/CTFVEAb.png",Aris 24 (720p) [Not 24/7]
+#EXTINF:0,Aris 24 (720p) [Not 24/7]
 #EXTGRP:RUS
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
-#EXTINF:0 tvg-name="Arkhyz 24 (1080p)" tvg-logo="https://i.imgur.com/blAtdkJ.png",Arkhyz 24 (1080p)
+#EXTINF:0,Arkhyz 24 (1080p)
 #EXTGRP:RUS
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
-#EXTINF:0 tvg-name="ART (Russia) (576p)" tvg-logo="https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp",ART (Russia) (576p)
+#EXTINF:0,ART (Russia) (576p)
 #EXTGRP:RUS
 http://89.104.114.24:8080/art/index.m3u8
-#EXTINF:0 tvg-name="Astrahan.Ru TV (480p)" tvg-logo="https://i.imgur.com/w4ys6zm.png",Astrahan.Ru TV (480p)
+#EXTINF:0,Astrahan.Ru TV (480p)
 #EXTGRP:RUS
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
-#EXTINF:0 tvg-name="Big Asia (720p)" tvg-logo="https://i.imgur.com/vruuPKF.png",Big Asia (720p)
+#EXTINF:0,Big Asia (720p)
 #EXTGRP:RUS
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:0 tvg-name="BST (576p)" tvg-logo="https://i.imgur.com/IDotHmQ.png",BST (576p)
+#EXTINF:0,BST (576p)
 #EXTGRP:RUS
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
-#EXTINF:0 tvg-name="Channel 10 (Russia) (576i)" tvg-logo="https://i.imgur.com/k8JjFDw.png",Channel 10 (Russia) (576i)
+#EXTINF:0,Channel 10 (Russia) (576i)
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:0 tvg-name="Channel 12 (1080p)" tvg-logo="https://i.imgur.com/OA9hm6e.png",Channel 12 (1080p)
+#EXTINF:0,Channel 12 (1080p)
 #EXTGRP:RUS
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
-#EXTINF:0 tvg-name="Channel 8 Krasnoyarsk HD (1080p)" tvg-logo="https://i.imgur.com/q3JCAC3.png",Channel 8 Krasnoyarsk HD (1080p)
+#EXTINF:0,Channel 8 Krasnoyarsk HD (1080p)
 #EXTGRP:RUS
 https://tshift-1.telecoma.tv/8channel/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 tvg-name="Channel 8 Novosibirsk (480i)" tvg-logo="https://i.imgur.com/eHGETvU.png",Channel 8 Novosibirsk (480i)
+#EXTINF:0,Channel 8 Novosibirsk (480i)
 #EXTGRP:RUS
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
-#EXTINF:0 tvg-name="Channel-16 (406p) [Not 24/7]" tvg-logo="https://i.imgur.com/7tNDKHe.png",Channel-16 (406p) [Not 24/7]
+#EXTINF:0,Channel-16 (406p) [Not 24/7]
 #EXTGRP:RUS
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
-#EXTINF:0 tvg-name="City Eden AutoGid [Not 24/7]" tvg-logo="https://i.imgur.com/qpe8L27.png",City Eden AutoGid [Not 24/7]
+#EXTINF:0,City Eden AutoGid [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:0 tvg-name="City Eden MedZdrav [Not 24/7]" tvg-logo="https://i.imgur.com/BM4E0Kr.png",City Eden MedZdrav [Not 24/7]
+#EXTINF:0,City Eden MedZdrav [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:0 tvg-name="City Eden Recepty Gurmana [Not 24/7]" tvg-logo="https://i.imgur.com/wR0pvRc.png",City Eden Recepty Gurmana [Not 24/7]
+#EXTINF:0,City Eden Recepty Gurmana [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:0 tvg-name="City Eden TV [Not 24/7]" tvg-logo="https://i.imgur.com/X9kACKi.png",City Eden TV [Not 24/7]
+#EXTINF:0,City Eden TV [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/34246/index.m3u8
-#EXTINF:0 tvg-name="Dagestan (1080p)" tvg-logo="https://i.imgur.com/jumkRvc.png",Dagestan (1080p)
+#EXTINF:0,Dagestan (1080p)
 #EXTGRP:RUS
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:0 tvg-name="Dikaya okhota HD (1080p)" tvg-logo="https://i.imgur.com/EOue13e.png",Dikaya okhota HD (1080p)
+#EXTINF:0,Dikaya okhota HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/274/index.m3u8
-#EXTINF:0 tvg-name="Dikaya rybalka HD (1080p)" tvg-logo="https://i.imgur.com/e3BFVgt.png",Dikaya rybalka HD (1080p)
+#EXTINF:0,Dikaya rybalka HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/275/index.m3u8
-#EXTINF:0 tvg-name="Domashnie Zhivotnye (576p)" tvg-logo="https://i.imgur.com/ISJzQGP.png",Domashnie Zhivotnye (576p)
+#EXTINF:0,Domashnie Zhivotnye (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Domashniy (576p)" tvg-logo="https://i.imgur.com/XVRwgom.png",Domashniy (576p)
+#EXTINF:0,Domashniy (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/227/index.m3u8
-#EXTINF:0 tvg-name="Drive (576i)" tvg-logo="https://i.imgur.com/FnuwfSC.png",Drive (576i)
+#EXTINF:0,Drive (576i)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Duma TV (720p)" tvg-logo="https://i.imgur.com/JvlO3PU.png",Duma TV (720p)
+#EXTINF:0,Duma TV (720p)
 #EXTGRP:RUS
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:0 tvg-name="Dushevnoe HD (1080p)" tvg-logo="https://i.imgur.com/vTRHAvD.png",Dushevnoe HD (1080p)
+#EXTINF:0,Dushevnoe HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/213/index.m3u8
-#EXTINF:0 tvg-name="Eurasia (720p)" tvg-logo="https://i.imgur.com/4JUHIVS.png",Eurasia (720p)
+#EXTINF:0,Eurasia (720p)
 #EXTGRP:RUS
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
-#EXTINF:0 tvg-name="Fashion&LifeStyle (1080p)" tvg-logo="https://i.imgur.com/ETmpllL.png",Fashion&LifeStyle (1080p)
+#EXTINF:0,Fashion&LifeStyle (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/119/index.m3u8
-#EXTINF:0 tvg-name="FashionTV (Russia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png",FashionTV (Russia) (1080p)
+#EXTINF:0,FashionTV (Russia) (1080p)
 #EXTGRP:RUS
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-#EXTINF:0 tvg-name="Groznyj" tvg-logo="https://i.imgur.com/yrN0Vl6.png",Groznyj
+#EXTINF:0,Groznyj
 #EXTGRP:RUS
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
-#EXTINF:0 tvg-name="Gubernia Samara (576p)" tvg-logo="https://i.imgur.com/IlL57Rm.png",Gubernia Samara (576p)
+#EXTINF:0,Gubernia Samara (576p)
 #EXTGRP:RUS
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="Hope Channel Russia (720p)" tvg-logo="https://i.imgur.com/ah6VnFJ.png",Hope Channel Russia (720p)
+#EXTINF:0,Hope Channel Russia (720p)
 #EXTGRP:RUS
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:0 tvg-name="Ingushetia (1080p)" tvg-logo="https://i.imgur.com/Fw2Hkk4.png",Ingushetia (1080p)
+#EXTINF:0,Ingushetia (1080p)
 #EXTGRP:RUS
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
-#EXTINF:0 tvg-name="Istoki (1080p)" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png",Istoki (1080p)
+#EXTINF:0,Istoki (1080p)
 #EXTGRP:RUS
 https://istoki.tv/live/stream1/playlist.m3u8
-#EXTINF:0 tvg-name="Kongress TV (1080p)" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg",Kongress TV (1080p)
+#EXTINF:0,Kongress TV (1080p)
 #EXTGRP:RUS
 https://live-3.otcnet.ru/congresstv/index.m3u8
-#EXTINF:0 tvg-name="Kuban 24 (480p) [Geo-blocked]" tvg-logo="https://www.cableman.ru/sites/default/files/2022-03-23_02-09-35.png",Kuban 24 (480p) [Geo-blocked]
+#EXTINF:0,Kuban 24 (480p) [Geo-blocked]
 #EXTGRP:RUS
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
-#EXTINF:0 tvg-name="Kulinar TV (576p)" tvg-logo="https://smotret.tv/images/kulinar-tv.webp",Kulinar TV (576p)
+#EXTINF:0,Kulinar TV (576p)
 #EXTGRP:RUS
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:0 tvg-name="Kuraj-TV (576p)" tvg-logo="https://i.imgur.com/hZXBD9F.png",Kuraj-TV (576p)
+#EXTINF:0,Kuraj-TV (576p)
 #EXTGRP:RUS
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-#EXTINF:0 tvg-name="LDPR TV (1080p)" tvg-logo="https://i.imgur.com/gCmCRfe.png",LDPR TV (1080p)
+#EXTINF:0,LDPR TV (1080p)
 #EXTGRP:RUS
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
-#EXTINF:0 tvg-name="Leomax 24 (1080p)" tvg-logo="https://i.imgur.com/qU9ohQu.png",Leomax 24 (1080p)
+#EXTINF:0,Leomax 24 (1080p)
 #EXTGRP:RUS
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
-#EXTINF:0 tvg-name="Magnat (1080p)" tvg-logo="https://i.imgur.com/r485aZL.png",Magnat (1080p)
+#EXTINF:0,Magnat (1080p)
 #EXTGRP:RUS
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-#EXTINF:0 tvg-name="Mir +2 (540p) [Not 24/7]" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir +2 (540p) [Not 24/7]
+#EXTINF:0,Mir +2 (540p) [Not 24/7]
 #EXTGRP:RUS
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
-#EXTINF:0 tvg-name="Mir +7 (540p)" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir +7 (540p)
+#EXTINF:0,Mir +7 (540p)
 #EXTGRP:RUS
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
-#EXTINF:0 tvg-name="Mir Belogorya (720p) [Geo-blocked]" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png",Mir Belogorya (720p) [Geo-blocked]
+#EXTINF:0,Mir Belogorya (720p) [Geo-blocked]
 #EXTGRP:RUS
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-#EXTINF:0 tvg-name="Mir HD (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir HD (1080p) [Not 24/7]
+#EXTINF:0,Mir HD (1080p) [Not 24/7]
 #EXTGRP:RUS
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:0 tvg-name="Mir Kazakhstan (576p)" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir Kazakhstan (576p)
+#EXTINF:0,Mir Kazakhstan (576p)
 #EXTGRP:RUS
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
-#EXTINF:0 tvg-name="Moskva 24 (1080p)" tvg-logo="https://i.imgur.com/gXbUMVy.png",Moskva 24 (1080p)
+#EXTINF:0,Moskva 24 (1080p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:0 tvg-name="Moskva. Doveriye (576p)" tvg-logo="https://i.imgur.com/QDqDQzt.png",Moskva. Doveriye (576p)
+#EXTINF:0,Moskva. Doveriye (576p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
-#EXTINF:0 tvg-name="Moy mir (720p)" tvg-logo="https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png",Moy mir (720p)
+#EXTINF:0,Moy mir (720p)
 #EXTGRP:RUS
 https://moymir.ru/hls/onair.m3u8
-#EXTINF:0 tvg-name="MTV Volgograd (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/pdCAUrP.png",MTV Volgograd (720p) [Not 24/7]
+#EXTINF:0,MTV Volgograd (720p) [Not 24/7]
 #EXTGRP:RUS
 http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="Nika TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/dccsFAu.png",Nika TV (576p) [Not 24/7]
+#EXTINF:0,Nika TV (576p) [Not 24/7]
 #EXTGRP:RUS
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="NovgorOblTV [Geo-blocked]" tvg-logo="https://i.imgur.com/2JspHVY.png",NovgorOblTV [Geo-blocked]
+#EXTINF:0,NovgorOblTV [Geo-blocked]
 #EXTGRP:RUS
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
-#EXTINF:0 tvg-name="NTK 21 [Geo-blocked]" tvg-logo="https://i.imgur.com/W9s1flH.png",NTK 21 [Geo-blocked]
+#EXTINF:0,NTK 21 [Geo-blocked]
 #EXTGRP:RUS
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:0 tvg-name="NTM (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/AH50pGT.png",NTM (720p) [Not 24/7]
+#EXTINF:0,NTM (720p) [Not 24/7]
 #EXTGRP:RUS
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:0 tvg-name="NTS (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/skkDR7q.png",NTS (1080p) [Not 24/7]
+#EXTINF:0,NTS (1080p) [Not 24/7]
 #EXTGRP:RUS
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-#EXTINF:0 tvg-name="NTV (Russia) HD (1080p)" tvg-logo="https://i.imgur.com/9r1BKzK.png",NTV (Russia) HD (1080p)
+#EXTINF:0,NTV (Russia) HD (1080p)
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
-#EXTINF:0 tvg-name="NVK Sakha (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/LwXNUhf.png",NVK Sakha (1080p) [Not 24/7]
+#EXTINF:0,NVK Sakha (1080p) [Not 24/7]
 #EXTGRP:RUS
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:0 tvg-name="Ohotnik i rybolov (576i)" tvg-logo="https://i.imgur.com/Bj1jI7F.png",Ohotnik i rybolov (576i)
+#EXTINF:0,Ohotnik i rybolov (576i)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Ohotnik i rybolov HD (1080p)" tvg-logo="https://i.imgur.com/Bj1jI7F.png",Ohotnik i rybolov HD (1080p)
+#EXTINF:0,Ohotnik i rybolov HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/194/index.m3u8
-#EXTINF:0 tvg-name="Osetiya-Iryston (1080p)" tvg-logo="https://i.imgur.com/N0Zn4zU.png",Osetiya-Iryston (1080p)
+#EXTINF:0,Osetiya-Iryston (1080p)
 #EXTGRP:RUS
 https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
-#EXTINF:0 tvg-name="Otkritiy mir. Zdorove (576p)" tvg-logo="https://i.imgur.com/7orZOJA.png",Otkritiy mir. Zdorove (576p)
+#EXTINF:0,Otkritiy mir. Zdorove (576p)
 #EXTGRP:RUS
 https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:0 tvg-name="OTR (576p)" tvg-logo="https://i.imgur.com/VaWlnjZ.png",OTR (576p)
+#EXTINF:0,OTR (576p)
 #EXTGRP:RUS
 http://flussonic.linkintel.ru/otr/index.m3u8
-#EXTINF:0 tvg-name="Perviy Krymskiy (720p)" tvg-logo="https://i.imgur.com/i6hg7QG.png",Perviy Krymskiy (720p)
+#EXTINF:0,Perviy Krymskiy (720p)
 #EXTGRP:RUS
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:0 tvg-name="Priklyucheniya (576p)" tvg-logo="https://i.imgur.com/qQ6pPPQ.png",Priklyucheniya (576p)
+#EXTINF:0,Priklyucheniya (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Prima (Russia) (1080p)" tvg-logo="https://i.imgur.com/33XGMch.png",Prima (Russia) (1080p)
+#EXTINF:0,Prima (Russia) (1080p)
 #EXTGRP:RUS
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:0 tvg-name="Pro Business (720p)" tvg-logo="https://i.imgur.com/1u8KvTD.png",Pro Business (720p)
+#EXTINF:0,Pro Business (720p)
 #EXTGRP:RUS
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
-#EXTINF:0 tvg-name="Prodvizhenie (1080p)" tvg-logo="https://i.imgur.com/KlsnfG9.png",Prodvizhenie (1080p)
+#EXTINF:0,Prodvizhenie (1080p)
 #EXTGRP:RUS
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
-#EXTINF:0 tvg-name="Prosveshchenie (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png",Prosveshchenie (576p)
+#EXTINF:0,Prosveshchenie (576p)
 #EXTGRP:RUS
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-#EXTINF:0 tvg-name="Radio 1 (Russia) (720p) [Geo-blocked]" tvg-logo="https://radiopotok.ru/f/station/512/1812.png",Radio 1 (Russia) (720p) [Geo-blocked]
+#EXTINF:0,Radio 1 (Russia) (720p) [Geo-blocked]
 #EXTGRP:RUS
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:0 tvg-name="Radio Rossii (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png",Radio Rossii (720p)
+#EXTINF:0,Radio Rossii (720p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
-#EXTINF:0 tvg-name="Red Line (480p)" tvg-logo="https://i.imgur.com/TgZ8Uv1.png",Red Line (480p)
+#EXTINF:0,Red Line (480p)
 #EXTGRP:RUS
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:0 tvg-name="Retro (576p)" tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png",Retro (576p)
+#EXTINF:0,Retro (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/191/index.m3u8
-#EXTINF:0 tvg-name="RTG TV HD (1080p)" tvg-logo="https://i.imgur.com/ZMKPAho.png",RTG TV HD (1080p)
+#EXTINF:0,RTG TV HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/164/index.m3u8
-#EXTINF:0 tvg-name="Rus (576p)" tvg-logo="https://i.imgur.com/KuL21f9.png",Rus (576p)
+#EXTINF:0,Rus (576p)
 #EXTGRP:RUS
 http://31.148.5.241/kanal_21/index.m3u8
-#EXTINF:0 tvg-name="Russia-1 HD (1080p)" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/rossiya-1-hd.png",Russia-1 HD (1080p)
+#EXTINF:0,Russia-1 HD (1080p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-#EXTINF:0 tvg-name="Rybolov (576p)" tvg-logo="https://i.imgur.com/wJMTcFS.png",Rybolov (576p)
+#EXTINF:0,Rybolov (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/264/index.m3u8
-#EXTINF:0 tvg-name="RZD TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/lf1r9L6.png",RZD TV (1080p) [Geo-blocked]
+#EXTINF:0,RZD TV (1080p) [Geo-blocked]
 #EXTGRP:RUS
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="S1 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/chNBF5t.png",S1 (1080p) [Not 24/7]
+#EXTINF:0,S1 (1080p) [Not 24/7]
 #EXTGRP:RUS
 https://sitv.ru/hls/stv.m3u8
-#EXTINF:0 tvg-name="Salyam (576p)" tvg-logo="https://i.imgur.com/FfULLr1.png",Salyam (576p)
+#EXTINF:0,Salyam (576p)
 #EXTGRP:RUS
 https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
-#EXTINF:0 tvg-name="Samara-GIS (1080p) [Not 24/7]" tvg-logo="https://samaragis.ru/wp-includes/images/logo.png",Samara-GIS (1080p) [Not 24/7]
+#EXTINF:0,Samara-GIS (1080p) [Not 24/7]
 #EXTGRP:RUS
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Sankt-Peterburg HD (720p)" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg HD (720p)
+#EXTINF:0,Sankt-Peterburg HD (720p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:0 tvg-name="Sarafan (576p)" tvg-logo="https://i.imgur.com/u4q1rMT.png",Sarafan (576p)
+#EXTINF:0,Sarafan (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/81/index.m3u8
-#EXTINF:0 tvg-name="Sever" tvg-logo="https://i.imgur.com/sTOQLYl.png",Sever
+#EXTINF:0,Sever
 #EXTGRP:RUS
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Shchyolkovskoe TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/0us6l04.png",Shchyolkovskoe TV (576p) [Not 24/7]
+#EXTINF:0,Shchyolkovskoe TV (576p) [Not 24/7]
 #EXTGRP:RUS
 http://stream0.tv41.ru/live.m3u8
-#EXTINF:0 tvg-name="Shopping Live (720p)" tvg-logo="https://i.imgur.com/EMmGnjV.png",Shopping Live (720p)
+#EXTINF:0,Shopping Live (720p)
 #EXTGRP:RUS
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Simferopol 24" tvg-logo="https://i.imgur.com/S2QJ3bc.png",Simferopol 24
+#EXTINF:0,Simferopol 24
 #EXTGRP:RUS
 https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:0 tvg-name="Sochi Live (720p) [Not 24/7]" tvg-logo="https://www.cableman.ru/sites/default/files/sochi_live.png",Sochi Live (720p) [Not 24/7]
+#EXTINF:0,Sochi Live (720p) [Not 24/7]
 #EXTGRP:RUS
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
-#EXTINF:0 tvg-name="Solovyov Live (1080p)" tvg-logo="https://images.iptv.rt.ru/images/d7efm08mifeaf9jacb30.png",Solovyov Live (1080p)
+#EXTINF:0,Solovyov Live (1080p)
 #EXTGRP:RUS
 https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
-#EXTINF:0 tvg-name="Soyuzny (576p)" tvg-logo="https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png",Soyuzny (576p)
+#EXTINF:0,Soyuzny (576p)
 #EXTGRP:RUS
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
-#EXTINF:0 tvg-name="STS (576p)" tvg-logo="https://i.imgur.com/ilUzAeb.png",STS (576p)
+#EXTINF:0,STS (576p)
 #EXTGRP:RUS
 http://tshift-1.telecoma.tv/sts/index.m3u8
-#EXTINF:0 tvg-name="Surgut 24" tvg-logo="https://i.imgur.com/OxvqXMt.png",Surgut 24
+#EXTINF:0,Surgut 24
 #EXTGRP:RUS
 https://sitv.ru/vgtrk/stv.m3u8
-#EXTINF:0 tvg-name="Svoyo TV (1080p)" tvg-logo="https://i.imgur.com/3cP2fmX.png",Svoyo TV (1080p)
+#EXTINF:0,Svoyo TV (1080p)
 #EXTGRP:RUS
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
-#EXTINF:0 tvg-name="T24 (576p)" tvg-logo="https://i.imgur.com/1W6R14o.png",T24 (576p)
+#EXTINF:0,T24 (576p)
 #EXTGRP:RUS
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:0 tvg-name="TeleDom" tvg-logo="https://i.imgur.com/071JRrb.png",TeleDom
+#EXTINF:0,TeleDom
 #EXTGRP:RUS
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:0 tvg-name="Telekanal Krasnodar (1080p)" tvg-logo="https://i.imgur.com/YVtutzp.png",Telekanal Krasnodar (1080p)
+#EXTINF:0,Telekanal Krasnodar (1080p)
 #EXTGRP:RUS
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="Telplus (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/1zbcZ3p.png",Telplus (360p) [Not 24/7]
+#EXTINF:0,Telplus (360p) [Not 24/7]
 #EXTGRP:RUS
 https://streaming.astrakhan.ru/telplushd/playlist.m3u8
-#EXTINF:0 tvg-name="TKR (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/VqtPB7L.png",TKR (1080p) [Not 24/7]
+#EXTINF:0,TKR (1080p) [Not 24/7]
 #EXTGRP:RUS
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
-#EXTINF:0 tvg-name="TNV-Tatarstan (720p)" tvg-logo="https://i.imgur.com/58u9TQT.png",TNV-Tatarstan (720p)
+#EXTINF:0,TNV-Tatarstan (720p)
 #EXTGRP:RUS
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
-#EXTINF:0 tvg-name="Tochka otryva (576p)" tvg-logo="https://i.imgur.com/TZiBQDK.png",Tochka otryva (576p)
+#EXTINF:0,Tochka otryva (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Tonus (576p)" tvg-logo="https://i.imgur.com/pGm8QCj.png",Tonus (576p)
+#EXTINF:0,Tonus (576p)
 #EXTGRP:RUS
 http://194.143.148.28:8080/Mir24/index.m3u8
-#EXTINF:0 tvg-name="Travel+Adventure HD (1080p)" tvg-logo="https://i.imgur.com/AlpdXC4.png",Travel+Adventure HD (1080p)
+#EXTINF:0,Travel+Adventure HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/206/index.m3u8
-#EXTINF:0 tvg-name="Tsargrad TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/34RINpb.png",Tsargrad TV (1080p) [Geo-blocked]
+#EXTINF:0,Tsargrad TV (1080p) [Geo-blocked]
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
-#EXTINF:0 tvg-name="TV BRICS Russian (1080p)" tvg-logo="https://i.imgur.com/vLpm8tN.png",TV BRICS Russian (1080p)
+#EXTINF:0,TV BRICS Russian (1080p)
 #EXTGRP:RUS
 http://185.23.80.23:8080/TVBRICS/index.m3u8
-#EXTINF:0 tvg-name="TV Centr International (576p)" tvg-logo="https://i.imgur.com/tsCOnBW.png",TV Centr International (576p)
+#EXTINF:0,TV Centr International (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="TV PRO" tvg-logo="https://i.imgur.com/sbuSefI.png",TV PRO
+#EXTINF:0,TV PRO
 #EXTGRP:RUS
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:0 tvg-name="Ugra-TV (1080p)" tvg-logo="https://i.imgur.com/561FRwI.png",Ugra-TV (1080p)
+#EXTINF:0,Ugra-TV (1080p)
 #EXTGRP:RUS
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-#EXTINF:0 tvg-name="Univer TV (1080p)" tvg-logo="https://i.imgur.com/r3u0mxr.png",Univer TV (1080p)
+#EXTINF:0,Univer TV (1080p)
 #EXTGRP:RUS
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Unknown Russia HD (1080p)" tvg-logo="https://i.imgur.com/W7ste2f.png",Unknown Russia HD (1080p)
+#EXTINF:0,Unknown Russia HD (1080p)
 #EXTGRP:RUS
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:0 tvg-name="Usadba (576p)" tvg-logo="https://i.imgur.com/mf13haG.png",Usadba (576p)
+#EXTINF:0,Usadba (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/211/index.m3u8
-#EXTINF:0 tvg-name="V mire zhivotnykh (1080p)" tvg-logo="https://i.imgur.com/6uotdVQ.png",V mire zhivotnykh (1080p)
+#EXTINF:0,V mire zhivotnykh (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/241/index.m3u8
-#EXTINF:0 tvg-name="Vetta 24 (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/zKH1b5k.png",Vetta 24 (576p) [Not 24/7]
+#EXTINF:0,Vetta 24 (576p) [Not 24/7]
 #EXTGRP:RUS
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
-#EXTINF:0 tvg-name="Vitrina TV (720p)" tvg-logo="https://i.imgur.com/lzQsVfn.png",Vitrina TV (720p)
+#EXTINF:0,Vitrina TV (720p)
 #EXTGRP:RUS
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
-#EXTINF:0 tvg-name="Vkus (576p)" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png",Vkus (576p)
+#EXTINF:0,Vkus (576p)
 #EXTGRP:RUS
 http://178.134.1.158:8081/vkus/index.m3u8
-#EXTINF:0 tvg-name="Vmeste-RF" tvg-logo="https://i.imgur.com/KI1qZNc.png",Vmeste-RF
+#EXTINF:0,Vmeste-RF
 #EXTGRP:RUS
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Volga" tvg-logo="https://i.imgur.com/xHs1pr1.png",Volga
+#EXTINF:0,Volga
 #EXTGRP:RUS
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
-#EXTINF:0 tvg-name="YaPervyy (1080p)" tvg-logo="https://yarreg.ru/gallery/news/2025/03/293241/3.jpeg",YaPervyy (1080p)
+#EXTINF:0,YaPervyy (1080p)
 #EXTGRP:RUS
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
-#EXTINF:0 tvg-name="Yuvelirochka (576p)" tvg-logo="https://i.imgur.com/IcWtXCZ.png",Yuvelirochka (576p)
+#EXTINF:0,Yuvelirochka (576p)
 #EXTGRP:RUS
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
-#EXTINF:0 tvg-name="Za! TV" tvg-logo="https://i.imgur.com/pVPTl8J.png",Za! TV
+#EXTINF:0,Za! TV
 #EXTGRP:RUS
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
-#EXTINF:0 tvg-name="Zagorodnaya Zhizn (576p)" tvg-logo="https://i.imgur.com/RoYd5pz.png",Zagorodnaya Zhizn (576p)
+#EXTINF:0,Zagorodnaya Zhizn (576p)
 #EXTGRP:RUS
 http://185.57.68.33/40/index.m3u8
-#EXTINF:0 tvg-name="Zdorovoe TV (576p)" tvg-logo="https://i.imgur.com/jedtE5l.png",Zdorovoe TV (576p)
+#EXTINF:0,Zdorovoe TV (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Zhivaya Planeta (576p)" tvg-logo="https://i.imgur.com/onNv1tM.png",Zhivaya Planeta (576p)
+#EXTINF:0,Zhivaya Planeta (576p)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Zhivaya priroda (1080p)" tvg-logo="https://i.imgur.com/9lHQPdN.png",Zhivaya priroda (1080p)
+#EXTINF:0,Zhivaya priroda (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/83/index.m3u8
-#EXTINF:0 tvg-name="Zoopark (576i)" tvg-logo="https://i.imgur.com/IO5jegK.png",Zoopark (576i)
+#EXTINF:0,Zoopark (576i)
 #EXTGRP:RUS
 https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-name="Zvezda Plus HD (1080p)" tvg-logo="https://i.imgur.com/NNmjD9Z.png",Zvezda Plus HD (1080p)
+#EXTINF:0,Zvezda Plus HD (1080p)
 #EXTGRP:RUS
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:0 tvg-name=".black (576p)" tvg-logo="https://i.imgur.com/Q4A6ci4.png",.black (576p)
+#EXTINF:0,.black (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/263/index.m3u8
-#EXTINF:0 tvg-name=".red HD (1080p)" tvg-logo="https://i.imgur.com/GET9Qut.png",.red HD (1080p)
+#EXTINF:0,.red HD (1080p)
 #EXTGRP:RUS
 http://178.134.1.158:8081/red/index.m3u8
-#EXTINF:0 tvg-name="2x2 (576i)" tvg-logo="https://i.imgur.com/fhQFLEl.png",2x2 (576i)
+#EXTINF:0,2x2 (576i)
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
-#EXTINF:0 tvg-name="Che! (576p)" tvg-logo="https://i.imgur.com/ZOcDGpB.png",Che! (576p)
+#EXTINF:0,Che! (576p)
 #EXTGRP:RUS
 http://flussonic.linkintel.ru/che/index.m3u8
-#EXTINF:0 tvg-name="Fox (Russia) (576p)" tvg-logo="https://i.imgur.com/nr1Y67Z.png",Fox (Russia) (576p)
+#EXTINF:0,Fox (Russia) (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/182/index.m3u8
-#EXTINF:0 tvg-name="Friday! (576p)" tvg-logo="https://i.imgur.com/UfmlXxe.png",Friday! (576p)
+#EXTINF:0,Friday! (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/181/index.m3u8
-#EXTINF:0 tvg-name="Komediynoe HD (1080p)" tvg-logo="https://i.imgur.com/cEKe8XC.png",Komediynoe HD (1080p)
+#EXTINF:0,Komediynoe HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/74/index.m3u8
-#EXTINF:0 tvg-name="KVN TV (576p)" tvg-logo="https://i.imgur.com/Vw3LFLX.png",KVN TV (576p)
+#EXTINF:0,KVN TV (576p)
 #EXTGRP:RUS
 http://178.124.179.122:8080/KVN-TV/index.m3u8
-#EXTINF:0 tvg-name="OTV-Prim" tvg-logo="https://i.imgur.com/2zd8trG.png",OTV-Prim
+#EXTINF:0,OTV-Prim
 #EXTGRP:RUS
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
-#EXTINF:0 tvg-name="Peretz International (576p)" tvg-logo="https://i.imgur.com/On6ggLe.png",Peretz International (576p)
+#EXTINF:0,Peretz International (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/121/index.m3u8
-#EXTINF:0 tvg-name="Subbota! (1080p)" tvg-logo="https://i.imgur.com/nsk8PpB.png",Subbota! (1080p)
+#EXTINF:0,Subbota! (1080p)
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
-#EXTINF:0 tvg-name="TNT International Belarus (1080p)" tvg-logo="https://i.imgur.com/l0RGbRI.png",TNT International Belarus (1080p)
+#EXTINF:0,TNT International Belarus (1080p)
 #EXTGRP:RUS
 http://05cea6e8.ucomist.net/iptv/VK7YCHHWNDD8XC/15230/index.m3u8
-#EXTINF:0 tvg-name="TNT4 (576p)" tvg-logo="https://i.imgur.com/gBokU5i.png",TNT4 (576p)
+#EXTINF:0,TNT4 (576p)
 #EXTGRP:RUS
 http://flussonic.linkintel.ru/tnt4/index.m3u8
-#EXTINF:0 tvg-name="TV-3 Belarus (576p)" tvg-logo="https://i.imgur.com/JLAvq8O.png",TV-3 Belarus (576p)
+#EXTINF:0,TV-3 Belarus (576p)
 #EXTGRP:RUS
 http://178.124.179.122:8080/TB-3/index.m3u8
-#EXTINF:0 tvg-name="Tvoe TV (1080p)" tvg-logo="https://i.imgur.com/kKAM7dP.png",Tvoe TV (1080p)
+#EXTINF:0,Tvoe TV (1080p)
 #EXTGRP:RUS
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:0 tvg-name="Tvoye TV Yumor (1080p)" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp",Tvoye TV Yumor (1080p)
+#EXTINF:0,Tvoye TV Yumor (1080p)
 #EXTGRP:RUS
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:0 tvg-name="U (720p)" tvg-logo="https://i.imgur.com/KDZvt0Q.png",U (720p)
+#EXTINF:0,U (720p)
 #EXTGRP:RUS
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:0 tvg-name="Voprosy i Otvety (576p)" tvg-logo="https://i.imgur.com/yjETxk1.png",Voprosy i Otvety (576p)
+#EXTINF:0,Voprosy i Otvety (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/76/index.m3u8
-#EXTINF:0 tvg-name="Amedia Hit (1080p)" tvg-logo="https://i.imgur.com/a8ZBGBw.png",Amedia Hit (1080p)
+#EXTINF:0,Amedia Hit (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/162/index.m3u8
-#EXTINF:0 tvg-name="City Eden KinoDok [Not 24/7]" tvg-logo="https://i.imgur.com/itRbMX3.png",City Eden KinoDok [Not 24/7]
+#EXTINF:0,City Eden KinoDok [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:0 tvg-name="City Eden TeleNovella [Not 24/7]" tvg-logo="https://i.imgur.com/mT5liTh.png",City Eden TeleNovella [Not 24/7]
+#EXTINF:0,City Eden TeleNovella [Not 24/7]
 #EXTGRP:RUS
 https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:0 tvg-name="Fox Life (576p)" tvg-logo="https://i.imgur.com/O2miSLA.png",Fox Life (576p)
+#EXTINF:0,Fox Life (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/129/index.m3u8
-#EXTINF:0 tvg-name="Mir Seriala (576p)" tvg-logo="https://i.imgur.com/uzj7wVp.png",Mir Seriala (576p)
+#EXTINF:0,Mir Seriala (576p)
 #EXTGRP:RUS
 http://176.118.197.101/MirSeriala/index.m3u8
-#EXTINF:0 tvg-name="Nevskiy (1080p)" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg",Nevskiy (1080p)
+#EXTINF:0,Nevskiy (1080p)
 #EXTGRP:RUS
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
-#EXTINF:0 tvg-name="NTV-Hit (576p)" tvg-logo="https://i.imgur.com/FfKBvz5.png",NTV-Hit (576p)
+#EXTINF:0,NTV-Hit (576p)
 #EXTGRP:RUS
 http://178.134.1.158:8081/ntvhit/index.m3u8
-#EXTINF:0 tvg-name="Pes (1080p)" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg",Pes (1080p)
+#EXTINF:0,Pes (1080p)
 #EXTGRP:RUS
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
-#EXTINF:0 tvg-name="Shef (1080p)" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg",Shef (1080p)
+#EXTINF:0,Shef (1080p)
 #EXTGRP:RUS
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
-#EXTINF:0 tvg-name="Skoraya pomoshch (1080p)" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg",Skoraya pomoshch (1080p)
+#EXTINF:0,Skoraya pomoshch (1080p)
 #EXTGRP:RUS
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
-#EXTINF:0 tvg-name="Smotrim Chestnyy Detektiv (1080p)" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg",Smotrim Chestnyy Detektiv (1080p)
+#EXTINF:0,Smotrim Chestnyy Detektiv (1080p)
 #EXTGRP:RUS
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:0 tvg-name="viju TV1000 romantica HD (1080p)" tvg-logo="https://rnnxdki1nv.a.trbcdn.net/viasat/production/tvchannels/dc243048-c5ad-4ccc-86c6-3a480874ec29/logos/flo59mr6lh1jf68g3021urgwtd5k",viju TV1000 romantica HD (1080p)
+#EXTINF:0,viju TV1000 romantica HD (1080p)
 #EXTGRP:RUS
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:0 tvg-name="viju+ Serial HD (1080p)" tvg-logo="https://i.imgur.com/8yXZET5.png",viju+ Serial HD (1080p)
+#EXTINF:0,viju+ Serial HD (1080p)
 #EXTGRP:RUS
 http://stream.mcquack.net/311/index.m3u8
-#EXTINF:0 tvg-name="Astrahan.Ru Sport (720p)" tvg-logo="https://i.imgur.com/BKaEtqL.png",Astrahan.Ru Sport (720p)
+#EXTINF:0,Astrahan.Ru Sport (720p)
 #EXTGRP:RUS
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:0 tvg-name="Match! Boets (576p)" tvg-logo="https://i.imgur.com/DogOkA4.png",Match! Boets (576p)
+#EXTINF:0,Match! Boets (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/112/index.m3u8
-#EXTINF:0 tvg-name="MMA-TV.com (1080p)" tvg-logo="https://i.imgur.com/QhdxNsB.png",MMA-TV.com (1080p)
+#EXTINF:0,MMA-TV.com (1080p)
 #EXTGRP:RUS
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:0 tvg-name="Russian Extreme Ultra (1440p)" tvg-logo="https://i.imgur.com/Dk8VbAc.png",Russian Extreme Ultra (1440p)
+#EXTINF:0,Russian Extreme Ultra (1440p)
 #EXTGRP:RUS
 http://46.53.200.153:7777/play/test_krask1/index.m3u8
-#EXTINF:0 tvg-name="Sportivnyy (1080p)" tvg-logo="https://i.imgur.com/ujS6mMo.png",Sportivnyy (1080p)
+#EXTINF:0,Sportivnyy (1080p)
 #EXTGRP:RUS
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:0 tvg-name="viju+ Sport (576p)" tvg-logo="https://i.imgur.com/fXESG0l.png",viju+ Sport (576p)
+#EXTINF:0,viju+ Sport (576p)
 #EXTGRP:RUS
 http://stream.mcquack.net/333/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="TÜRK",NOW TR
-https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1793953419&st=CotE3y6VvBrgLhsC2MrMGg
