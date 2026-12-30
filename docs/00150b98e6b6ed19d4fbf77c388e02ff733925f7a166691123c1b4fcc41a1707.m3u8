@@ -1,4 +1,26 @@
 #EXTM3U
+#EXTINF:-1 group-title="AZƏRBAYCAN",AzTV1
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",İctimai TV
+https://operativmm.az/tvs/ictimai/stream6/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",ATV
+https://operativmm.az/tvs/atv/stream/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",Xəzər TV
+https://operativmm.az/tvs/xezer/stream/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",ARB
+https://operativmm.az/tvs/arb/stream5/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",Real TV
+https://operativmm.az/tvs/realtv/stream2/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",İdman TV
+https://operativmm.az/tvs/idman/stream4/index.m3u8
+#EXTINF:-1 group-title="AZƏRBAYCAN",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:0,APA Tv (1080p)
 #EXTGRP:AZƏRBAYCAN
 http://stream.apa.tv/apastream/index.m3u8
