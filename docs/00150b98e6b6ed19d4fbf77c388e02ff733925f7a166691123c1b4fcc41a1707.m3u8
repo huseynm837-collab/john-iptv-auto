@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTGRP:-1 group-title="AZƏRBAYCAN",AZTV
+#EXTINF:1 group-title="AZƏRBAYCAN",AZTV
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 group-title="AZƏRBAYCAN",İctimai TV
 https://operativmm.az/tvs/ictimai/stream6/index.m3u8
