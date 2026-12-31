@@ -1,1545 +1,1027 @@
 #EXTM3U
-#EXTINF:1 group-title="AZƏRBAYCAN",AZTV
+#EXTINF:0 group-title="AZƏRBAYCAN",AZTV
 https://operativmm.az/tvs/az/stream9/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",İctimai TV
+#EXTINF:0 group-title="AZƏRBAYCAN",İctimai TV
 https://operativmm.az/tvs/ictimai/stream6/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",ATV
+#EXTINF:0 group-title="AZƏRBAYCAN",ATV
 https://operativmm.az/tvs/atv/stream/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",Xəzər TV
+#EXTINF:0 group-title="AZƏRBAYCAN",Xəzər TV
 https://operativmm.az/tvs/xezer/stream/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",Space TV
+#EXTINF:0 group-title="AZƏRBAYCAN",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",ARB
+#EXTINF:0 group-title="AZƏRBAYCAN",ARB
 https://operativmm.az/tvs/arb/stream5/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",Baku TV
+#EXTINF:0 group-title="AZƏRBAYCAN",Baku TV
 https://rtmp.baku.tv/hls/bakutv_480p.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",Real TV
+#EXTINF:0 group-title="AZƏRBAYCAN",Real TV
 https://operativmm.az/tvs/realtv/stream2/stream.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",ARB 24
+#EXTINF:0 group-title="AZƏRBAYCAN",ARB 24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",İdman TV
+#EXTINF:0 group-title="AZƏRBAYCAN",İdman TV
 https://operativmm.az/tvs/idman/stream4/index.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",CBC Sport
+#EXTINF:0 group-title="AZƏRBAYCAN",CBC Sport
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",DUNYA TV
+#EXTINF:0 group-title="AZƏRBAYCAN",DUNYA TV
 https://stream.dunyatv.az/live/dunyatv.m3u8
-#EXTINF:-1 group-title="AZƏRBAYCAN",AnewZ TV
+#EXTINF:0 group-title="AZƏRBAYCAN",AnewZ TV
 https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
-#EXTINF:0,APA Tv (1080p)
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",APA Tv (1080p)
 http://stream.apa.tv/apastream/index.m3u8
-#EXTINF:0,Ayaz TV (720p)
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Ayaz TV (720p)
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:0,Az TV (1080p)
-#EXTGRP:AZƏRBAYCAN
-https://operativmm.az/tvs/az/stream9/index.m3u8
-#EXTINF:0,Baku.TV
-#EXTGRP:AZƏRBAYCAN
-https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:0,Kanal 35 (720p)
-#EXTGRP:AZƏRBAYCAN
-https://str2.yodacdn.net/kanal35/index.m3u8
-#EXTINF:0,Kanal S
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:0,Kapaz TV
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Kapaz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:0,KN Music TV
-#EXTGRP:AZƏRBAYCAN
-https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-#EXTINF:0,FTV Azerbaijan
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",FTV Azerbaijan
 https://stream.ftv.az/live/ftv.m3u8
-#EXTINF:0,ELTV
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",ELTV
 https://live.eltv.az/live/eltv/playlist.m3u8
-#EXTINF:0,Kanal 65 Music
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Kanal 65 Music
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
-#EXTINF:0,Radio TMB TV
-#EXTGRP:AZƏRBAYCAN
-http://185.118.50.218/tmbaz/video.m3u8
-#EXTINF:0,Ses TV
-#EXTGRP:AZƏRBAYCAN
-http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
-#EXTINF:0,Shirvan TV
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Shirvan TV
 https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
-#EXTINF:0,Show Plus TV
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:0,Ulduz Music AZ
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Ulduz Music AZ
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
-#EXTINF:0,Vostok TV
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Vostok TV
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-#EXTINF:0,Balacan TV
-#EXTGRP:AZƏRBAYCAN
+#EXTINF:0 group-title="AZƏRBAYCAN",Balacan TV
 https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
-#EXTINF:0,NOW TR
-#EXTGRP:unsorted
-https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1793953419&st=CotE3y6VvBrgLhsC2MrMGg
-#EXTINF:0,Мир 24
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мир 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:0,Санкт-Петербург
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Санкт-Петербург
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:0,Известия
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Известия
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:0,Дождь
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Дождь
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:0,Вместе-РФ
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Вместе-РФ
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:0,Viju TV1000 Русское
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Viju TV1000 Русское
 https://live.uspeh.my/8050/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,СТС Love
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",СТС Love
 https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
-#EXTINF:0,Киномикс
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Киномикс
 https://live.uspeh.my/8040/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Киносемья
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Киносемья
 https://live.uspeh.my/8047/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Родное Кино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Родное Кино
 http://176.113.48.221:8986/33
-#EXTINF:0,Кинохит
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
-#EXTINF:0,Наше Новое Кино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Наше Новое Кино
 https://live.uspeh.my/8044/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Кинокомедия
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кинокомедия
 http://176.113.48.221:8986/113
-#EXTINF:0,Индийское Кино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Индийское Кино
 http://176.113.48.221:8986/85
-#EXTINF:0,Киносерия
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Киносерия
 https://live.uspeh.my/8043/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Русский Иллюзион
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Русский Иллюзион
 https://live.uspeh.my/8132/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Еврокино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Еврокино
 https://live.uspeh.my/8034/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Кинеко
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кинеко
 http://176.113.48.221:8986/115
-#EXTINF:0,Сапфир
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Сапфир
 https://live.uspeh.my/8169/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Дом Кино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Дом Кино
 http://176.113.48.221:8986/36
-#EXTINF:0,Мужское Кино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мужское Кино
 http://176.113.48.221:8986/136
-#EXTINF:0,Русский бестселлер
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Русский бестселлер
 https://live.uspeh.my/8162/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Русский роман
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Русский роман
 https://live.uspeh.my/8010/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Русский детектив
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Русский детектив
 https://live.uspeh.my/8161/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Любимое Кино
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Любимое Кино
 http://176.113.48.221:8986/129
-#EXTINF:0,Киносвидание
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
-#EXTINF:0,Кино ТВ
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кино ТВ
 https://live.uspeh.my/8207/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,НСТ
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",НСТ
 https://live.uspeh.my/8165/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Индия
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Индия
 https://live.uspeh.my/8155/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Мир Сериала
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мир Сериала
 https://live.uspeh.my/8662/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Иллюзион+
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Иллюзион+
 http://176.113.48.221:8986/73
-#EXTINF:0,Мосфильм. Золотая коллекция
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мосфильм. Золотая коллекция
 https://live.uspeh.my/8707/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Премиальное HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Премиальное HD
 https://live.uspeh.my/8028/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Страшное HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Страшное HD
 https://live.uspeh.my/8198/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,CineMan Мелодрама
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",CineMan Мелодрама
 https://live.uspeh.my/8955/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,CineMan Ужасы
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",CineMan Ужасы
 https://live.uspeh.my/8960/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,CineMan Катастрофы
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",CineMan Катастрофы
 https://live.uspeh.my/8957/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM USSR Комедия HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM USSR Комедия HD
 https://live.uspeh.my/8744/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM USSR Сказки HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM USSR Сказки HD
 https://live.uspeh.my/8616/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Агата Кристи HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Агата Кристи HD
 https://live.uspeh.my/8618/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Грайндхаус HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Грайндхаус HD
 https://live.uspeh.my/8621/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Боевик Classic HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Боевик Classic HD
 https://live.uspeh.my/8411/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Боевик HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Боевик HD
 https://live.uspeh.my/8745/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Вестерн HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Вестерн HD
 https://live.uspeh.my/8619/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Затмение HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Затмение HD
 https://live.uspeh.my/8685/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Катастрофа HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Катастрофа HD
 https://live.uspeh.my/8746/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Киберпанк HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Киберпанк HD
 https://live.uspeh.my/8545/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Комедия Classic HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Комедия Classic HD
 https://live.uspeh.my/8789/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Комедия HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Комедия HD
 https://live.uspeh.my/8708/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Криминал HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Криминал HD
 https://live.uspeh.my/8624/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Крутые 90-е HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Крутые 90-е HD
 https://live.uspeh.my/8547/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Кунг-Фу HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Кунг-Фу HD
 https://live.uspeh.my/8559/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Мифология HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Мифология HD
 https://live.uspeh.my/8625/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Нуар HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Нуар HD
 https://live.uspeh.my/8733/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Ситком 2.0 HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Ситком 2.0 HD
 https://live.uspeh.my/8623/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Погружение HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Погружение HD
 https://live.uspeh.my/8799/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Приключения HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Приключения HD
 https://live.uspeh.my/8779/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Ситком HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Ситком HD
 https://live.uspeh.my/8628/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Скорость HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Скорость HD
 https://live.uspeh.my/8916/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Спорт HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Спорт HD
 https://live.uspeh.my/8652/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Стивен Кинг HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Стивен Кинг HD
 https://live.uspeh.my/8629/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Супергерои HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Супергерои HD
 https://live.uspeh.my/8710/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Триллер HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Триллер HD
 https://live.uspeh.my/8778/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Ужастик HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Ужастик HD
 https://live.uspeh.my/8325/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM USSR Приключения HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM USSR Приключения HD
 https://live.uspeh.my/8615/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Синематограф HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Синематограф HD
 https://live.uspeh.my/8627/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Фантастика HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Фантастика HD
 https://live.uspeh.my/8631/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Фобия HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Фобия HD
 https://live.uspeh.my/8994/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM USSR Детектив HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM USSR Детектив HD
 https://live.uspeh.my/8656/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Семейный 1 HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Семейный 1 HD
 https://live.uspeh.my/8442/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Ужасы HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Ужасы HD
 https://live.uspeh.my/8725/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Ужасы Classic HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Ужасы Classic HD
 https://live.uspeh.my/8630/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,MM Драма HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",MM Драма HD
 https://live.uspeh.my/8634/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Твое ТВ HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Твое ТВ HD
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:0,Кино 1 International
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кино 1 International
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:0,МузСоюз
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",МузСоюз
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:0,Страна FM HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Страна FM HD
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-#EXTINF:0,Музыка 1 International HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Музыка 1 International HD
 http://kino-1.catcast.tv/content/37745/index.m3u8
-#EXTINF:0,Музыка 2 International
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Музыка 2 International
 http://kino-1.catcast.tv/content/37742/index.m3u8
-#EXTINF:0,Музыка Кино International
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Музыка Кино International
 http://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:0,Моя Планета
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Моя Планета
 https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
-#EXTINF:0,Доктор
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Доктор
 http://176.113.48.221:8986/122
-#EXTINF:0,Авто 24
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Авто 24
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:0,Авто Плюс
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Авто Плюс
 http://176.113.48.221:8986/133
-#EXTINF:0,Точка отрыва
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Точка отрыва
 https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
-#EXTINF:0,Надежда
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Надежда
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:0,Бобёр
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Бобёр
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
-#EXTINF:0,Зоопарк
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Зоопарк
 http://176.113.48.221:8986/145
-#EXTINF:0,Усадьба
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Усадьба
 http://176.113.48.221:8986/188
-#EXTINF:0,Загородная Жизнь HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Загородная Жизнь HD
 https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
-#EXTINF:0,Карусель
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Карусель
 http://31.131.141.195:8000/play/1080/index.m3u8
-#EXTINF:0,Мульт
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мульт
 https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
-#EXTINF:0,Мультиландия
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мультиландия
 https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
-#EXTINF:0,Солнце
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Солнце
 http://5.188.221.43:8080/play/disney
-#EXTINF:0,Жара
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Жара
 https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
-#EXTINF:0,Суббота
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Суббота
 https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
-#EXTINF:0,Мужской
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Мужской
 https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
-#EXTINF:0,Матч! Страна
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Матч! Страна
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
-#EXTINF:0,Матч! Арена
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Матч! Арена
 https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
-#EXTINF:0,Матч! Игра
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Матч! Игра
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
-#EXTINF:0,Матч! Премьер
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Матч! Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-#EXTINF:0,Матч ТВ
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Матч ТВ
 http://5.188.221.43:8080/play/match
-#EXTINF:0,Живи Активно HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Живи Активно HD
 https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
-#EXTINF:0,Кинопремьера HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кинопремьера HD
 https://live.uspeh.my/8199/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Остросюжетное HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Остросюжетное HD
 https://live.uspeh.my/8184/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Дом Кино Премиум HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Дом Кино Премиум HD
 https://live.uspeh.my/8313/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,СТС HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",СТС HD
 http://31.131.141.195:8000/play/2030/index.m3u8
-#EXTINF:0,Комедийное HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Комедийное HD
 https://live.uspeh.my/8323/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Наше HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Наше HD
 https://live.uspeh.my/8059/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,СТС Kids HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",СТС Kids HD
 https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
-#EXTINF:0,Большая Азия HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Большая Азия HD
 https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
-#EXTINF:0,Киноужас HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Киноужас HD
 https://live.uspeh.my/8357/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Пятница! HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Пятница! HD
 https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
-#EXTINF:0,ТВ3 HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",ТВ3 HD
 http://31.131.141.195:8000/play/a002/index.m3u8
-#EXTINF:0,Победа HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Победа HD
 https://live.uspeh.my/8391/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Романтичное HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Романтичное HD
 https://live.uspeh.my/8948/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Про Любовь HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Про Любовь HD
 https://live.uspeh.my/8940/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Наш Кинопоказ HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Наш Кинопоказ HD
 https://live.uspeh.my/9489/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Блокбастер HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Блокбастер HD
 https://live.uspeh.my/8939/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Хит HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Хит HD
 https://live.uspeh.my/8941/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Кинопоказ HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Кинопоказ HD
 https://live.uspeh.my/8139/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Наше Мужское HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Наше Мужское HD
 https://live.uspeh.my/8740/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Камеди HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Камеди HD
 https://live.uspeh.my/8942/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,Шокирующее HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",Шокирующее HD
 https://live.uspeh.my/8322/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,KION Хит HD
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",KION Хит HD
 https://live.uspeh.my/8966/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:0,КРЫМ 24 orig
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",КРЫМ 24 orig
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#EXTINF:0,360┬░ News (1080p)
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",360┬░ News (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-#EXTINF:0,360┬░ (1080p)
-#EXTGRP:unsorted
+#EXTINF:0 group-title="unsorted",360┬░ (1080p)
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
-#EXTINF:0,STAR TV
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",NOW TR
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:0 group-title="TÜRK",STAR TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
-#EXTINF:0,TRT 1
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:0,CNBC-e
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:0,4U TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
-#EXTINF:0,Edessa TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Edessa TV (1080p)
 https://canli.edessatv.com/hls/stream.m3u8
-#EXTINF:0,Kanal 7 Avrupa (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 7 Avrupa (720p) [Not 24/7]
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:0,Kanal D Drama (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal D Drama (1080p)
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
-#EXTINF:0,Grand Cinema
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
-#EXTINF:0,A2TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",A2TV (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:0,Aksu TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Aksu TV (720p)
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:0,Al-Zahra TV Turkic (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Al-Zahra TV Turkic (720p) [Not 24/7]
 https://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:0,Alanya Posta TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Alanya Posta TV (1080p)
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-#EXTINF:0,Anadolu Net TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Anadolu Net TV (1080p)
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-#EXTINF:0,ATV Alanya (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:0,Bir TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Bir TV (720p)
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
-#EXTINF:0,Bric ve Satranc TV (480p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Bric ve Satranc TV (480p) [Not 24/7]
 http://139.162.182.79/live/test/index.m3u8
-#EXTINF:0,BRTV (Turkiye) (720p) [Geo-blocked]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",BRTV (Turkiye) (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
-#EXTINF:0,Ciftci TV (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Ciftci TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:0,Deniz Postasi TV (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Deniz Postasi TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-#EXTINF:0,Diyanet TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Diyanet TV (1080p)
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:0,Diyar TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Diyar TV (720p)
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
-#EXTINF:0,Dost TV (576p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Dost TV (576p)
 https://dost.stream.emsal.im/tv/live.m3u8
-#EXTINF:0,Elsharq TV (1080p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Elsharq TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-#EXTINF:0,ERTV (1080p) [Geo-blocked]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",ERTV (1080p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:0,Erzurum Web TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Erzurum Web TV (720p)
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
-#EXTINF:0,ES TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",ES TV (720p)
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-#EXTINF:0,ETV Kayseri (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",ETV Kayseri (720p)
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-#EXTINF:0,Euro D (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Euro D (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-#EXTINF:0,Ilke TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Ilke TV (1080p)
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:0,Kanal 12 (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 12 (720p)
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
-#EXTINF:0,Kanal 15 (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 15 (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
-#EXTINF:0,Kanal 23 (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 23 (1080p)
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
-#EXTINF:0,Kanal 26 (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 26 (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-#EXTINF:0,Kanal 3 (1080p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 3 (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-#EXTINF:0,Kanal 58 (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal 58 (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
-#EXTINF:0,Kanal D (Turkiye) (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal D (Turkiye) (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:0,Kanal Firat (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal Firat (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-#EXTINF:0,Kanal V (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kanal V (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
-#EXTINF:0,Kay TV (576p) [Geo-blocked]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kay TV (576p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
-#EXTINF:0,Kocaeli TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Kocaeli TV (1080p)
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
-#EXTINF:0,Konya Olay TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Konya Olay TV (720p)
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-#EXTINF:0,Lalegul TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Lalegul TV (1080p)
 https://lbl.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:0,Luys TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Luys TV (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-#EXTINF:0,MaviKaradeniz TV (1080p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",MaviKaradeniz TV (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:0,Meltem TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Meltem TV (1080p)
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-#EXTINF:0,Mercan TV (576p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Mercan TV (576p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-#EXTINF:0,NTV (Turkiye)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",NTV (Turkiye)
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:0,Power TV (Turkiye) (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Power TV (Turkiye) (1080p)
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:0,Semerkand TV (1080p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Semerkand TV (1080p) [Not 24/7]
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:0,Sercem TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Sercem TV (1080p)
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:0,Star TV (Turkiye) (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Star TV (Turkiye) (720p)
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
-#EXTINF:0,Sun RTV (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Sun RTV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
-#EXTINF:0,TBMM TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TBMM TV (720p)
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:0,Tempo TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Tempo TV (720p)
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:0,Tivi 6 (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Tivi 6 (720p)
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-#EXTINF:0,Ton TV (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Ton TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
-#EXTINF:0,TRT Avaz (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Avaz (720p)
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TRT EBA (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT EBA (720p)
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TRT Genc (1440p) [Geo-blocked]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Genc (1440p) [Geo-blocked]
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TRT Kurdi (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Kurdi (720p)
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TRT Turk (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Turk (720p)
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TV Den (576p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TV Den (576p) [Not 24/7]
 http://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:0,TV8 (Turkiye) (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TV8 (Turkiye) (1080p)
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-#EXTINF:0,Urfa Natik TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Urfa Natik TV (720p)
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-#EXTINF:0,Van 65 TV
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Van 65 TV
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
-#EXTINF:0,Vav TV
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Vav TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-#EXTINF:0,Zarok TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Zarok TV (720p)
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:0,360 (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",360 (720p) [Not 24/7]
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-#EXTINF:0,Almahriah TV (576p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Almahriah TV (576p)
 https://starmenajo.com/hls/almahriah/index.m3u8
-#EXTINF:0,AS TV (900p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",AS TV (900p)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:0,DHA (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",DHA (720p) [Not 24/7]
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:0,Ekoturk (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Ekoturk (720p)
 https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:0,Finans Turk TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Finans Turk TV (720p)
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:0,Flash Haber TV
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Flash Haber TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:0,Haber Global (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Haber Global (720p) [Not 24/7]
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:0,Haber61 TV (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Haber61 TV (720p) [Not 24/7]
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-#EXTINF:0,Haberturk TV (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Haberturk TV (720p) [Not 24/7]
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:0,Halk TV SD (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Halk TV SD (1080p)
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:0,Life TV (Turkiye) (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Life TV (Turkiye) (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:0,Mekameleen TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Mekameleen TV (1080p)
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-#EXTINF:0,OlayTurk TV (720p) [Geo-blocked]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",OlayTurk TV (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:0,TGRT Haber (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TGRT Haber (720p)
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:0,TRT Arabi (1080p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Arabi (1080p) [Not 24/7]
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TRT Haber (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Haber (720p)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:0,TRT World (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT World (720p)
 https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
-#EXTINF:0,Dream Turk (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Dream Turk (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:0,Med Muzik (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Med Muzik (1080p)
 http://54.36.110.140/live3/live3.m3u8
-#EXTINF:0,Number 1 Ask (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Number 1 Ask (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:0,Number 1 Damar (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Number 1 Damar (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:0,Number 1 Dance (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Number 1 Dance (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:0,Number 1 TV (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Number 1 TV (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:0,Power Dance (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Power Dance (1080p)
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:0,Power Love (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Power Love (1080p)
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:0,PowerTurk Akustik (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",PowerTurk Akustik (1080p)
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:0,PowerTurk Slow (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",PowerTurk Slow (1080p)
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:0,PowerTurk Taptaze (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",PowerTurk Taptaze (1080p)
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:0,TRT Muzik (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Muzik (720p)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:0,A Spor SD (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",A Spor SD (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:0,HTSpor TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",HTSpor TV (1080p)
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:0,TJK TV (1080p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TJK TV (1080p)
 https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:0,Minika Cocuk (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Minika Cocuk (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:0,Spacetoon Turkey (720p) [Not 24/7]
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",Spacetoon Turkey (720p) [Not 24/7]
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:0,TRT Diyanet Cocuk (720p)
-#EXTGRP:TÜRK
+#EXTINF:0 group-title="TÜRK",TRT Diyanet Cocuk (720p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:0,Carousel +4 (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Carousel +4 (720p)
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:0,Detskiy (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Detskiy (576p)
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
-#EXTINF:0,Gulli Girl (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Gulli Girl (720p)
 https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
-#EXTINF:0,Mama (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mama (576p)
 http://stream.mcquack.net/79/index.m3u8
-#EXTINF:0,Nickelodeon (Russia) (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Nickelodeon (Russia) (576p)
 http://stream.mcquack.net/443/index.m3u8
-#EXTINF:0,Nicktoons CIS (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Nicktoons CIS (1080p)
 https://stream8.cinerama.uz/1502/playlist.m3u8
-#EXTINF:0,O! (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",O! (576p)
 http://stream.mcquack.net/60/index.m3u8
-#EXTINF:0,Ryzhiy (576i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Ryzhiy (576i)
 https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
-#EXTINF:0,Tamyr (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tamyr (576p)
 https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
-#EXTINF:0,TiJi (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TiJi (576p)
 http://stream.mcquack.net/111/index.m3u8
-#EXTINF:0,Tooku (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tooku (1080p)
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:0,V gostyakh u skazki (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",V gostyakh u skazki (1080p)
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:0,.sci-fi (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",.sci-fi (576p)
 http://stream.mcquack.net/180/index.m3u8
-#EXTINF:0,365 days TV (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",365 days TV (576p)
 http://stream.mcquack.net/70/index.m3u8
-#EXTINF:0,Arsenal (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Arsenal (576p)
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
-#EXTINF:0,Nano (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Nano (576p)
 http://stream.mcquack.net/419/index.m3u8
-#EXTINF:0,RT Documentary (1080p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RT Documentary (1080p) [Geo-blocked]
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-#EXTINF:0,RT Documentary Russian (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RT Documentary Russian (1080p)
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:0,viju Explore (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju Explore (576p)
 http://stream.mcquack.net/239/index.m3u8
-#EXTINF:0,viju History (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju History (576p)
 http://178.124.179.122:8080/HistoryHD/index.m3u8
-#EXTINF:0,Blokbaster HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Blokbaster HD (1080p)
 http://stream.mcquack.net/364/index.m3u8
-#EXTINF:0,City Eden KinoAction [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoAction [Not 24/7]
 https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:0,City Eden KinoArt [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoArt [Not 24/7]
 https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:0,City Eden KinoAsia [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoAsia [Not 24/7]
 https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:0,City Eden KinoDetektiv [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoDetektiv [Not 24/7]
 https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:0,City Eden KinoDrama [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoDrama [Not 24/7]
 https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:0,City Eden KinoFantastika [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoFantastika [Not 24/7]
 https://cityeden.catcast.tv/content/45268/index.m3u8
-#EXTINF:0,City Eden KinoKomediya [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoKomediya [Not 24/7]
 https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:0,City Eden KinoMistika [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoMistika [Not 24/7]
 https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:0,Dom kino (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dom kino (576p)
 http://stream.mcquack.net/236/index.m3u8
-#EXTINF:0,Dom kino Premium HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dom kino Premium HD (1080p)
 http://stream.mcquack.net/108/index.m3u8
-#EXTINF:0,Dorama (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dorama (576p)
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
-#EXTINF:0,Horoshee Kino (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Horoshee Kino (720p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:0,Illusion+ (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Illusion+ (576p)
 http://176.118.197.101/Illuzion+/index.m3u8
-#EXTINF:0,Indiyskoye Kino (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
-#EXTINF:0,Kino 1 (Russia) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kino 1 (Russia) [Not 24/7]
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:0,Kino TV HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kino TV HD (1080p)
 http://176.118.197.101/KinoTvHD/playlist.m3u8
-#EXTINF:0,KinoHit (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",KinoHit (576p)
 http://stream.mcquack.net/126/index.m3u8
-#EXTINF:0,Kinomix (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:0,Kinopremyera (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kinopremyera (1080p)
 http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
-#EXTINF:0,Kinosemja (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kinosemja (576p)
 http://stream.mcquack.net/170/index.m3u8
-#EXTINF:0,Kinosvidanie (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kinosvidanie (576p)
 http://5.188.159.128:8070/kinosvidanie/index.m3u8
-#EXTINF:0,Kinouzhas (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kinouzhas (576p)
 http://stream.mcquack.net/278/index.m3u8
-#EXTINF:0,Muzhskoe kino (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Muzhskoe kino (576p)
 http://stream.mcquack.net/107/index.m3u8
-#EXTINF:0,Nash Kinopokaz HD (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Nash Kinopokaz HD (576p)
 http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
-#EXTINF:0,Ostrosyuzhetnoye HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Ostrosyuzhetnoye HD (1080p)
 http://stream.mcquack.net/214/index.m3u8
-#EXTINF:0,Patriot (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Patriot (720p)
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
-#EXTINF:0,Premialnoe HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Premialnoe HD (1080p)
 http://stream.mcquack.net/421/index.m3u8
-#EXTINF:0,Russkiy Bestseller (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Russkiy Bestseller (576p)
 http://stream.mcquack.net/208/index.m3u8
-#EXTINF:0,Shokiruyushchee HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Shokiruyushchee HD (1080p)
 http://stream.mcquack.net/75/index.m3u8
-#EXTINF:0,Star Cinema
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-#EXTINF:0,Star Family (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Star Family (1080p)
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:0,START Air (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",START Air (1080p)
 http://176.118.197.101/START_AIR/index.m3u8
-#EXTINF:0,TV 21 (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:0,TV 21 International (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TV 21 International (576p)
 http://stream.mcquack.net/152/index.m3u8
-#EXTINF:0,viju TV1000 (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju TV1000 (576p)
 http://stream.mcquack.net/110/index.m3u8
-#EXTINF:0,viju TV1000 novella HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju TV1000 novella HD (1080p)
 http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-#EXTINF:0,viju+ Megahit HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju+ Megahit HD (1080p)
 http://stream.mcquack.net/200/index.m3u8
-#EXTINF:0,1HD Music Television (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",1HD Music Television (1080p)
 http://176.118.197.101/1HD/index.m3u8
-#EXTINF:0,BRIDGE Classic (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",BRIDGE Classic (576p)
 http://stream.mcquack.net/272/index.m3u8
-#EXTINF:0,BRIDGE Rock (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",BRIDGE Rock (576p)
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
-#EXTINF:0,City Eden Birma Play [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden Birma Play [Not 24/7]
 https://cityeden.catcast.tv/content/34364/index.m3u8
-#EXTINF:0,City Eden Classic Music [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden Classic Music [Not 24/7]
 https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:0,City Eden Play [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden Play [Not 24/7]
 https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:0,City Eden Sirtaki TV [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden Sirtaki TV [Not 24/7]
 https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:0,Classic Music (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Classic Music (1080p)
 http://stream.mcquack.net/312/index.m3u8
-#EXTINF:0,DanceHits80
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
-#EXTINF:0,Europa Plus TV Belarus (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Europa Plus TV Belarus (576p)
 http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
-#EXTINF:0,Live Music Channel HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Live Music Channel HD (1080p)
 http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
-#EXTINF:0,Maidan (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Maidan (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
-#EXTINF:0,Muz Soyuz (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Muz Soyuz (576p)
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:0,Muzyka 1 [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Muzyka 1 [Not 24/7]
 https://kino-1.catcast.tv/content/37745/index.m3u8
-#EXTINF:0,Muzyka Kino [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Muzyka Kino [Not 24/7]
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:0,Muzyka Live (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Muzyka Live (576p)
 http://stream.mcquack.net/303/index.m3u8
-#EXTINF:0,Muzyka Pervogo (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Muzyka Pervogo (576p)
 http://stream.mcquack.net/153/index.m3u8
-#EXTINF:0,Radio Shanson (720p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Radio Shanson (720p) [Not 24/7]
 http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
-#EXTINF:0,RU.TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RU.TV (1080p)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:0,Russian MusicBox (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Russian MusicBox (576p)
 http://stream.mcquack.net/319/index.m3u8
-#EXTINF:0,SONGTV Russia
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",SONGTV Russia
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
-#EXTINF:0,Strana FM
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Strana FM
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-#EXTINF:0,Astrahan 24 (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Astrahan 24 (720p)
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#EXTINF:0,Crimea 24
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Crimea 24
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#EXTINF:0,Govorit Moskva (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Govorit Moskva (720p)
 https://video.govoritmoskva.ru/rufm/index.m3u8
-#EXTINF:0,Izvestia (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Izvestia (1080p)
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:0,Krik-TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Krik-TV (1080p)
 http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-#EXTINF:0,Millet (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
-#EXTINF:0,Mir 24 (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir 24 (1080p)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:0,Novorossiya TV (1080p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Novorossiya TV (1080p) [Geo-blocked]
 http://31.131.139.253:9002/novoros/index.m3u8
-#EXTINF:0,Oplot TV (1080p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Oplot TV (1080p) [Geo-blocked]
 http://31.131.141.195:8000/play/a006/index.m3u8
-#EXTINF:0,Pervyy Respublikanskiy
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Pervyy Respublikanskiy
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
-#EXTINF:0,RT Arabic (1080p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RT Arabic (1080p) [Geo-blocked]
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:0,RT Balkan (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RT Balkan (1080p)
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:0,Sochi24 (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Sochi24 (720p)
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
-#EXTINF:0,Tolk (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tolk (720p)
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:0,Vesti FM (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Vesti FM (720p)
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
-#EXTINF:0,3ABN Russia (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",3ABN Russia (720p)
 https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:0,86 (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",86 (1080p) [Not 24/7]
 https://sitv.ru/hls/s86.m3u8
-#EXTINF:0,AIST TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",AIST TV (1080p)
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
-#EXTINF:0,Aris 24 (720p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Aris 24 (720p) [Not 24/7]
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
-#EXTINF:0,Arkhyz 24 (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Arkhyz 24 (1080p)
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
-#EXTINF:0,ART (Russia) (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",ART (Russia) (576p)
 http://89.104.114.24:8080/art/index.m3u8
-#EXTINF:0,Astrahan.Ru TV (480p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Astrahan.Ru TV (480p)
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
-#EXTINF:0,Big Asia (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Big Asia (720p)
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:0,BST (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",BST (576p)
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
-#EXTINF:0,Channel 10 (Russia) (576i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Channel 10 (Russia) (576i)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:0,Channel 12 (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Channel 12 (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
-#EXTINF:0,Channel 8 Krasnoyarsk HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Channel 8 Krasnoyarsk HD (1080p)
 https://tshift-1.telecoma.tv/8channel/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0,Channel 8 Novosibirsk (480i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Channel 8 Novosibirsk (480i)
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
-#EXTINF:0,Channel-16 (406p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Channel-16 (406p) [Not 24/7]
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
-#EXTINF:0,City Eden AutoGid [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden AutoGid [Not 24/7]
 https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:0,City Eden MedZdrav [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden MedZdrav [Not 24/7]
 https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:0,City Eden Recepty Gurmana [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden Recepty Gurmana [Not 24/7]
 https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:0,City Eden TV [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden TV [Not 24/7]
 https://cityeden.catcast.tv/content/34246/index.m3u8
-#EXTINF:0,Dagestan (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dagestan (1080p)
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:0,Dikaya okhota HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dikaya okhota HD (1080p)
 http://stream.mcquack.net/274/index.m3u8
-#EXTINF:0,Dikaya rybalka HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dikaya rybalka HD (1080p)
 http://stream.mcquack.net/275/index.m3u8
-#EXTINF:0,Domashnie Zhivotnye (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Domashnie Zhivotnye (576p)
 https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
-#EXTINF:0,Domashniy (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Domashniy (576p)
 http://stream.mcquack.net/227/index.m3u8
-#EXTINF:0,Drive (576i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Drive (576i)
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:0,Duma TV (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Duma TV (720p)
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:0,Dushevnoe HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Dushevnoe HD (1080p)
 http://stream.mcquack.net/213/index.m3u8
-#EXTINF:0,Eurasia (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Eurasia (720p)
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
-#EXTINF:0,Fashion&LifeStyle (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Fashion&LifeStyle (1080p)
 http://stream.mcquack.net/119/index.m3u8
-#EXTINF:0,FashionTV (Russia) (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",FashionTV (Russia) (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-#EXTINF:0,Groznyj
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Groznyj
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
-#EXTINF:0,Gubernia Samara (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Gubernia Samara (576p)
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
-#EXTINF:0,Hope Channel Russia (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Hope Channel Russia (720p)
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:0,Ingushetia (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Ingushetia (1080p)
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
-#EXTINF:0,Istoki (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Istoki (1080p)
 https://istoki.tv/live/stream1/playlist.m3u8
-#EXTINF:0,Kongress TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kongress TV (1080p)
 https://live-3.otcnet.ru/congresstv/index.m3u8
-#EXTINF:0,Kuban 24 (480p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kuban 24 (480p) [Geo-blocked]
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
-#EXTINF:0,Kulinar TV (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kulinar TV (576p)
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:0,Kuraj-TV (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Kuraj-TV (576p)
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-#EXTINF:0,LDPR TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",LDPR TV (1080p)
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
-#EXTINF:0,Leomax 24 (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Leomax 24 (1080p)
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
-#EXTINF:0,Magnat (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Magnat (1080p)
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-#EXTINF:0,Mir +2 (540p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir +2 (540p) [Not 24/7]
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
-#EXTINF:0,Mir +7 (540p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir +7 (540p)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
-#EXTINF:0,Mir Belogorya (720p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir Belogorya (720p) [Geo-blocked]
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-#EXTINF:0,Mir HD (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir HD (1080p) [Not 24/7]
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:0,Mir Kazakhstan (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir Kazakhstan (576p)
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
-#EXTINF:0,Moskva 24 (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Moskva 24 (1080p)
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:0,Moskva. Doveriye (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Moskva. Doveriye (576p)
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
-#EXTINF:0,Moy mir (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Moy mir (720p)
 https://moymir.ru/hls/onair.m3u8
-#EXTINF:0,MTV Volgograd (720p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",MTV Volgograd (720p) [Not 24/7]
 http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
-#EXTINF:0,Nika TV (576p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Nika TV (576p) [Not 24/7]
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:0,NovgorOblTV [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NovgorOblTV [Geo-blocked]
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
-#EXTINF:0,NTK 21 [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NTK 21 [Geo-blocked]
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:0,NTM (720p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NTM (720p) [Not 24/7]
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:0,NTS (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NTS (1080p) [Not 24/7]
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-#EXTINF:0,NTV (Russia) HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NTV (Russia) HD (1080p)
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
-#EXTINF:0,NVK Sakha (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NVK Sakha (1080p) [Not 24/7]
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:0,Ohotnik i rybolov (576i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Ohotnik i rybolov (576i)
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:0,Ohotnik i rybolov HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Ohotnik i rybolov HD (1080p)
 http://stream.mcquack.net/194/index.m3u8
-#EXTINF:0,Osetiya-Iryston (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Osetiya-Iryston (1080p)
 https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
-#EXTINF:0,Otkritiy mir. Zdorove (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Otkritiy mir. Zdorove (576p)
 https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:0,OTR (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",OTR (576p)
 http://flussonic.linkintel.ru/otr/index.m3u8
-#EXTINF:0,Perviy Krymskiy (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Perviy Krymskiy (720p)
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:0,Priklyucheniya (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Priklyucheniya (576p)
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:0,Prima (Russia) (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Prima (Russia) (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:0,Pro Business (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Pro Business (720p)
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
-#EXTINF:0,Prodvizhenie (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Prodvizhenie (1080p)
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
-#EXTINF:0,Prosveshchenie (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Prosveshchenie (576p)
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-#EXTINF:0,Radio 1 (Russia) (720p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Radio 1 (Russia) (720p) [Geo-blocked]
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:0,Radio Rossii (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Radio Rossii (720p)
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
-#EXTINF:0,Red Line (480p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Red Line (480p)
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:0,Retro (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Retro (576p)
 http://stream.mcquack.net/191/index.m3u8
-#EXTINF:0,RTG TV HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RTG TV HD (1080p)
 http://stream.mcquack.net/164/index.m3u8
-#EXTINF:0,Rus (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Rus (576p)
 http://31.148.5.241/kanal_21/index.m3u8
-#EXTINF:0,Russia-1 HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Russia-1 HD (1080p)
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-#EXTINF:0,Rybolov (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Rybolov (576p)
 http://stream.mcquack.net/264/index.m3u8
-#EXTINF:0,RZD TV (1080p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",RZD TV (1080p) [Geo-blocked]
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
-#EXTINF:0,S1 (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",S1 (1080p) [Not 24/7]
 https://sitv.ru/hls/stv.m3u8
-#EXTINF:0,Salyam (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Salyam (576p)
 https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
-#EXTINF:0,Samara-GIS (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Samara-GIS (1080p) [Not 24/7]
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:0,Sankt-Peterburg HD (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Sankt-Peterburg HD (720p)
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:0,Sarafan (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Sarafan (576p)
 http://stream.mcquack.net/81/index.m3u8
-#EXTINF:0,Sever
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Sever
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:0,Shchyolkovskoe TV (576p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Shchyolkovskoe TV (576p) [Not 24/7]
 http://stream0.tv41.ru/live.m3u8
-#EXTINF:0,Shopping Live (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Shopping Live (720p)
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:0,Simferopol 24
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Simferopol 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:0,Sochi Live (720p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Sochi Live (720p) [Not 24/7]
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
-#EXTINF:0,Solovyov Live (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Solovyov Live (1080p)
 https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
-#EXTINF:0,Soyuzny (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Soyuzny (576p)
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
-#EXTINF:0,STS (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",STS (576p)
 http://tshift-1.telecoma.tv/sts/index.m3u8
-#EXTINF:0,Surgut 24
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Surgut 24
 https://sitv.ru/vgtrk/stv.m3u8
-#EXTINF:0,Svoyo TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Svoyo TV (1080p)
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
-#EXTINF:0,T24 (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",T24 (576p)
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:0,TeleDom
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:0,Telekanal Krasnodar (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Telekanal Krasnodar (1080p)
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
-#EXTINF:0,Telplus (360p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Telplus (360p) [Not 24/7]
 https://streaming.astrakhan.ru/telplushd/playlist.m3u8
-#EXTINF:0,TKR (1080p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TKR (1080p) [Not 24/7]
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
-#EXTINF:0,TNV-Tatarstan (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TNV-Tatarstan (720p)
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
-#EXTINF:0,Tochka otryva (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tochka otryva (576p)
 https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:0,Tonus (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tonus (576p)
 http://194.143.148.28:8080/Mir24/index.m3u8
-#EXTINF:0,Travel+Adventure HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Travel+Adventure HD (1080p)
 http://stream.mcquack.net/206/index.m3u8
-#EXTINF:0,Tsargrad TV (1080p) [Geo-blocked]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tsargrad TV (1080p) [Geo-blocked]
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
-#EXTINF:0,TV BRICS Russian (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TV BRICS Russian (1080p)
 http://185.23.80.23:8080/TVBRICS/index.m3u8
-#EXTINF:0,TV Centr International (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TV Centr International (576p)
 https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
-#EXTINF:0,TV PRO
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:0,Ugra-TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Ugra-TV (1080p)
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-#EXTINF:0,Univer TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Univer TV (1080p)
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
-#EXTINF:0,Unknown Russia HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Unknown Russia HD (1080p)
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:0,Usadba (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Usadba (576p)
 http://stream.mcquack.net/211/index.m3u8
-#EXTINF:0,V mire zhivotnykh (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",V mire zhivotnykh (1080p)
 http://stream.mcquack.net/241/index.m3u8
-#EXTINF:0,Vetta 24 (576p) [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Vetta 24 (576p) [Not 24/7]
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
-#EXTINF:0,Vitrina TV (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Vitrina TV (720p)
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
-#EXTINF:0,Vkus (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Vkus (576p)
 http://178.134.1.158:8081/vkus/index.m3u8
-#EXTINF:0,Vmeste-RF
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Vmeste-RF
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:0,Volga
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Volga
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
-#EXTINF:0,YaPervyy (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",YaPervyy (1080p)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
-#EXTINF:0,Yuvelirochka (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Yuvelirochka (576p)
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
-#EXTINF:0,Za! TV
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Za! TV
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
-#EXTINF:0,Zagorodnaya Zhizn (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Zagorodnaya Zhizn (576p)
 http://185.57.68.33/40/index.m3u8
-#EXTINF:0,Zdorovoe TV (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Zdorovoe TV (576p)
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:0,Zhivaya Planeta (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Zhivaya Planeta (576p)
 https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:0,Zhivaya priroda (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Zhivaya priroda (1080p)
 http://stream.mcquack.net/83/index.m3u8
-#EXTINF:0,Zoopark (576i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Zoopark (576i)
 https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:0,Zvezda Plus HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Zvezda Plus HD (1080p)
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:0,.black (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",.black (576p)
 http://stream.mcquack.net/263/index.m3u8
-#EXTINF:0,.red HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",.red HD (1080p)
 http://178.134.1.158:8081/red/index.m3u8
-#EXTINF:0,2x2 (576i)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",2x2 (576i)
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
-#EXTINF:0,Che! (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Che! (576p)
 http://flussonic.linkintel.ru/che/index.m3u8
-#EXTINF:0,Fox (Russia) (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Fox (Russia) (576p)
 http://stream.mcquack.net/182/index.m3u8
-#EXTINF:0,Friday! (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Friday! (576p)
 http://stream.mcquack.net/181/index.m3u8
-#EXTINF:0,Komediynoe HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Komediynoe HD (1080p)
 http://stream.mcquack.net/74/index.m3u8
-#EXTINF:0,KVN TV (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",KVN TV (576p)
 http://178.124.179.122:8080/KVN-TV/index.m3u8
-#EXTINF:0,OTV-Prim
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",OTV-Prim
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
-#EXTINF:0,Peretz International (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Peretz International (576p)
 http://stream.mcquack.net/121/index.m3u8
-#EXTINF:0,Subbota! (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Subbota! (1080p)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
-#EXTINF:0,TNT International Belarus (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TNT International Belarus (1080p)
 http://05cea6e8.ucomist.net/iptv/VK7YCHHWNDD8XC/15230/index.m3u8
-#EXTINF:0,TNT4 (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TNT4 (576p)
 http://flussonic.linkintel.ru/tnt4/index.m3u8
-#EXTINF:0,TV-3 Belarus (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",TV-3 Belarus (576p)
 http://178.124.179.122:8080/TB-3/index.m3u8
-#EXTINF:0,Tvoe TV (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tvoe TV (1080p)
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:0,Tvoye TV Yumor (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Tvoye TV Yumor (1080p)
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:0,U (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",U (720p)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:0,Voprosy i Otvety (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Voprosy i Otvety (576p)
 http://stream.mcquack.net/76/index.m3u8
-#EXTINF:0,Amedia Hit (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Amedia Hit (1080p)
 http://stream.mcquack.net/162/index.m3u8
-#EXTINF:0,City Eden KinoDok [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden KinoDok [Not 24/7]
 https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:0,City Eden TeleNovella [Not 24/7]
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",City Eden TeleNovella [Not 24/7]
 https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:0,Fox Life (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Fox Life (576p)
 http://stream.mcquack.net/129/index.m3u8
-#EXTINF:0,Mir Seriala (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Mir Seriala (576p)
 http://176.118.197.101/MirSeriala/index.m3u8
-#EXTINF:0,Nevskiy (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Nevskiy (1080p)
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
-#EXTINF:0,NTV-Hit (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",NTV-Hit (576p)
 http://178.134.1.158:8081/ntvhit/index.m3u8
-#EXTINF:0,Pes (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Pes (1080p)
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
-#EXTINF:0,Shef (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Shef (1080p)
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
-#EXTINF:0,Skoraya pomoshch (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Skoraya pomoshch (1080p)
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
-#EXTINF:0,Smotrim Chestnyy Detektiv (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Smotrim Chestnyy Detektiv (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:0,viju TV1000 romantica HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju TV1000 romantica HD (1080p)
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:0,viju+ Serial HD (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju+ Serial HD (1080p)
 http://stream.mcquack.net/311/index.m3u8
-#EXTINF:0,Astrahan.Ru Sport (720p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Astrahan.Ru Sport (720p)
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:0,Match! Boets (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Match! Boets (576p)
 http://stream.mcquack.net/112/index.m3u8
-#EXTINF:0,MMA-TV.com (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",MMA-TV.com (1080p)
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:0,Russian Extreme Ultra (1440p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Russian Extreme Ultra (1440p)
 http://46.53.200.153:7777/play/test_krask1/index.m3u8
-#EXTINF:0,Sportivnyy (1080p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:0,viju+ Sport (576p)
-#EXTGRP:RUS
+#EXTINF:0 group-title="RUS",viju+ Sport (576p)
 http://stream.mcquack.net/333/index.m3u8
